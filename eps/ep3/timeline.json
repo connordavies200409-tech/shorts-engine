@@ -1,0 +1,473 @@
+{
+ "duration": 24.037,
+ "lines": [
+  {
+   "shot": "open_fridge",
+   "start": 0.0,
+   "end": 3.048,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.324,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.721,
+     "hl": true
+    },
+    {
+     "w": "SO",
+     "t": 1.072,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 1.238,
+     "hl": false
+    },
+    {
+     "w": "OPEN",
+     "t": 1.45,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.708,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 1.921,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 2.271,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 2.483,
+     "hl": false
+    },
+    {
+     "w": "SNACK",
+     "t": 2.603,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, so you open the fridge for a snack."
+  },
+  {
+   "shot": "staring",
+   "start": 3.048,
+   "end": 5.482,
+   "words": [
+    {
+     "w": "FORTY",
+     "t": 3.068,
+     "hl": false
+    },
+    {
+     "w": "FIVE",
+     "t": 3.373,
+     "hl": false
+    },
+    {
+     "w": "MINUTES",
+     "t": 3.632,
+     "hl": false
+    },
+    {
+     "w": "LATER",
+     "t": 4.029,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 4.334,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 4.639,
+     "hl": false
+    },
+    {
+     "w": "STARING",
+     "t": 4.944,
+     "hl": true
+    }
+   ],
+   "text": "Forty five minutes later, you're still staring."
+  },
+  {
+   "shot": "cheese_talk",
+   "start": 5.482,
+   "end": 7.026,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 5.502,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 5.73,
+     "hl": false
+    },
+    {
+     "w": "CHEESE",
+     "t": 5.917,
+     "hl": true
+    },
+    {
+     "w": "STARTS",
+     "t": 6.227,
+     "hl": false
+    },
+    {
+     "w": "TALKING",
+     "t": 6.536,
+     "hl": false
+    }
+   ],
+   "text": "Then the cheese starts talking."
+  },
+  {
+   "shot": "cheese_insult",
+   "start": 7.026,
+   "end": 8.501,
+   "words": [
+    {
+     "w": "IT",
+     "t": 7.046,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 7.209,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 7.463,
+     "hl": false
+    },
+    {
+     "w": "LOOK",
+     "t": 7.672,
+     "hl": false
+    },
+    {
+     "w": "TERRIBLE",
+     "t": 7.926,
+     "hl": true
+    }
+   ],
+   "text": "It says, you look terrible."
+  },
+  {
+   "shot": "agree",
+   "start": 8.501,
+   "end": 10.697,
+   "words": [
+    {
+     "w": "AND",
+     "t": 8.521,
+     "hl": false
+    },
+    {
+     "w": "HONESTLY?",
+     "t": 8.737,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 9.19,
+     "hl": false
+    },
+    {
+     "w": "AGREE",
+     "t": 9.407,
+     "hl": false
+    },
+    {
+     "w": "WITH",
+     "t": 9.718,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 9.982,
+     "hl": false
+    },
+    {
+     "w": "CHEESE",
+     "t": 10.199,
+     "hl": true
+    }
+   ],
+   "text": "And honestly? You agree with the cheese."
+  },
+  {
+   "shot": "cheese_point",
+   "start": 10.697,
+   "end": 13.103,
+   "words": [
+    {
+     "w": "THE",
+     "t": 10.717,
+     "hl": false
+    },
+    {
+     "w": "CHEESE",
+     "t": 10.91,
+     "hl": true
+    },
+    {
+     "w": "TELLS",
+     "t": 11.23,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 11.507,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 11.701,
+     "hl": false
+    },
+    {
+     "w": "EAT",
+     "t": 11.852,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 12.046,
+     "hl": false
+    },
+    {
+     "w": "YOGHURT",
+     "t": 12.239,
+     "hl": true
+    },
+    {
+     "w": "INSTEAD",
+     "t": 12.601,
+     "hl": false
+    }
+   ],
+   "text": "The cheese tells you to eat the yoghurt instead."
+  },
+  {
+   "shot": "yoghurt_mad",
+   "start": 13.103,
+   "end": 14.952,
+   "words": [
+    {
+     "w": "THE",
+     "t": 13.123,
+     "hl": false
+    },
+    {
+     "w": "YOGHURT",
+     "t": 13.351,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 13.779,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 13.957,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "FURIOUS",
+     "t": 14.385,
+     "hl": true
+    }
+   ],
+   "text": "The yoghurt is F*CK furious."
+  },
+  {
+   "shot": "fight",
+   "start": 14.952,
+   "end": 16.049,
+   "words": [
+    {
+     "w": "NOW",
+     "t": 14.972,
+     "hl": false
+    },
+    {
+     "w": "THEY'RE",
+     "t": 15.17,
+     "hl": false
+    },
+    {
+     "w": "FIGHTING",
+     "t": 15.497,
+     "hl": true
+    }
+   ],
+   "text": "Now they're fighting."
+  },
+  {
+   "shot": "close_door",
+   "start": 16.049,
+   "end": 17.663,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 16.069,
+     "hl": false
+    },
+    {
+     "w": "SLOWLY",
+     "t": 16.285,
+     "hl": false
+    },
+    {
+     "w": "CLOSE",
+     "t": 16.641,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 16.951,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 17.167,
+     "hl": true
+    }
+   ],
+   "text": "You slowly close the fridge."
+  },
+  {
+   "shot": "bread",
+   "start": 17.663,
+   "end": 20.031,
+   "words": [
+    {
+     "w": "AND",
+     "t": 17.683,
+     "hl": false
+    },
+    {
+     "w": "EAT",
+     "t": 17.899,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 18.115,
+     "hl": false
+    },
+    {
+     "w": "SLICE",
+     "t": 18.237,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 18.547,
+     "hl": false
+    },
+    {
+     "w": "DRY",
+     "t": 18.717,
+     "hl": false
+    },
+    {
+     "w": "BREAD",
+     "t": 18.933,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 19.243,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 19.412,
+     "hl": false
+    },
+    {
+     "w": "DARK",
+     "t": 19.628,
+     "hl": true
+    }
+   ],
+   "text": "And eat a slice of dry bread in the dark."
+  },
+  {
+   "shot": "whisper",
+   "start": 20.031,
+   "end": 21.587,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 20.051,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 20.265,
+     "hl": false
+    },
+    {
+     "w": "HEAR",
+     "t": 20.44,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 20.654,
+     "hl": false
+    },
+    {
+     "w": "CHEESE",
+     "t": 20.829,
+     "hl": true
+    },
+    {
+     "w": "WHISPER",
+     "t": 21.119,
+     "hl": false
+    }
+   ],
+   "text": "Then you hear the cheese whisper."
+  },
+  {
+   "shot": "coward",
+   "start": 21.587,
+   "end": 24.037,
+   "words": [
+    {
+     "w": "COWARD",
+     "t": 21.607,
+     "hl": true
+    }
+   ],
+   "text": "Coward."
+  }
+ ]
+}

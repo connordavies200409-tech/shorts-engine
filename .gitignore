@@ -1,0 +1,7 @@
+node_modules/
+models/
+**/shots/
+**/stills/
+*.wav
+*.mp4
+__pycache__/

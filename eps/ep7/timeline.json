@@ -1,0 +1,399 @@
+{
+ "duration": 21.513,
+ "lines": [
+  {
+   "shot": "enter",
+   "start": 0.0,
+   "end": 3.549,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "WALK",
+     "t": 0.294,
+     "hl": false
+    },
+    {
+     "w": "INTO",
+     "t": 0.627,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 0.96,
+     "hl": false
+    },
+    {
+     "w": "KEBAB",
+     "t": 1.233,
+     "hl": true
+    },
+    {
+     "w": "SHOP",
+     "t": 1.626,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 1.959,
+     "hl": false
+    },
+    {
+     "w": "4AM",
+     "t": 2.173,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 2.446,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "WASTED",
+     "t": 2.957,
+     "hl": true
+    }
+   ],
+   "text": "You walk into the kebab shop at 4am, F*CK wasted."
+  },
+  {
+   "shot": "guy_sigh",
+   "start": 3.549,
+   "end": 5.178,
+   "words": [
+    {
+     "w": "THE",
+     "t": 3.569,
+     "hl": false
+    },
+    {
+     "w": "KEBAB",
+     "t": 3.811,
+     "hl": true
+    },
+    {
+     "w": "GUY",
+     "t": 4.157,
+     "hl": false
+    },
+    {
+     "w": "JUST",
+     "t": 4.398,
+     "hl": false
+    },
+    {
+     "w": "SIGHS",
+     "t": 4.692,
+     "hl": true
+    }
+   ],
+   "text": "The kebab guy just sighs."
+  },
+  {
+   "shot": "order",
+   "start": 5.178,
+   "end": 7.759,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 5.198,
+     "hl": false
+    },
+    {
+     "w": "POINT",
+     "t": 5.403,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 5.696,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 5.857,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 6.061,
+     "hl": false
+    },
+    {
+     "w": "I'LL",
+     "t": 6.266,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 6.471,
+     "hl": false
+    },
+    {
+     "w": "WHATEVER'S",
+     "t": 6.72,
+     "hl": false
+    },
+    {
+     "w": "SPINNING",
+     "t": 7.191,
+     "hl": true
+    }
+   ],
+   "text": "You point up and say, I'll have whatever's spinning."
+  },
+  {
+   "shot": "thats_fan",
+   "start": 7.759,
+   "end": 9.256,
+   "words": [
+    {
+     "w": "MATE",
+     "t": 7.779,
+     "hl": false
+    },
+    {
+     "w": "THAT'S",
+     "t": 8.129,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 8.541,
+     "hl": false
+    },
+    {
+     "w": "FAN",
+     "t": 8.828,
+     "hl": true
+    }
+   ],
+   "text": "Mate. That's the fan."
+  },
+  {
+   "shot": "anyway",
+   "start": 9.256,
+   "end": 10.535,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 9.276,
+     "hl": false
+    },
+    {
+     "w": "ORDER",
+     "t": 9.506,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 9.835,
+     "hl": false
+    },
+    {
+     "w": "ANYWAY",
+     "t": 10.015,
+     "hl": true
+    }
+   ],
+   "text": "You order it anyway."
+  },
+  {
+   "shot": "wraps",
+   "start": 10.535,
+   "end": 12.192,
+   "words": [
+    {
+     "w": "SO",
+     "t": 10.555,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 10.705,
+     "hl": false
+    },
+    {
+     "w": "WRAPS",
+     "t": 10.856,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 11.132,
+     "hl": false
+    },
+    {
+     "w": "FAN",
+     "t": 11.324,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 11.516,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 11.667,
+     "hl": false
+    },
+    {
+     "w": "PITTA",
+     "t": 11.776,
+     "hl": true
+    }
+   ],
+   "text": "So he wraps the fan in a pitta."
+  },
+  {
+   "shot": "home",
+   "start": 12.192,
+   "end": 13.692,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 12.212,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 12.397,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 12.583,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 12.809,
+     "hl": false
+    },
+    {
+     "w": "TAKE",
+     "t": 12.995,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 13.221,
+     "hl": false
+    },
+    {
+     "w": "BITE",
+     "t": 13.326,
+     "hl": true
+    }
+   ],
+   "text": "You get home and take a bite."
+  },
+  {
+   "shot": "aircon",
+   "start": 13.692,
+   "end": 16.126,
+   "words": [
+    {
+     "w": "BEST",
+     "t": 13.712,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 13.971,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "AIR",
+     "t": 14.368,
+     "hl": true
+    },
+    {
+     "w": "CONDITIONING",
+     "t": 14.581,
+     "hl": true
+    },
+    {
+     "w": "YOU'VE",
+     "t": 15.21,
+     "hl": false
+    },
+    {
+     "w": "EVER",
+     "t": 15.515,
+     "hl": false
+    },
+    {
+     "w": "HAD",
+     "t": 15.774,
+     "hl": false
+    }
+   ],
+   "text": "Best F*CK air conditioning you've ever had."
+  },
+  {
+   "shot": "gary",
+   "start": 16.126,
+   "end": 21.513,
+   "words": [
+    {
+     "w": "SOMEWHERE",
+     "t": 16.146,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 16.727,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 16.924,
+     "hl": true
+    },
+    {
+     "w": "GARY",
+     "t": 17.56,
+     "hl": true
+    },
+    {
+     "w": "FEELS",
+     "t": 17.867,
+     "hl": false
+    },
+    {
+     "w": "JEALOUS",
+     "t": 18.229,
+     "hl": true
+    },
+    {
+     "w": "HE",
+     "t": 18.7,
+     "hl": false
+    },
+    {
+     "w": "DOESN'T",
+     "t": 18.897,
+     "hl": false
+    },
+    {
+     "w": "KNOW",
+     "t": 19.314,
+     "hl": false
+    },
+    {
+     "w": "WHY",
+     "t": 19.621,
+     "hl": false
+    }
+   ],
+   "text": "Somewhere in Antarctica, Gary feels jealous. He doesn't know why."
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "duration": 28.615,
+ "lines": [
+  {
+   "shot": "face_phone",
+   "start": 0.0,
+   "end": 2.093,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "2AM",
+     "t": 0.298,
+     "hl": true
+    },
+    {
+     "w": "YOU'RE",
+     "t": 0.576,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.975,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "WASTED",
+     "t": 1.494,
+     "hl": true
+    }
+   ],
+   "text": "It's 2am, you're F*CK wasted,"
+  },
+  {
+   "shot": "chat_ex",
+   "start": 2.093,
+   "end": 3.772,
+   "words": [
+    {
+     "w": "AND",
+     "t": 2.113,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 2.312,
+     "hl": false
+    },
+    {
+     "w": "DECIDE",
+     "t": 2.51,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 2.838,
+     "hl": false
+    },
+    {
+     "w": "TEXT",
+     "t": 2.994,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 3.235,
+     "hl": false
+    },
+    {
+     "w": "EX",
+     "t": 3.477,
+     "hl": true
+    }
+   ],
+   "text": "and you decide to text your ex."
+  },
+  {
+   "shot": "type",
+   "start": 3.772,
+   "end": 5.162,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 3.792,
+     "hl": false
+    },
+    {
+     "w": "TYPE",
+     "t": 4.038,
+     "hl": false
+    },
+    {
+     "w": "HEYYY",
+     "t": 4.338,
+     "hl": false
+    },
+    {
+     "w": "U",
+     "t": 4.69,
+     "hl": false
+    },
+    {
+     "w": "UP?",
+     "t": 4.829,
+     "hl": false
+    }
+   ],
+   "text": "You type, heyyy, u up?"
+  },
+  {
+   "shot": "phone_eyes",
+   "start": 5.162,
+   "end": 6.478,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 5.182,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 5.422,
+     "hl": true
+    },
+    {
+     "w": "LOOKS",
+     "t": 5.704,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 5.987,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 6.141,
+     "hl": false
+    }
+   ],
+   "text": "Your phone looks at you."
+  },
+  {
+   "shot": "phone_no",
+   "start": 6.478,
+   "end": 8.035,
+   "words": [
+    {
+     "w": "AND",
+     "t": 6.498,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 6.741,
+     "hl": false
+    },
+    {
+     "w": "ABSOLUTELY",
+     "t": 7.038,
+     "hl": false
+    },
+    {
+     "w": "NOT",
+     "t": 7.652,
+     "hl": true
+    }
+   ],
+   "text": "And says, absolutely not."
+  },
+  {
+   "shot": "phone_run",
+   "start": 8.035,
+   "end": 10.28,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 8.055,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 8.316,
+     "hl": false
+    },
+    {
+     "w": "GROWS",
+     "t": 8.483,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 8.79,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "LEGS",
+     "t": 9.191,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 9.451,
+     "hl": false
+    },
+    {
+     "w": "RUNS",
+     "t": 9.666,
+     "hl": false
+    },
+    {
+     "w": "OFF",
+     "t": 9.926,
+     "hl": false
+    }
+   ],
+   "text": "Then it grows F*CK legs and runs off."
+  },
+  {
+   "shot": "chase",
+   "start": 10.28,
+   "end": 12.84,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 10.3,
+     "hl": false
+    },
+    {
+     "w": "CHASE",
+     "t": 10.5,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 10.786,
+     "hl": false
+    },
+    {
+     "w": "ROUND",
+     "t": 10.942,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 11.227,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 11.427,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 11.799,
+     "hl": false
+    },
+    {
+     "w": "TWENTY",
+     "t": 11.998,
+     "hl": false
+    },
+    {
+     "w": "MINUTES",
+     "t": 12.328,
+     "hl": false
+    }
+   ],
+   "text": "You chase it round the kitchen for twenty minutes."
+  },
+  {
+   "shot": "fridge_hide",
+   "start": 12.84,
+   "end": 14.212,
+   "words": [
+    {
+     "w": "IT",
+     "t": 12.86,
+     "hl": false
+    },
+    {
+     "w": "HIDES",
+     "t": 13.028,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 13.335,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 13.503,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 13.717,
+     "hl": true
+    }
+   ],
+   "text": "It hides in the fridge."
+  },
+  {
+   "shot": "fridge_talk",
+   "start": 14.212,
+   "end": 16.735,
+   "words": [
+    {
+     "w": "THE",
+     "t": 14.232,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 14.454,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 14.823,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 15.094,
+     "hl": false
+    },
+    {
+     "w": "WE'VE",
+     "t": 15.365,
+     "hl": false
+    },
+    {
+     "w": "TALKED",
+     "t": 15.636,
+     "hl": false
+    },
+    {
+     "w": "ABOUT",
+     "t": 16.004,
+     "hl": false
+    },
+    {
+     "w": "THIS",
+     "t": 16.324,
+     "hl": false
+    }
+   ],
+   "text": "The fridge says, mate. We've talked about this."
+  },
+  {
+   "shot": "floor_sleep",
+   "start": 16.735,
+   "end": 18.804,
+   "words": [
+    {
+     "w": "SO",
+     "t": 16.755,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 16.901,
+     "hl": false
+    },
+    {
+     "w": "GIVE",
+     "t": 17.088,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 17.316,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 17.462,
+     "hl": false
+    },
+    {
+     "w": "PASS",
+     "t": 17.649,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 17.876,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 18.063,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 18.209,
+     "hl": false
+    },
+    {
+     "w": "FLOOR",
+     "t": 18.396,
+     "hl": true
+    }
+   ],
+   "text": "So you give up and pass out on the floor."
+  },
+  {
+   "shot": "morning",
+   "start": 18.804,
+   "end": 21.518,
+   "words": [
+    {
+     "w": "NEXT",
+     "t": 18.824,
+     "hl": false
+    },
+    {
+     "w": "MORNING",
+     "t": 19.111,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 19.552,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 19.839,
+     "hl": true
+    },
+    {
+     "w": "HAS",
+     "t": 20.178,
+     "hl": false
+    },
+    {
+     "w": "SENT",
+     "t": 20.414,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 20.701,
+     "hl": false
+    },
+    {
+     "w": "MESSAGE",
+     "t": 20.937,
+     "hl": false
+    }
+   ],
+   "text": "Next morning, your phone has sent one message."
+  },
+  {
+   "shot": "to_mum",
+   "start": 21.518,
+   "end": 22.4,
+   "words": [
+    {
+     "w": "TO",
+     "t": 21.538,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 21.727,
+     "hl": false
+    },
+    {
+     "w": "MUM",
+     "t": 22.02,
+     "hl": true
+    }
+   ],
+   "text": "To your mum."
+  },
+  {
+   "shot": "mum_reply",
+   "start": 22.4,
+   "end": 24.213,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 22.42,
+     "hl": false
+    },
+    {
+     "w": "REPLIED",
+     "t": 22.634,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 23.033,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 23.246,
+     "hl": false
+    },
+    {
+     "w": "DRUNK",
+     "t": 23.46,
+     "hl": true
+    },
+    {
+     "w": "AGAIN?",
+     "t": 23.766,
+     "hl": false
+    }
+   ],
+   "text": "She replied, are you drunk again?"
+  },
+  {
+   "shot": "favourite",
+   "start": 24.213,
+   "end": 26.34,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 24.233,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 24.494,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 24.801,
+     "hl": false
+    },
+    {
+     "w": "NOW",
+     "t": 24.969,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 25.184,
+     "hl": false
+    },
+    {
+     "w": "FAVOURITE",
+     "t": 25.398,
+     "hl": true
+    },
+    {
+     "w": "CHILD",
+     "t": 25.892,
+     "hl": true
+    }
+   ],
+   "text": "Your phone is now her favourite child."
+  },
+  {
+   "shot": "follow",
+   "start": 26.34,
+   "end": 28.615,
+   "words": [
+    {
+     "w": "FOLLOW",
+     "t": 26.36,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 26.751,
+     "hl": false
+    },
+    {
+     "w": "MORE",
+     "t": 26.987,
+     "hl": false
+    }
+   ],
+   "text": "Follow for more."
+  }
+ ]
+}

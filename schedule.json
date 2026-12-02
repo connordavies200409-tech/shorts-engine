@@ -1,0 +1,72 @@
+{
+ "timezone": "Europe/London",
+ "platform": "TikTok via Buffer",
+ "slots_by_weekday": {
+  "Mon": "19:00",
+  "Tue": "18:00",
+  "Wed": "19:00",
+  "Thu": "19:00",
+  "Fri": "20:00",
+  "Sat": "17:00",
+  "Sun": "16:00"
+ },
+ "slot_notes": "Starting points from 2026 UK/global studies (UK evenings 7-10pm on weekdays; Saturday ~5pm; Sunday afternoon). Re-tune every week from the account's own Buffer/TikTok analytics once there are 2+ weeks of posts.",
+ "batch_1": [
+  {
+   "date": "2026-12-03",
+   "time": "19:00",
+   "episode": "ep1",
+   "title": "Drunk kebab run",
+   "caption": "the fridge has seen too much \ud83d\udc80 #fyp #drunk #3am #kebab #animation #relatable #funny #british",
+   "file": "1_12-03_drunk_kebab_run.mp4"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "20:00",
+   "episode": "ep4",
+   "title": "Walk home",
+   "caption": "maps said 10 minutes \ud83d\udc27 #fyp #drunk #pub #nightout #animation #relatable #funny #british",
+   "file": "2_12-04_walk_home.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:00",
+   "episode": "ep2",
+   "title": "Drunk text",
+   "caption": "my phone has more self control than me \ud83d\udc80 #fyp #drunk #2am #drunktext #animation #relatable #funny #british",
+   "file": "3_12-05_drunk_text.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "16:00",
+   "episode": "ep6",
+   "title": "Hangover",
+   "caption": "gary always has a room ready \ud83d\udc27 #fyp #hungover #sundaymorning #animation #relatable #funny #british",
+   "file": "4_12-06_hangover.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "19:00",
+   "episode": "ep3",
+   "title": "Geeked fridge",
+   "caption": "the cheese was right tho \ud83e\uddc0 #fyp #geeked #3am #munchies #animation #relatable #funny #british",
+   "file": "5_12-07_geeked_fridge.mp4"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:00",
+   "episode": "ep5",
+   "title": "Geeked mirror",
+   "caption": "he didn't even get me one \ud83d\ude14 #fyp #geeked #mirror #kebab #animation #relatable #funny #british",
+   "file": "6_12-08_geeked_mirror.mp4"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "19:00",
+   "episode": "ep7",
+   "title": "Kebab shop",
+   "caption": "extra garlic sauce on the fan pls \ud83c\udf00 #fyp #drunk #kebab #4am #animation #relatable #funny #british",
+   "file": "7_12-09_kebab_shop.mp4"
+  }
+ ]
+}

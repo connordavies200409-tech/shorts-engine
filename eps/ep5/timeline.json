@@ -1,0 +1,448 @@
+{
+ "duration": 21.751,
+ "lines": [
+  {
+   "shot": "look",
+   "start": 0.0,
+   "end": 2.34,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.289,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.641,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 0.951,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 1.139,
+     "hl": false
+    },
+    {
+     "w": "LOOK",
+     "t": 1.327,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 1.555,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.702,
+     "hl": false
+    },
+    {
+     "w": "MIRROR",
+     "t": 1.89,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, and you look in the mirror."
+  },
+  {
+   "shot": "blink",
+   "start": 2.34,
+   "end": 3.727,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 2.36,
+     "hl": false
+    },
+    {
+     "w": "REFLECTION",
+     "t": 2.637,
+     "hl": true
+    },
+    {
+     "w": "BLINKS",
+     "t": 3.211,
+     "hl": true
+    }
+   ],
+   "text": "Your reflection blinks."
+  },
+  {
+   "shot": "not_you",
+   "start": 3.727,
+   "end": 4.744,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 3.747,
+     "hl": false
+    },
+    {
+     "w": "DIDN'T",
+     "t": 3.969,
+     "hl": false
+    },
+    {
+     "w": "BLINK",
+     "t": 4.287,
+     "hl": true
+    }
+   ],
+   "text": "You didn't blink."
+  },
+  {
+   "shot": "wave",
+   "start": 4.744,
+   "end": 6.511,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 4.764,
+     "hl": false
+    },
+    {
+     "w": "WAVE",
+     "t": 4.991,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 5.267,
+     "hl": false
+    },
+    {
+     "w": "DOESN'T",
+     "t": 5.444,
+     "hl": false
+    },
+    {
+     "w": "WAVE",
+     "t": 5.819,
+     "hl": true
+    },
+    {
+     "w": "BACK",
+     "t": 6.095,
+     "hl": false
+    }
+   ],
+   "text": "You wave. It doesn't wave back."
+  },
+  {
+   "shot": "sort_life",
+   "start": 6.511,
+   "end": 8.201,
+   "words": [
+    {
+     "w": "IT",
+     "t": 6.531,
+     "hl": false
+    },
+    {
+     "w": "JUST",
+     "t": 6.683,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 6.92,
+     "hl": false
+    },
+    {
+     "w": "SORT",
+     "t": 7.156,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 7.393,
+     "hl": false
+    },
+    {
+     "w": "LIFE",
+     "t": 7.63,
+     "hl": true
+    },
+    {
+     "w": "OUT",
+     "t": 7.867,
+     "hl": false
+    }
+   ],
+   "text": "It just says, sort your life out."
+  },
+  {
+   "shot": "walk_off",
+   "start": 8.201,
+   "end": 9.264,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 8.221,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 8.469,
+     "hl": false
+    },
+    {
+     "w": "WALKS",
+     "t": 8.628,
+     "hl": true
+    },
+    {
+     "w": "OFF",
+     "t": 8.92,
+     "hl": false
+    }
+   ],
+   "text": "Then it walks off."
+  },
+  {
+   "shot": "empty",
+   "start": 9.264,
+   "end": 10.893,
+   "words": [
+    {
+     "w": "NOW",
+     "t": 9.284,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 9.509,
+     "hl": false
+    },
+    {
+     "w": "MIRROR'S",
+     "t": 9.734,
+     "hl": false
+    },
+    {
+     "w": "JUST",
+     "t": 10.155,
+     "hl": false
+    },
+    {
+     "w": "EMPTY",
+     "t": 10.43,
+     "hl": true
+    }
+   ],
+   "text": "Now the mirror's just empty."
+  },
+  {
+   "shot": "back",
+   "start": 10.893,
+   "end": 13.732,
+   "words": [
+    {
+     "w": "TEN",
+     "t": 10.913,
+     "hl": false
+    },
+    {
+     "w": "MINUTES",
+     "t": 11.158,
+     "hl": false
+    },
+    {
+     "w": "LATER",
+     "t": 11.615,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 11.966,
+     "hl": false
+    },
+    {
+     "w": "COMES",
+     "t": 12.157,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 12.508,
+     "hl": false
+    },
+    {
+     "w": "WITH",
+     "t": 12.806,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 13.103,
+     "hl": false
+    },
+    {
+     "w": "KEBAB",
+     "t": 13.242,
+     "hl": true
+    }
+   ],
+   "text": "Ten minutes later, it comes back. With a kebab."
+  },
+  {
+   "shot": "no_kebab",
+   "start": 13.732,
+   "end": 15.014,
+   "words": [
+    {
+     "w": "IT",
+     "t": 13.752,
+     "hl": false
+    },
+    {
+     "w": "DIDN'T",
+     "t": 13.921,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 14.229,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 14.444,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 14.659,
+     "hl": false
+    }
+   ],
+   "text": "It didn't get you one."
+  },
+  {
+   "shot": "betrayed",
+   "start": 15.014,
+   "end": 17.14,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 15.034,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 15.239,
+     "hl": false
+    },
+    {
+     "w": "NEVER",
+     "t": 15.488,
+     "hl": false
+    },
+    {
+     "w": "FELT",
+     "t": 15.781,
+     "hl": false
+    },
+    {
+     "w": "SO",
+     "t": 16.03,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 16.191,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "BETRAYED",
+     "t": 16.573,
+     "hl": true
+    }
+   ],
+   "text": "You have never felt so F*CK betrayed."
+  },
+  {
+   "shot": "monday",
+   "start": 17.14,
+   "end": 19.009,
+   "words": [
+    {
+     "w": "ON",
+     "t": 17.16,
+     "hl": false
+    },
+    {
+     "w": "MONDAY",
+     "t": 17.318,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 17.653,
+     "hl": false
+    },
+    {
+     "w": "GOES",
+     "t": 17.812,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 18.059,
+     "hl": false
+    },
+    {
+     "w": "WORK",
+     "t": 18.217,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 18.464,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 18.667,
+     "hl": false
+    }
+   ],
+   "text": "On Monday, it goes to work for you."
+  },
+  {
+   "shot": "promoted",
+   "start": 19.009,
+   "end": 21.751,
+   "words": [
+    {
+     "w": "AND",
+     "t": 19.029,
+     "hl": false
+    },
+    {
+     "w": "GETS",
+     "t": 19.257,
+     "hl": false
+    },
+    {
+     "w": "PROMOTED",
+     "t": 19.535,
+     "hl": true
+    }
+   ],
+   "text": "And gets promoted."
+  }
+ ]
+}

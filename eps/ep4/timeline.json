@@ -1,0 +1,473 @@
+{
+ "duration": 25.065,
+ "lines": [
+  {
+   "shot": "pub_exit",
+   "start": 0.0,
+   "end": 4.111,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "STUMBLE",
+     "t": 0.252,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 0.687,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 0.919,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.101,
+     "hl": false
+    },
+    {
+     "w": "PUB",
+     "t": 1.334,
+     "hl": true
+    },
+    {
+     "w": "AT",
+     "t": 1.566,
+     "hl": false
+    },
+    {
+     "w": "CLOSING",
+     "t": 1.748,
+     "hl": false
+    },
+    {
+     "w": "TIME",
+     "t": 2.182,
+     "hl": false
+    },
+    {
+     "w": "ABSOLUTELY",
+     "t": 2.465,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 3.051,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "STEAMING",
+     "t": 3.486,
+     "hl": true
+    }
+   ],
+   "text": "You stumble out of the pub at closing time, absolutely F*CK steaming."
+  },
+  {
+   "shot": "maps",
+   "start": 4.111,
+   "end": 6.127,
+   "words": [
+    {
+     "w": "MAPS",
+     "t": 4.131,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 4.396,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 4.661,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 4.926,
+     "hl": false
+    },
+    {
+     "w": "TEN",
+     "t": 5.097,
+     "hl": true
+    },
+    {
+     "w": "MINUTES",
+     "t": 5.315,
+     "hl": false
+    },
+    {
+     "w": "AWAY",
+     "t": 5.722,
+     "hl": false
+    }
+   ],
+   "text": "Maps says home is ten minutes away."
+  },
+  {
+   "shot": "easy",
+   "start": 6.127,
+   "end": 6.784,
+   "words": [
+    {
+     "w": "EASY",
+     "t": 6.147,
+     "hl": true
+    }
+   ],
+   "text": "Easy."
+  },
+  {
+   "shot": "walking",
+   "start": 6.784,
+   "end": 8.078,
+   "words": [
+    {
+     "w": "SO",
+     "t": 6.804,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 6.978,
+     "hl": false
+    },
+    {
+     "w": "START",
+     "t": 7.201,
+     "hl": false
+    },
+    {
+     "w": "WALKING",
+     "t": 7.521,
+     "hl": false
+    }
+   ],
+   "text": "So you start walking."
+  },
+  {
+   "shot": "hours",
+   "start": 8.078,
+   "end": 9.336,
+   "words": [
+    {
+     "w": "THREE",
+     "t": 8.098,
+     "hl": false
+    },
+    {
+     "w": "HOURS",
+     "t": 8.464,
+     "hl": false
+    },
+    {
+     "w": "LATER",
+     "t": 8.83,
+     "hl": false
+    }
+   ],
+   "text": "Three hours later,"
+  },
+  {
+   "shot": "antarctica",
+   "start": 9.336,
+   "end": 11.556,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 9.356,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 9.723,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 9.924,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 10.402,
+     "hl": true
+    },
+    {
+     "w": "AGAIN",
+     "t": 11.048,
+     "hl": true
+    }
+   ],
+   "text": "you're in F*CK Antarctica. Again."
+  },
+  {
+   "shot": "gary_stare",
+   "start": 11.556,
+   "end": 13.447,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 11.576,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 11.817,
+     "hl": false
+    },
+    {
+     "w": "PENGUIN",
+     "t": 12.015,
+     "hl": true
+    },
+    {
+     "w": "JUST",
+     "t": 12.385,
+     "hl": false
+    },
+    {
+     "w": "STARES",
+     "t": 12.626,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 12.954,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.109,
+     "hl": false
+    }
+   ],
+   "text": "Gary the penguin just stares at you."
+  },
+  {
+   "shot": "not_surprised",
+   "start": 13.447,
+   "end": 15.247,
+   "words": [
+    {
+     "w": "HE'S",
+     "t": 13.467,
+     "hl": false
+    },
+    {
+     "w": "NOT",
+     "t": 13.689,
+     "hl": false
+    },
+    {
+     "w": "EVEN",
+     "t": 13.911,
+     "hl": false
+    },
+    {
+     "w": "SURPRISED",
+     "t": 14.181,
+     "hl": false
+    },
+    {
+     "w": "ANYMORE",
+     "t": 14.692,
+     "hl": false
+    }
+   ],
+   "text": "He's not even surprised anymore."
+  },
+  {
+   "shot": "gary_point",
+   "start": 15.247,
+   "end": 16.547,
+   "words": [
+    {
+     "w": "HE",
+     "t": 15.267,
+     "hl": false
+    },
+    {
+     "w": "POINTS",
+     "t": 15.419,
+     "hl": false
+    },
+    {
+     "w": "OVER",
+     "t": 15.74,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 15.976,
+     "hl": false
+    },
+    {
+     "w": "HILL",
+     "t": 16.171,
+     "hl": false
+    }
+   ],
+   "text": "He points over the hill."
+  },
+  {
+   "shot": "house",
+   "start": 16.547,
+   "end": 18.977,
+   "words": [
+    {
+     "w": "AND",
+     "t": 16.567,
+     "hl": false
+    },
+    {
+     "w": "THERE'S",
+     "t": 16.774,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 17.116,
+     "hl": false
+    },
+    {
+     "w": "HOUSE",
+     "t": 17.369,
+     "hl": true
+    },
+    {
+     "w": "RIGHT",
+     "t": 17.666,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 17.963,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 18.26,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 18.423,
+     "hl": false
+    },
+    {
+     "w": "ICE",
+     "t": 18.63,
+     "hl": true
+    }
+   ],
+   "text": "And there's your house. Right there. On the ice."
+  },
+  {
+   "shot": "bed",
+   "start": 18.977,
+   "end": 20.749,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 18.997,
+     "hl": false
+    },
+    {
+     "w": "WALK",
+     "t": 19.183,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 19.41,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 19.556,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 19.742,
+     "hl": false
+    },
+    {
+     "w": "STRAIGHT",
+     "t": 19.888,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 20.277,
+     "hl": false
+    },
+    {
+     "w": "BED",
+     "t": 20.423,
+     "hl": true
+    }
+   ],
+   "text": "You walk in and go straight to bed."
+  },
+  {
+   "shot": "rent",
+   "start": 20.749,
+   "end": 25.065,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 20.769,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 21.08,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 21.28,
+     "hl": false
+    },
+    {
+     "w": "LANDLORD",
+     "t": 21.592,
+     "hl": true
+    },
+    {
+     "w": "NOW",
+     "t": 22.125,
+     "hl": false
+    },
+    {
+     "w": "RENT'S",
+     "t": 22.381,
+     "hl": false
+    },
+    {
+     "w": "DUE",
+     "t": 22.747,
+     "hl": false
+    },
+    {
+     "w": "FRIDAY",
+     "t": 23.003,
+     "hl": true
+    }
+   ],
+   "text": "Gary is your landlord now. Rent's due Friday."
+  }
+ ]
+}
