@@ -22,6 +22,13 @@ Paths in tts.py / mix.py / render.py / build.sh assume the project lives at /hom
 clone or symlink it there (`ln -s <clone> /home/claude/proj`). Chrome is at /usr/bin/google-chrome
 (if missing: `python3 -m playwright install chromium` and change executable_path in render.py).
 
+## Sound (since 3 Dec 2026)
+Connor adds a TikTok sound in the TikTok app on every post: https://www.tiktok.com/t/ZP95jKNYXoH8r-T26sI/
+So: videos are built WITHOUT the background music loop (mix.py MUSIC_GAIN defaults to 0; voice + SFX only),
+and Buffer posts are REMINDERS (schedulingType "notification"), not automatic: at post time Buffer pings his
+phone, TikTok opens with the video + caption, he adds the sound and posts. Remind him of the sound link in the
+approval message.
+
 ## Steps
 1. **Learn from last week.** Buffer `list_posts` (status sent, includeMetrics) for the channel. Note which
    episodes/times did best. Keep `schedule.json` slots unless one time clearly under-performs for 2+ weeks;
@@ -40,7 +47,7 @@ clone or symlink it there (`ln -s <clone> /home/claude/proj`). Chrome is at /usr
    "Approve all 7?". Do NOT schedule anything until he explicitly approves in this session.
    If he asks for changes, make them, re-push, and ask again.
 6. **Schedule** (after approval only): Buffer `create_post` per video, channelId above,
-   schedulingType automatic, mode customScheduled, dueAt with +00:00 (GMT) or +01:00 (BST),
+   schedulingType notification (reminder, so Connor can add the sound), mode customScheduled, dueAt with +00:00 (GMT) or +01:00 (BST),
    assets [{video:{url, metadata:{thumbnailOffset}}}], metadata {tiktok:{isAiGenerated:true}}.
    Free plan holds max 10 scheduled posts: check `list_posts` status scheduled first.
 7. Report back: what got scheduled and when, and last week's numbers in one or two lines.

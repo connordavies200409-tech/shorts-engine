@@ -148,7 +148,9 @@ v = np.zeros(N); v[:len(voice)] += voice[:N]
 # duck music under voice
 venv = lowpass(np.abs(v), 0.0008)
 duck = 1 - 0.55 * np.clip(venv / (venv.max() * 0.25), 0, 1)
-mix = v * 1.0 + fx * 0.9 + music * 0.55 * duck
+import os
+MUSIC_GAIN = float(os.environ.get('MUSIC_GAIN', '0'))
+mix = v * 1.0 + fx * 0.9 + music * MUSIC_GAIN * duck
 mix = mix[:int(dur * SR)]
 # fade end
 fade = int(0.4 * SR); mix[-fade:] *= np.linspace(1, 0, fade)
