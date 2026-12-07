@@ -105,6 +105,62 @@ def fan(d=1.5):
 KINDS = {'pop': pop, 'hic': hic, 'boing': boing, 'whoosh': lambda: whoosh(0.8), 'whoosh_s': lambda: whoosh(0.45), 'sob': sob,
          'ding': lambda: np.concatenate([bell(660), np.zeros(int(0.42 * SR))])[:int(0.42 * SR)], 'dong': lambda: bell(523, 1.3),
          'bonk': bonk, 'ring': ring, 'thud': thud, 'notif': notif, 'glass': glass, 'scurry': scurry, 'fan': fan}
+
+# ---- horror kit (only used by scripts that ask for it) ----
+def sting():
+    n = int(1.6 * SR); t = np.arange(n) / SR
+    s = sum(np.sin(2 * np.pi * f * t + rng.random() * 6) for f in (311, 329.6, 466, 493.9, 622))
+    s += 0.6 * lowpass(rng.standard_normal(n), 0.2)
+    return 0.16 * s * env(n, 0.004, 0.55)
+def creak():
+    n = int(1.1 * SR); t = np.arange(n) / SR
+    f = 95 + 40 * np.sin(2 * np.pi * 0.9 * t) + 15 * np.sin(2 * np.pi * 7 * t)
+    pulses = (np.sin(2 * np.pi * np.cumsum(f) / SR) > 0.6).astype(float)
+    return 0.35 * lowpass(pulses * (0.5 + 0.5 * rng.random(n)), 0.25) * np.sin(np.pi * t / t[-1])
+def heartbeat():
+    out = np.zeros(int(1.4 * SR))
+    for k, (o, g) in enumerate([(0.0, 1.0), (0.22, 0.7), (0.7, 1.0), (0.92, 0.7)]):
+        n = int(0.2 * SR); t = np.arange(n) / SR
+        b = g * np.sin(2 * np.pi * (55 - t * 60) * t) * env(n, 0.004, 0.06)
+        i = int(o * SR); out[i:i + n] += b
+    return 0.9 * out
+def thunder():
+    n = int(3.2 * SR); t = np.arange(n) / SR
+    s = lowpass(rng.standard_normal(n), 0.02) * 2.2 + 0.4 * lowpass(rng.standard_normal(n), 0.12) * env(n, 0.002, 0.15)
+    return 1.1 * s * np.minimum(1, t / 0.02) * np.exp(-t / 1.1) * (0.7 + 0.3 * np.sin(t * 9))
+def drip():
+    n = int(0.25 * SR); t = np.arange(n) / SR
+    f = 900 + 1400 * np.exp(-t * 40)
+    return 0.3 * np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.001, 0.03)
+def howl():
+    n = int(2.6 * SR); t = np.arange(n) / SR
+    f = 330 + 140 * np.sin(np.pi * t / t[-1]) + 6 * np.sin(2 * np.pi * 5 * t)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.3 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+    return 0.22 * s * np.sin(np.pi * t / t[-1]) ** 0.7
+def horn():
+    n = int(2.0 * SR); t = np.arange(n) / SR
+    s = np.sign(np.sin(2 * np.pi * 110 * t)) * 0.4 + np.sin(2 * np.pi * 110 * t) + 0.5 * np.sin(2 * np.pi * 164.8 * t)
+    return 0.12 * lowpass(s, 0.08) * 6 * np.minimum(1, t / 0.15) * np.minimum(1, (t[-1] - t) / 0.3)
+def waves():
+    n = int(4.0 * SR); t = np.arange(n) / SR
+    return 0.9 * lowpass(rng.standard_normal(n), 0.03) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.35 * t)) * np.sin(np.pi * t / t[-1])
+def door_slam():
+    a = thud(); b = bonk(); out = np.zeros(max(len(a), len(b))); out[:len(a)] += 1.2 * a; out[:len(b)] += 0.6 * b
+    return out
+def whisper():
+    n = int(1.4 * SR); t = np.arange(n) / SR
+    s = rng.standard_normal(n); out = np.zeros(n); y = 0
+    a = 0.08 + 0.06 * np.sin(2 * np.pi * 3 * t) ** 2
+    for i in range(n):
+        y += a[i] * (s[i] - y); out[i] = s[i] - y
+    return 0.35 * out * np.sin(np.pi * t / t[-1]) * (0.6 + 0.4 * np.sin(2 * np.pi * 6 * t))
+def knock3():
+    out = np.zeros(int(1.0 * SR))
+    for o in (0.0, 0.28, 0.56):
+        k = thud(); i = int(o * SR); out[i:i + len(k)] += k[:len(out) - i]
+    return out
+KINDS.update({'sting': sting, 'creak': creak, 'heart': heartbeat, 'thunder': thunder, 'drip': drip, 'howl': howl,
+              'horn': horn, 'waves': waves, 'slam': door_slam, 'whisper': whisper, 'knock3': knock3})
 for cue in S.SFX:
     shot, when, kind = cue[0], cue[1], cue[2]
     g = cue[3] if len(cue) > 3 else 1.0
@@ -144,13 +200,38 @@ for b in range(nbeats):
     ii = int((tb + beat / 2) * SR); jj = min(N, ii + n)
     if ii < N: music[ii:jj] += h[:jj - ii]
 
+
+# horror ambience bed (script sets AMBIENCE = {'drone': g, 'wind': g, 'rain': g})
+AMB = getattr(S, 'AMBIENCE', None)
+amb = np.zeros(N)
+if AMB:
+    t = np.arange(N) / SR
+    if AMB.get('drone'):
+        root = AMB.get('root', 49.0)
+        d = sum(np.sin(2 * np.pi * root * m * t + p) * a for m, a, p in ((1, 1, 0), (1.007, 0.8, 1), (1.5, 0.35, 2), (2.01, 0.25, 3), (2.38, 0.12, 4)))
+        d *= 0.75 + 0.25 * np.sin(2 * np.pi * 0.07 * t)
+        amb += AMB['drone'] * 0.18 * d
+    if AMB.get('wind'):
+        w = lowpass(rng.standard_normal(N), 0.012) * (0.55 + 0.45 * np.sin(2 * np.pi * 0.11 * t) * np.sin(2 * np.pi * 0.043 * t + 1))
+        amb += AMB['wind'] * 1.6 * w
+    if AMB.get('rain'):
+        r = rng.standard_normal(N); r = r - lowpass(r, 0.3)
+        amb += AMB['rain'] * 0.12 * r
+    fi = int(1.0 * SR); amb[:fi] *= np.linspace(0, 1, fi)
 v = np.zeros(N); v[:len(voice)] += voice[:N]
 # duck music under voice
 venv = lowpass(np.abs(v), 0.0008)
 duck = 1 - 0.55 * np.clip(venv / (venv.max() * 0.25), 0, 1)
 import os
 MUSIC_GAIN = float(os.environ.get('MUSIC_GAIN', '0'))
-mix = v * 1.0 + fx * 0.9 + music * MUSIC_GAIN * duck
+amb_duck = 1 - 0.35 * np.clip(venv / (venv.max() * 0.25), 0, 1) if AMB else 1
+if AMB:
+    # horror: keep the narration on top; duck effects under speech too, then soft-limit
+    fx_duck = 1 - 0.45 * np.clip(venv / (venv.max() * 0.25), 0, 1)
+    mix = v * 1.0 + fx * 0.5 * fx_duck + amb * 0.45 * amb_duck
+    mix = np.tanh(mix * 1.6) / 1.6
+else:
+    mix = v * 1.0 + fx * 0.9 + music * MUSIC_GAIN * duck + amb * amb_duck
 mix = mix[:int(dur * SR)]
 # fade end
 fade = int(0.4 * SR); mix[-fade:] *= np.linspace(1, 0, fade)

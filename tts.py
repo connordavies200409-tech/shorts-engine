@@ -10,7 +10,7 @@ LINES, HIGHLIGHT = S.LINES, S.HIGHLIGHT
 SR = 24000
 k = Kokoro("/home/claude/proj/models/kokoro-v1.0.onnx", "/home/claude/proj/models/voices-v1.0.bin")
 SPEAK = {"3am": "three A M", "2am": "two A M", "4am": "four A M"}
-GAP = 0.10
+GAP = getattr(S, "GAP", 0.10)
 BLEEP = 0.36
 
 def trim(a, thr=0.012):
@@ -44,8 +44,10 @@ def bleep(dur):
 audio = []
 cur = 0.0
 timeline = []
-for shot, voice, text in LINES:
-    speed = 1.12 if voice.startswith("am") else 1.05
+for ln in LINES:
+    shot, voice, text = ln[:3]
+    pause = ln[3] if len(ln) > 3 else 0.0
+    speed = getattr(S, "SPEED", None) or (1.12 if voice.startswith("am") else 1.05)
     spoken = text.replace("F*CK", "fucking")
     a = synth(spoken, voice, speed)
     ws = words_of(spoken)
@@ -61,7 +63,7 @@ for shot, voice, text in LINES:
         else:
             line_words.append({"w": w, "t": round(float(st), 3)})
     audio.append(a); cur += dur
-    audio.append(np.zeros(int(GAP * SR), np.float32)); cur += GAP
+    audio.append(np.zeros(int((GAP + pause) * SR), np.float32)); cur += GAP + pause
     for w in line_words:
         w["hl"] = w["w"].strip("?") in HIGHLIGHT or w["w"] in HIGHLIGHT
         if w.get("bleep"): w["hl"] = False

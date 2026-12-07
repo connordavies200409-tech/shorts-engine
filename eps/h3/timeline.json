@@ -1,0 +1,883 @@
+{
+ "duration": 61.935,
+ "lines": [
+  {
+   "shot": "date",
+   "start": 0.0,
+   "end": 4.372,
+   "words": [
+    {
+     "w": "FEBRUARY",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "NINETEEN",
+     "t": 0.638,
+     "hl": true
+    },
+    {
+     "w": "FIFTY",
+     "t": 1.257,
+     "hl": true
+    },
+    {
+     "w": "NINE",
+     "t": 1.682,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 2.043,
+     "hl": false
+    },
+    {
+     "w": "URAL",
+     "t": 2.339,
+     "hl": true
+    },
+    {
+     "w": "MOUNTAINS",
+     "t": 2.7,
+     "hl": false
+    },
+    {
+     "w": "RUSSIA",
+     "t": 3.383,
+     "hl": false
+    }
+   ],
+   "text": "February, nineteen fifty nine. The Ural Mountains, Russia."
+  },
+  {
+   "shot": "missing",
+   "start": 4.372,
+   "end": 7.894,
+   "words": [
+    {
+     "w": "NINE",
+     "t": 4.392,
+     "hl": true
+    },
+    {
+     "w": "HIKERS",
+     "t": 4.695,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 5.107,
+     "hl": false
+    },
+    {
+     "w": "GONE",
+     "t": 5.41,
+     "hl": false
+    },
+    {
+     "w": "MISSING",
+     "t": 5.713,
+     "hl": true
+    },
+    {
+     "w": "YOU'RE",
+     "t": 6.178,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 6.536,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.73,
+     "hl": false
+    },
+    {
+     "w": "SEARCH",
+     "t": 6.979,
+     "hl": true
+    },
+    {
+     "w": "TEAM",
+     "t": 7.391,
+     "hl": false
+    }
+   ],
+   "text": "Nine hikers have gone missing. You're on the search team."
+  },
+  {
+   "shot": "slope",
+   "start": 7.894,
+   "end": 12.112,
+   "words": [
+    {
+     "w": "ON",
+     "t": 7.914,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 8.109,
+     "hl": false
+    },
+    {
+     "w": "SLOPE",
+     "t": 8.25,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 8.608,
+     "hl": false
+    },
+    {
+     "w": "LOCALS",
+     "t": 8.857,
+     "hl": false
+    },
+    {
+     "w": "CALL",
+     "t": 9.269,
+     "hl": false
+    },
+    {
+     "w": "DEAD",
+     "t": 9.573,
+     "hl": true
+    },
+    {
+     "w": "MOUNTAIN",
+     "t": 9.877,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 10.397,
+     "hl": false
+    },
+    {
+     "w": "FIND",
+     "t": 10.646,
+     "hl": false
+    },
+    {
+     "w": "THEIR",
+     "t": 10.95,
+     "hl": false
+    },
+    {
+     "w": "TENT",
+     "t": 11.308,
+     "hl": true
+    }
+   ],
+   "text": "On a slope the locals call Dead Mountain, you find their tent."
+  },
+  {
+   "shot": "cut",
+   "start": 12.112,
+   "end": 15.491,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 12.132,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 12.411,
+     "hl": false
+    },
+    {
+     "w": "SLASHED",
+     "t": 12.75,
+     "hl": true
+    },
+    {
+     "w": "OPEN",
+     "t": 13.272,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 13.611,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 13.951,
+     "hl": false
+    },
+    {
+     "w": "INSIDE",
+     "t": 14.23,
+     "hl": true
+    }
+   ],
+   "text": "It's been slashed open. From the inside."
+  },
+  {
+   "shot": "boots",
+   "start": 15.491,
+   "end": 18.831,
+   "words": [
+    {
+     "w": "THEIR",
+     "t": 15.511,
+     "hl": false
+    },
+    {
+     "w": "BOOTS",
+     "t": 15.854,
+     "hl": true
+    },
+    {
+     "w": "ARE",
+     "t": 16.197,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 16.437,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 16.78,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 16.967,
+     "hl": false
+    },
+    {
+     "w": "THEIR",
+     "t": 17.31,
+     "hl": false
+    },
+    {
+     "w": "COATS",
+     "t": 17.653,
+     "hl": false
+    },
+    {
+     "w": "THEIR",
+     "t": 17.997,
+     "hl": false
+    },
+    {
+     "w": "FOOD",
+     "t": 18.34,
+     "hl": false
+    }
+   ],
+   "text": "Their boots are still in there. Their coats. Their food."
+  },
+  {
+   "shot": "prints",
+   "start": 18.831,
+   "end": 23.309,
+   "words": [
+    {
+     "w": "OUTSIDE",
+     "t": 18.851,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 19.317,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 19.674,
+     "hl": false
+    },
+    {
+     "w": "FOOTPRINTS",
+     "t": 19.923,
+     "hl": true
+    },
+    {
+     "w": "NINE",
+     "t": 20.552,
+     "hl": true
+    },
+    {
+     "w": "PEOPLE",
+     "t": 20.855,
+     "hl": false
+    },
+    {
+     "w": "WALKING",
+     "t": 21.267,
+     "hl": false
+    },
+    {
+     "w": "AWAY",
+     "t": 21.733,
+     "hl": false
+    },
+    {
+     "w": "DOWN",
+     "t": 22.036,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 22.34,
+     "hl": false
+    },
+    {
+     "w": "MOUNTAIN",
+     "t": 22.589,
+     "hl": true
+    }
+   ],
+   "text": "Outside, there are footprints. Nine people, walking away down the mountain."
+  },
+  {
+   "shot": "socks",
+   "start": 23.309,
+   "end": 26.009,
+   "words": [
+    {
+     "w": "IN",
+     "t": 23.329,
+     "hl": false
+    },
+    {
+     "w": "THEIR",
+     "t": 23.519,
+     "hl": false
+    },
+    {
+     "w": "SOCKS",
+     "t": 23.869,
+     "hl": true
+    },
+    {
+     "w": "SOME",
+     "t": 24.218,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 24.514,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 24.705,
+     "hl": false
+    },
+    {
+     "w": "BAREFOOT",
+     "t": 25.001,
+     "hl": true
+    }
+   ],
+   "text": "In their socks. Some of them barefoot."
+  },
+  {
+   "shot": "cold",
+   "start": 26.009,
+   "end": 28.779,
+   "words": [
+    {
+     "w": "IT",
+     "t": 26.029,
+     "hl": false
+    },
+    {
+     "w": "WAS",
+     "t": 26.212,
+     "hl": false
+    },
+    {
+     "w": "NEARLY",
+     "t": 26.447,
+     "hl": false
+    },
+    {
+     "w": "MINUS",
+     "t": 26.834,
+     "hl": false
+    },
+    {
+     "w": "THIRTY",
+     "t": 27.17,
+     "hl": true
+    },
+    {
+     "w": "THAT",
+     "t": 27.557,
+     "hl": false
+    },
+    {
+     "w": "NIGHT",
+     "t": 27.843,
+     "hl": false
+    }
+   ],
+   "text": "It was nearly minus thirty that night."
+  },
+  {
+   "shot": "tree",
+   "start": 28.779,
+   "end": 33.721,
+   "words": [
+    {
+     "w": "A",
+     "t": 28.799,
+     "hl": false
+    },
+    {
+     "w": "MILE",
+     "t": 28.957,
+     "hl": false
+    },
+    {
+     "w": "DOWNHILL",
+     "t": 29.299,
+     "hl": false
+    },
+    {
+     "w": "UNDER",
+     "t": 29.885,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 30.287,
+     "hl": false
+    },
+    {
+     "w": "CEDAR",
+     "t": 30.446,
+     "hl": true
+    },
+    {
+     "w": "TREE",
+     "t": 30.849,
+     "hl": false
+    },
+    {
+     "w": "THERE'S",
+     "t": 31.19,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 31.654,
+     "hl": false
+    },
+    {
+     "w": "REMAINS",
+     "t": 31.935,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 32.459,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 32.679,
+     "hl": false
+    },
+    {
+     "w": "TINY",
+     "t": 32.838,
+     "hl": false
+    },
+    {
+     "w": "FIRE",
+     "t": 33.179,
+     "hl": true
+    }
+   ],
+   "text": "A mile downhill, under a cedar tree, there's the remains of a tiny fire."
+  },
+  {
+   "shot": "two",
+   "start": 33.721,
+   "end": 36.093,
+   "words": [
+    {
+     "w": "THAT'S",
+     "t": 33.741,
+     "hl": false
+    },
+    {
+     "w": "WHERE",
+     "t": 34.019,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 34.297,
+     "hl": false
+    },
+    {
+     "w": "FIND",
+     "t": 34.491,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 34.727,
+     "hl": false
+    },
+    {
+     "w": "FIRST",
+     "t": 34.921,
+     "hl": true
+    },
+    {
+     "w": "TWO",
+     "t": 35.199,
+     "hl": true
+    }
+   ],
+   "text": "That's where you find the first two."
+  },
+  {
+   "shot": "three",
+   "start": 36.093,
+   "end": 40.956,
+   "words": [
+    {
+     "w": "THREE",
+     "t": 36.113,
+     "hl": false
+    },
+    {
+     "w": "MORE",
+     "t": 36.453,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 36.742,
+     "hl": false
+    },
+    {
+     "w": "LYING",
+     "t": 36.978,
+     "hl": false
+    },
+    {
+     "w": "BETWEEN",
+     "t": 37.318,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 37.761,
+     "hl": false
+    },
+    {
+     "w": "TREE",
+     "t": 37.998,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 38.286,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 38.523,
+     "hl": false
+    },
+    {
+     "w": "TENT",
+     "t": 38.76,
+     "hl": true
+    },
+    {
+     "w": "FACING",
+     "t": 39.048,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 39.439,
+     "hl": true
+    },
+    {
+     "w": "TOWARDS",
+     "t": 39.728,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 40.171,
+     "hl": false
+    }
+   ],
+   "text": "Three more are lying between the tree and the tent. Facing back towards it."
+  },
+  {
+   "shot": "may",
+   "start": 40.956,
+   "end": 44.798,
+   "words": [
+    {
+     "w": "THE",
+     "t": 40.976,
+     "hl": false
+    },
+    {
+     "w": "LAST",
+     "t": 41.255,
+     "hl": false
+    },
+    {
+     "w": "FOUR",
+     "t": 41.596,
+     "hl": false
+    },
+    {
+     "w": "AREN'T",
+     "t": 41.936,
+     "hl": false
+    },
+    {
+     "w": "FOUND",
+     "t": 42.337,
+     "hl": false
+    },
+    {
+     "w": "UNTIL",
+     "t": 42.738,
+     "hl": false
+    },
+    {
+     "w": "MAY",
+     "t": 43.139,
+     "hl": true
+    },
+    {
+     "w": "DEEP",
+     "t": 43.419,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 43.759,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 43.978,
+     "hl": false
+    },
+    {
+     "w": "RAVINE",
+     "t": 44.136,
+     "hl": true
+    }
+   ],
+   "text": "The last four aren't found until May. Deep in a ravine."
+  },
+  {
+   "shot": "injuries",
+   "start": 44.798,
+   "end": 48.121,
+   "words": [
+    {
+     "w": "SOME",
+     "t": 44.818,
+     "hl": false
+    },
+    {
+     "w": "HAD",
+     "t": 45.173,
+     "hl": false
+    },
+    {
+     "w": "INJURIES",
+     "t": 45.465,
+     "hl": false
+    },
+    {
+     "w": "NOBODY",
+     "t": 46.074,
+     "hl": false
+    },
+    {
+     "w": "COULD",
+     "t": 46.556,
+     "hl": false
+    },
+    {
+     "w": "EXPLAIN",
+     "t": 46.975,
+     "hl": true
+    }
+   ],
+   "text": "Some had injuries nobody could explain."
+  },
+  {
+   "shot": "avalanche",
+   "start": 48.121,
+   "end": 52.366,
+   "words": [
+    {
+     "w": "INVESTIGATORS",
+     "t": 48.141,
+     "hl": false
+    },
+    {
+     "w": "NOW",
+     "t": 49.098,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 49.4,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 49.701,
+     "hl": false
+    },
+    {
+     "w": "WAS",
+     "t": 49.937,
+     "hl": false
+    },
+    {
+     "w": "PROBABLY",
+     "t": 50.239,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 50.868,
+     "hl": false
+    },
+    {
+     "w": "SMALL",
+     "t": 51.039,
+     "hl": false
+    },
+    {
+     "w": "AVALANCHE",
+     "t": 51.472,
+     "hl": true
+    }
+   ],
+   "text": "Investigators now say it was probably a small avalanche."
+  },
+  {
+   "shot": "but",
+   "start": 52.366,
+   "end": 55.249,
+   "words": [
+    {
+     "w": "BUT",
+     "t": 52.386,
+     "hl": false
+    },
+    {
+     "w": "WHATEVER",
+     "t": 52.642,
+     "hl": false
+    },
+    {
+     "w": "HAPPENED",
+     "t": 53.174,
+     "hl": false
+    },
+    {
+     "w": "INSIDE",
+     "t": 53.707,
+     "hl": true
+    },
+    {
+     "w": "THAT",
+     "t": 54.128,
+     "hl": false
+    },
+    {
+     "w": "TENT",
+     "t": 54.439,
+     "hl": true
+    }
+   ],
+   "text": "But whatever happened inside that tent,"
+  },
+  {
+   "shot": "safer",
+   "start": 55.249,
+   "end": 61.935,
+   "words": [
+    {
+     "w": "NINE",
+     "t": 55.269,
+     "hl": true
+    },
+    {
+     "w": "PEOPLE",
+     "t": 55.613,
+     "hl": false
+    },
+    {
+     "w": "DECIDED",
+     "t": 56.078,
+     "hl": false
+    },
+    {
+     "w": "THAT",
+     "t": 56.605,
+     "hl": false
+    },
+    {
+     "w": "MINUS",
+     "t": 56.949,
+     "hl": false
+    },
+    {
+     "w": "THIRTY",
+     "t": 57.353,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 57.819,
+     "hl": false
+    },
+    {
+     "w": "THEIR",
+     "t": 58.04,
+     "hl": false
+    },
+    {
+     "w": "SOCKS",
+     "t": 58.444,
+     "hl": true
+    },
+    {
+     "w": "WAS",
+     "t": 58.849,
+     "hl": false
+    },
+    {
+     "w": "SAFER",
+     "t": 59.131,
+     "hl": true
+    }
+   ],
+   "text": "nine people decided that minus thirty, in their socks, was safer."
+  }
+ ]
+}

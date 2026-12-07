@@ -1,0 +1,976 @@
+{
+ "duration": 64.644,
+ "lines": [
+  {
+   "shot": "date",
+   "start": 0.0,
+   "end": 4.383,
+   "words": [
+    {
+     "w": "AUGUST",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 0.483,
+     "hl": false
+    },
+    {
+     "w": "FOURTH",
+     "t": 0.763,
+     "hl": false
+    },
+    {
+     "w": "FIFTEEN",
+     "t": 1.226,
+     "hl": true
+    },
+    {
+     "w": "SEVENTY",
+     "t": 1.75,
+     "hl": true
+    },
+    {
+     "w": "SEVEN",
+     "t": 2.274,
+     "hl": true
+    },
+    {
+     "w": "BUNGAY",
+     "t": 2.677,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 3.14,
+     "hl": false
+    },
+    {
+     "w": "SUFFOLK",
+     "t": 3.359,
+     "hl": true
+    }
+   ],
+   "text": "August the fourth, fifteen seventy seven. Bungay, in Suffolk."
+  },
+  {
+   "shot": "church",
+   "start": 4.383,
+   "end": 6.975,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 4.403,
+     "hl": false
+    },
+    {
+     "w": "SUNDAY",
+     "t": 4.656,
+     "hl": false
+    },
+    {
+     "w": "MORNING",
+     "t": 5.073,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 5.545,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 5.798,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 6.16,
+     "hl": false
+    },
+    {
+     "w": "CHURCH",
+     "t": 6.358,
+     "hl": true
+    }
+   ],
+   "text": "It's Sunday morning, and you're in church."
+  },
+  {
+   "shot": "storm",
+   "start": 6.975,
+   "end": 11.43,
+   "words": [
+    {
+     "w": "OUTSIDE",
+     "t": 6.995,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.5,
+     "hl": false
+    },
+    {
+     "w": "SKY",
+     "t": 7.769,
+     "hl": false
+    },
+    {
+     "w": "TURNS",
+     "t": 8.039,
+     "hl": false
+    },
+    {
+     "w": "BLACK",
+     "t": 8.426,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 8.813,
+     "hl": false
+    },
+    {
+     "w": "WORST",
+     "t": 9.083,
+     "hl": false
+    },
+    {
+     "w": "STORM",
+     "t": 9.47,
+     "hl": true
+    },
+    {
+     "w": "ANYONE",
+     "t": 9.857,
+     "hl": false
+    },
+    {
+     "w": "HAS",
+     "t": 10.303,
+     "hl": false
+    },
+    {
+     "w": "EVER",
+     "t": 10.573,
+     "hl": false
+    },
+    {
+     "w": "SEEN",
+     "t": 10.901,
+     "hl": false
+    }
+   ],
+   "text": "Outside, the sky turns black. The worst storm anyone has ever seen."
+  },
+  {
+   "shot": "dark",
+   "start": 11.43,
+   "end": 14.856,
+   "words": [
+    {
+     "w": "THUNDER",
+     "t": 11.45,
+     "hl": true
+    },
+    {
+     "w": "SHAKES",
+     "t": 11.944,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 12.381,
+     "hl": false
+    },
+    {
+     "w": "WALLS",
+     "t": 12.646,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 13.025,
+     "hl": false
+    },
+    {
+     "w": "CANDLES",
+     "t": 13.29,
+     "hl": true
+    },
+    {
+     "w": "GO",
+     "t": 13.785,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 13.992,
+     "hl": false
+    }
+   ],
+   "text": "Thunder shakes the walls. The candles go out."
+  },
+  {
+   "shot": "doors",
+   "start": 14.856,
+   "end": 17.208,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 14.876,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 15.256,
+     "hl": false
+    },
+    {
+     "w": "DOORS",
+     "t": 15.568,
+     "hl": true
+    },
+    {
+     "w": "FLY",
+     "t": 16.016,
+     "hl": false
+    },
+    {
+     "w": "OPEN",
+     "t": 16.328,
+     "hl": false
+    }
+   ],
+   "text": "Then the doors fly open."
+  },
+  {
+   "shot": "dog",
+   "start": 17.208,
+   "end": 20.08,
+   "words": [
+    {
+     "w": "AND",
+     "t": 17.228,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 17.518,
+     "hl": false
+    },
+    {
+     "w": "HUGE",
+     "t": 17.681,
+     "hl": false
+    },
+    {
+     "w": "BLACK",
+     "t": 18.033,
+     "hl": true
+    },
+    {
+     "w": "DOG",
+     "t": 18.449,
+     "hl": true
+    },
+    {
+     "w": "WALKS",
+     "t": 18.738,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 19.153,
+     "hl": false
+    }
+   ],
+   "text": "And a huge black dog walks in."
+  },
+  {
+   "shot": "aisle",
+   "start": 20.08,
+   "end": 23.552,
+   "words": [
+    {
+     "w": "IT",
+     "t": 20.1,
+     "hl": false
+    },
+    {
+     "w": "RUNS",
+     "t": 20.28,
+     "hl": false
+    },
+    {
+     "w": "DOWN",
+     "t": 20.56,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 20.84,
+     "hl": false
+    },
+    {
+     "w": "AISLE",
+     "t": 21.07,
+     "hl": true
+    },
+    {
+     "w": "STRAIGHT",
+     "t": 21.401,
+     "hl": false
+    },
+    {
+     "w": "BETWEEN",
+     "t": 21.881,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 22.311,
+     "hl": false
+    },
+    {
+     "w": "PEOPLE",
+     "t": 22.541,
+     "hl": false
+    },
+    {
+     "w": "PRAYING",
+     "t": 22.922,
+     "hl": false
+    }
+   ],
+   "text": "It runs down the aisle, straight between the people praying."
+  },
+  {
+   "shot": "two_men",
+   "start": 23.552,
+   "end": 28.071,
+   "words": [
+    {
+     "w": "TWO",
+     "t": 23.572,
+     "hl": false
+    },
+    {
+     "w": "MEN",
+     "t": 23.825,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 24.079,
+     "hl": false
+    },
+    {
+     "w": "KNEELING",
+     "t": 24.332,
+     "hl": true
+    },
+    {
+     "w": "AS",
+     "t": 24.861,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 25.059,
+     "hl": false
+    },
+    {
+     "w": "PASSES",
+     "t": 25.257,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 25.676,
+     "hl": false
+    },
+    {
+     "w": "THEY",
+     "t": 25.984,
+     "hl": false
+    },
+    {
+     "w": "NEVER",
+     "t": 26.293,
+     "hl": true
+    },
+    {
+     "w": "GET",
+     "t": 26.656,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 26.91,
+     "hl": false
+    },
+    {
+     "w": "AGAIN",
+     "t": 27.108,
+     "hl": false
+    }
+   ],
+   "text": "Two men are kneeling as it passes them. They never get up again."
+  },
+  {
+   "shot": "another",
+   "start": 28.071,
+   "end": 31.251,
+   "words": [
+    {
+     "w": "ANOTHER",
+     "t": 28.091,
+     "hl": false
+    },
+    {
+     "w": "MAN",
+     "t": 28.556,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 28.804,
+     "hl": false
+    },
+    {
+     "w": "LEFT",
+     "t": 28.999,
+     "hl": false
+    },
+    {
+     "w": "SHRIVELLED",
+     "t": 29.301,
+     "hl": false
+    },
+    {
+     "w": "LIKE",
+     "t": 29.928,
+     "hl": false
+    },
+    {
+     "w": "BURNT",
+     "t": 30.23,
+     "hl": false
+    },
+    {
+     "w": "LEATHER",
+     "t": 30.587,
+     "hl": true
+    }
+   ],
+   "text": "Another man is left shrivelled, like burnt leather."
+  },
+  {
+   "shot": "gone",
+   "start": 31.251,
+   "end": 33.123,
+   "words": [
+    {
+     "w": "AND",
+     "t": 31.271,
+     "hl": false
+    },
+    {
+     "w": "THEN",
+     "t": 31.531,
+     "hl": false
+    },
+    {
+     "w": "IT'S",
+     "t": 31.847,
+     "hl": false
+    },
+    {
+     "w": "GONE",
+     "t": 32.107,
+     "hl": true
+    }
+   ],
+   "text": "And then it's gone."
+  },
+  {
+   "shot": "blythburgh",
+   "start": 33.123,
+   "end": 38.248,
+   "words": [
+    {
+     "w": "THAT",
+     "t": 33.143,
+     "hl": false
+    },
+    {
+     "w": "SAME",
+     "t": 33.457,
+     "hl": false
+    },
+    {
+     "w": "MORNING",
+     "t": 33.772,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 34.254,
+     "hl": false
+    },
+    {
+     "w": "BURSTS",
+     "t": 34.456,
+     "hl": false
+    },
+    {
+     "w": "INTO",
+     "t": 34.883,
+     "hl": false
+    },
+    {
+     "w": "ANOTHER",
+     "t": 35.197,
+     "hl": false
+    },
+    {
+     "w": "CHURCH",
+     "t": 35.68,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 36.106,
+     "hl": false
+    },
+    {
+     "w": "FEW",
+     "t": 36.252,
+     "hl": false
+    },
+    {
+     "w": "MILES",
+     "t": 36.511,
+     "hl": false
+    },
+    {
+     "w": "AWAY",
+     "t": 36.881,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 37.195,
+     "hl": false
+    },
+    {
+     "w": "BLYTHBURGH",
+     "t": 37.397,
+     "hl": true
+    }
+   ],
+   "text": "That same morning, it bursts into another church, a few miles away in Blythburgh."
+  },
+  {
+   "shot": "spire",
+   "start": 38.248,
+   "end": 41.709,
+   "words": [
+    {
+     "w": "TWO",
+     "t": 38.268,
+     "hl": false
+    },
+    {
+     "w": "MORE",
+     "t": 38.513,
+     "hl": false
+    },
+    {
+     "w": "PEOPLE",
+     "t": 38.81,
+     "hl": false
+    },
+    {
+     "w": "DIE",
+     "t": 39.214,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 39.458,
+     "hl": false
+    },
+    {
+     "w": "SPIRE",
+     "t": 39.703,
+     "hl": true
+    },
+    {
+     "w": "CRASHES",
+     "t": 40.053,
+     "hl": false
+    },
+    {
+     "w": "THROUGH",
+     "t": 40.51,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 40.967,
+     "hl": false
+    },
+    {
+     "w": "ROOF",
+     "t": 41.211,
+     "hl": false
+    }
+   ],
+   "text": "Two more people die. The spire crashes through the roof."
+  },
+  {
+   "shot": "marks",
+   "start": 41.709,
+   "end": 47.626,
+   "words": [
+    {
+     "w": "ON",
+     "t": 41.729,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 41.934,
+     "hl": false
+    },
+    {
+     "w": "CHURCH",
+     "t": 42.196,
+     "hl": true
+    },
+    {
+     "w": "DOOR",
+     "t": 42.629,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 42.948,
+     "hl": false
+    },
+    {
+     "w": "LEAVES",
+     "t": 43.153,
+     "hl": false
+    },
+    {
+     "w": "BLACK",
+     "t": 43.586,
+     "hl": true
+    },
+    {
+     "w": "SCORCH",
+     "t": 43.962,
+     "hl": true
+    },
+    {
+     "w": "MARKS",
+     "t": 44.395,
+     "hl": false
+    },
+    {
+     "w": "LIKE",
+     "t": 44.771,
+     "hl": false
+    },
+    {
+     "w": "CLAWS",
+     "t": 45.09,
+     "hl": false
+    },
+    {
+     "w": "THEY'RE",
+     "t": 45.466,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 45.899,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 46.274,
+     "hl": false
+    },
+    {
+     "w": "TODAY",
+     "t": 46.65,
+     "hl": true
+    }
+   ],
+   "text": "On the church door, it leaves black scorch marks. Like claws. They're still there today."
+  },
+  {
+   "shot": "bones",
+   "start": 47.626,
+   "end": 52.314,
+   "words": [
+    {
+     "w": "IN",
+     "t": 47.646,
+     "hl": false
+    },
+    {
+     "w": "TWENTY",
+     "t": 47.867,
+     "hl": false
+    },
+    {
+     "w": "FOURTEEN",
+     "t": 48.334,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 48.923,
+     "hl": false
+    },
+    {
+     "w": "SKELETON",
+     "t": 49.205,
+     "hl": true
+    },
+    {
+     "w": "OF",
+     "t": 49.794,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 50.015,
+     "hl": false
+    },
+    {
+     "w": "GIANT",
+     "t": 50.175,
+     "hl": true
+    },
+    {
+     "w": "DOG",
+     "t": 50.58,
+     "hl": true
+    },
+    {
+     "w": "WAS",
+     "t": 50.862,
+     "hl": false
+    },
+    {
+     "w": "DUG",
+     "t": 51.144,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 51.426,
+     "hl": false
+    },
+    {
+     "w": "NEARBY",
+     "t": 51.647,
+     "hl": false
+    }
+   ],
+   "text": "In twenty fourteen, the skeleton of a giant dog was dug up nearby."
+  },
+  {
+   "shot": "shuck",
+   "start": 52.314,
+   "end": 57.152,
+   "words": [
+    {
+     "w": "LOCALS",
+     "t": 52.334,
+     "hl": false
+    },
+    {
+     "w": "CALL",
+     "t": 52.739,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 53.038,
+     "hl": false
+    },
+    {
+     "w": "BLACK",
+     "t": 53.284,
+     "hl": true
+    },
+    {
+     "w": "SHUCK",
+     "t": 53.637,
+     "hl": true
+    },
+    {
+     "w": "IF",
+     "t": 53.989,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 54.181,
+     "hl": false
+    },
+    {
+     "w": "SEE",
+     "t": 54.427,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 54.672,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 54.918,
+     "hl": false
+    },
+    {
+     "w": "WON'T",
+     "t": 55.164,
+     "hl": false
+    },
+    {
+     "w": "LIVE",
+     "t": 55.463,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 55.762,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 56.007,
+     "hl": false
+    },
+    {
+     "w": "YEAR",
+     "t": 56.253,
+     "hl": true
+    }
+   ],
+   "text": "Locals call him Black Shuck. If you see him, you won't live out the year."
+  },
+  {
+   "shot": "end",
+   "start": 57.152,
+   "end": 61.321,
+   "words": [
+    {
+     "w": "SO",
+     "t": 57.172,
+     "hl": false
+    },
+    {
+     "w": "IF",
+     "t": 57.354,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 57.535,
+     "hl": false
+    },
+    {
+     "w": "EVER",
+     "t": 57.868,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 58.15,
+     "hl": false
+    },
+    {
+     "w": "SUFFOLK",
+     "t": 58.331,
+     "hl": true
+    },
+    {
+     "w": "AT",
+     "t": 58.764,
+     "hl": false
+    },
+    {
+     "w": "NIGHT",
+     "t": 58.946,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 59.278,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 59.51,
+     "hl": false
+    },
+    {
+     "w": "HEAR",
+     "t": 59.742,
+     "hl": false
+    },
+    {
+     "w": "PAWS",
+     "t": 60.024,
+     "hl": true
+    },
+    {
+     "w": "BEHIND",
+     "t": 60.306,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 60.689,
+     "hl": false
+    }
+   ],
+   "text": "So if you're ever in Suffolk at night, and you hear paws behind you,"
+  },
+  {
+   "shot": "dont",
+   "start": 61.321,
+   "end": 64.644,
+   "words": [
+    {
+     "w": "DON'T",
+     "t": 61.341,
+     "hl": false
+    },
+    {
+     "w": "LOOK",
+     "t": 61.642,
+     "hl": true
+    },
+    {
+     "w": "BACK",
+     "t": 61.943,
+     "hl": true
+    }
+   ],
+   "text": "don't look back."
+  }
+ ]
+}

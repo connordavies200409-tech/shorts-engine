@@ -1,0 +1,1012 @@
+{
+ "duration": 62.384,
+ "lines": [
+  {
+   "shot": "legend",
+   "start": 0.0,
+   "end": 4.833,
+   "words": [
+    {
+     "w": "THIS",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 0.333,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 0.534,
+     "hl": false
+    },
+    {
+     "w": "URBAN",
+     "t": 0.735,
+     "hl": true
+    },
+    {
+     "w": "LEGEND",
+     "t": 1.104,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 1.529,
+     "hl": false
+    },
+    {
+     "w": "ALWAYS",
+     "t": 1.73,
+     "hl": false
+    },
+    {
+     "w": "HAPPENED",
+     "t": 2.154,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 2.691,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 2.892,
+     "hl": false
+    },
+    {
+     "w": "FRIEND",
+     "t": 3.037,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 3.462,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 3.663,
+     "hl": false
+    },
+    {
+     "w": "FRIEND",
+     "t": 3.808,
+     "hl": false
+    }
+   ],
+   "text": "This is an urban legend. It always happened to a friend of a friend."
+  },
+  {
+   "shot": "alone",
+   "start": 4.833,
+   "end": 6.949,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 4.853,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 5.215,
+     "hl": false
+    },
+    {
+     "w": "ALONE",
+     "t": 5.522,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 5.883,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.135,
+     "hl": false
+    },
+    {
+     "w": "NIGHT",
+     "t": 6.388,
+     "hl": true
+    }
+   ],
+   "text": "You're home alone for the night."
+  },
+  {
+   "shot": "news",
+   "start": 6.949,
+   "end": 11.903,
+   "words": [
+    {
+     "w": "ON",
+     "t": 6.969,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.175,
+     "hl": false
+    },
+    {
+     "w": "NEWS",
+     "t": 7.437,
+     "hl": false
+    },
+    {
+     "w": "THEY",
+     "t": 7.756,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 8.076,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 8.338,
+     "hl": false
+    },
+    {
+     "w": "DANGEROUS",
+     "t": 8.486,
+     "hl": false
+    },
+    {
+     "w": "MAN",
+     "t": 9.091,
+     "hl": false
+    },
+    {
+     "w": "HAS",
+     "t": 9.353,
+     "hl": false
+    },
+    {
+     "w": "ESCAPED",
+     "t": 9.616,
+     "hl": true
+    },
+    {
+     "w": "NOT",
+     "t": 10.106,
+     "hl": false
+    },
+    {
+     "w": "FAR",
+     "t": 10.369,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 10.631,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 10.95,
+     "hl": false
+    },
+    {
+     "w": "STREET",
+     "t": 11.27,
+     "hl": false
+    }
+   ],
+   "text": "On the news, they say a dangerous man has escaped, not far from your street."
+  },
+  {
+   "shot": "locks",
+   "start": 11.903,
+   "end": 15.098,
+   "words": [
+    {
+     "w": "SO",
+     "t": 11.923,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 12.132,
+     "hl": false
+    },
+    {
+     "w": "LOCK",
+     "t": 12.398,
+     "hl": true
+    },
+    {
+     "w": "EVERY",
+     "t": 12.722,
+     "hl": true
+    },
+    {
+     "w": "DOOR",
+     "t": 13.104,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 13.428,
+     "hl": false
+    },
+    {
+     "w": "CHECK",
+     "t": 13.694,
+     "hl": false
+    },
+    {
+     "w": "EVERY",
+     "t": 14.076,
+     "hl": true
+    },
+    {
+     "w": "WINDOW",
+     "t": 14.458,
+     "hl": true
+    }
+   ],
+   "text": "So you lock every door, and check every window."
+  },
+  {
+   "shot": "dog",
+   "start": 15.098,
+   "end": 18.64,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 15.118,
+     "hl": false
+    },
+    {
+     "w": "DOG",
+     "t": 15.443,
+     "hl": true
+    },
+    {
+     "w": "SLEEPS",
+     "t": 15.709,
+     "hl": false
+    },
+    {
+     "w": "UNDER",
+     "t": 16.15,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 16.532,
+     "hl": false
+    },
+    {
+     "w": "BED",
+     "t": 16.857,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 17.124,
+     "hl": false
+    },
+    {
+     "w": "ALWAYS",
+     "t": 17.332,
+     "hl": false
+    },
+    {
+     "w": "HAS",
+     "t": 17.773,
+     "hl": false
+    }
+   ],
+   "text": "Your dog sleeps under your bed. He always has."
+  },
+  {
+   "shot": "wake",
+   "start": 18.64,
+   "end": 20.944,
+   "words": [
+    {
+     "w": "AROUND",
+     "t": 18.66,
+     "hl": false
+    },
+    {
+     "w": "MIDNIGHT",
+     "t": 19.097,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 19.65,
+     "hl": false
+    },
+    {
+     "w": "WAKE",
+     "t": 19.914,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 20.237,
+     "hl": false
+    }
+   ],
+   "text": "Around midnight, you wake up."
+  },
+  {
+   "shot": "drip",
+   "start": 20.944,
+   "end": 22.941,
+   "words": [
+    {
+     "w": "DRIP",
+     "t": 20.964,
+     "hl": true
+    },
+    {
+     "w": "DRIP",
+     "t": 21.423,
+     "hl": true
+    },
+    {
+     "w": "DRIP",
+     "t": 21.882,
+     "hl": true
+    }
+   ],
+   "text": "Drip. Drip. Drip."
+  },
+  {
+   "shot": "tap",
+   "start": 22.941,
+   "end": 26.146,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 22.961,
+     "hl": false
+    },
+    {
+     "w": "COMING",
+     "t": 23.204,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 23.606,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 23.903,
+     "hl": false
+    },
+    {
+     "w": "BATHROOM",
+     "t": 24.146,
+     "hl": true
+    },
+    {
+     "w": "PROBABLY",
+     "t": 24.654,
+     "hl": false
+    },
+    {
+     "w": "JUST",
+     "t": 25.162,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 25.459,
+     "hl": false
+    },
+    {
+     "w": "TAP",
+     "t": 25.702,
+     "hl": true
+    }
+   ],
+   "text": "It's coming from the bathroom. Probably just the tap."
+  },
+  {
+   "shot": "hand",
+   "start": 26.146,
+   "end": 30.405,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 26.166,
+     "hl": false
+    },
+    {
+     "w": "TOO",
+     "t": 26.486,
+     "hl": true
+    },
+    {
+     "w": "SCARED",
+     "t": 26.709,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 27.078,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 27.253,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 27.477,
+     "hl": false
+    },
+    {
+     "w": "SO",
+     "t": 27.651,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 27.826,
+     "hl": false
+    },
+    {
+     "w": "HANG",
+     "t": 28.049,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 28.321,
+     "hl": false
+    },
+    {
+     "w": "HAND",
+     "t": 28.593,
+     "hl": true
+    },
+    {
+     "w": "OFF",
+     "t": 28.865,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 29.088,
+     "hl": false
+    },
+    {
+     "w": "SIDE",
+     "t": 29.312,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 29.584,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 29.758,
+     "hl": false
+    },
+    {
+     "w": "BED",
+     "t": 29.982,
+     "hl": false
+    }
+   ],
+   "text": "You're too scared to get up. So you hang your hand off the side of the bed."
+  },
+  {
+   "shot": "lick",
+   "start": 30.405,
+   "end": 33.155,
+   "words": [
+    {
+     "w": "AND",
+     "t": 30.425,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 30.665,
+     "hl": false
+    },
+    {
+     "w": "FEEL",
+     "t": 30.905,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 31.198,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 31.385,
+     "hl": false
+    },
+    {
+     "w": "LICKED",
+     "t": 31.626,
+     "hl": true
+    },
+    {
+     "w": "GOOD",
+     "t": 32.022,
+     "hl": false
+    },
+    {
+     "w": "BOY",
+     "t": 32.314,
+     "hl": true
+    }
+   ],
+   "text": "And you feel it get licked. Good boy."
+  },
+  {
+   "shot": "sleep",
+   "start": 33.155,
+   "end": 34.86,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 33.175,
+     "hl": false
+    },
+    {
+     "w": "FALL",
+     "t": 33.467,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 33.822,
+     "hl": false
+    },
+    {
+     "w": "ASLEEP",
+     "t": 34.178,
+     "hl": false
+    }
+   ],
+   "text": "You fall back asleep."
+  },
+  {
+   "shot": "again",
+   "start": 34.86,
+   "end": 38.768,
+   "words": [
+    {
+     "w": "ALL",
+     "t": 34.88,
+     "hl": false
+    },
+    {
+     "w": "NIGHT",
+     "t": 35.107,
+     "hl": true
+    },
+    {
+     "w": "EVERY",
+     "t": 35.433,
+     "hl": true
+    },
+    {
+     "w": "TIME",
+     "t": 35.758,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 36.034,
+     "hl": false
+    },
+    {
+     "w": "DRIPPING",
+     "t": 36.261,
+     "hl": false
+    },
+    {
+     "w": "WAKES",
+     "t": 36.734,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 37.06,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 37.286,
+     "hl": false
+    },
+    {
+     "w": "PUT",
+     "t": 37.513,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 37.74,
+     "hl": false
+    },
+    {
+     "w": "HAND",
+     "t": 38.016,
+     "hl": true
+    },
+    {
+     "w": "DOWN",
+     "t": 38.292,
+     "hl": false
+    }
+   ],
+   "text": "All night, every time the dripping wakes you, you put your hand down."
+  },
+  {
+   "shot": "every",
+   "start": 38.768,
+   "end": 41.437,
+   "words": [
+    {
+     "w": "AND",
+     "t": 38.788,
+     "hl": false
+    },
+    {
+     "w": "EVERY",
+     "t": 39.055,
+     "hl": true
+    },
+    {
+     "w": "TIME",
+     "t": 39.438,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 39.763,
+     "hl": false
+    },
+    {
+     "w": "GETS",
+     "t": 39.971,
+     "hl": false
+    },
+    {
+     "w": "LICKED",
+     "t": 40.296,
+     "hl": true
+    }
+   ],
+   "text": "And every time, it gets licked."
+  },
+  {
+   "shot": "morning",
+   "start": 41.437,
+   "end": 43.992,
+   "words": [
+    {
+     "w": "IN",
+     "t": 41.457,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 41.632,
+     "hl": false
+    },
+    {
+     "w": "MORNING",
+     "t": 41.856,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 42.274,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 42.498,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 42.673,
+     "hl": false
+    },
+    {
+     "w": "TURN",
+     "t": 42.848,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 43.121,
+     "hl": false
+    },
+    {
+     "w": "TAP",
+     "t": 43.344,
+     "hl": true
+    },
+    {
+     "w": "OFF",
+     "t": 43.568,
+     "hl": true
+    }
+   ],
+   "text": "In the morning, you go to turn the tap off."
+  },
+  {
+   "shot": "tap_off",
+   "start": 43.992,
+   "end": 45.72,
+   "words": [
+    {
+     "w": "THE",
+     "t": 44.012,
+     "hl": false
+    },
+    {
+     "w": "TAP",
+     "t": 44.305,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 44.598,
+     "hl": false
+    },
+    {
+     "w": "OFF",
+     "t": 44.827,
+     "hl": true
+    }
+   ],
+   "text": "The tap is off."
+  },
+  {
+   "shot": "shower",
+   "start": 45.72,
+   "end": 51.832,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 45.74,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 46.004,
+     "hl": false
+    },
+    {
+     "w": "SHOWER",
+     "t": 46.268,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 46.705,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 46.969,
+     "hl": false
+    },
+    {
+     "w": "DOG",
+     "t": 47.29,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 47.554,
+     "hl": false
+    },
+    {
+     "w": "SHUT",
+     "t": 47.761,
+     "hl": false
+    },
+    {
+     "w": "INSIDE",
+     "t": 48.082,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 48.518,
+     "hl": false
+    },
+    {
+     "w": "SHAKING",
+     "t": 48.725,
+     "hl": true
+    },
+    {
+     "w": "HE'S",
+     "t": 49.219,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 49.483,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 49.804,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 50.011,
+     "hl": false
+    },
+    {
+     "w": "ALL",
+     "t": 50.389,
+     "hl": false
+    },
+    {
+     "w": "NIGHT",
+     "t": 50.653,
+     "hl": true
+    }
+   ],
+   "text": "It's the shower. And your dog is shut inside it. Shaking. He's been in there all night."
+  },
+  {
+   "shot": "mirror",
+   "start": 51.832,
+   "end": 55.086,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 51.852,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 52.116,
+     "hl": false
+    },
+    {
+     "w": "SEE",
+     "t": 52.332,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 52.548,
+     "hl": false
+    },
+    {
+     "w": "MIRROR",
+     "t": 52.765,
+     "hl": true
+    },
+    {
+     "w": "SOMEONE",
+     "t": 53.122,
+     "hl": false
+    },
+    {
+     "w": "HAS",
+     "t": 53.527,
+     "hl": false
+    },
+    {
+     "w": "WRITTEN",
+     "t": 53.743,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 54.148,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 54.317,
+     "hl": false
+    }
+   ],
+   "text": "Then you see the mirror. Someone has written on it."
+  },
+  {
+   "shot": "words",
+   "start": 55.086,
+   "end": 57.467,
+   "words": [
+    {
+     "w": "HUMANS",
+     "t": 55.106,
+     "hl": true
+    },
+    {
+     "w": "CAN",
+     "t": 55.568,
+     "hl": false
+    },
+    {
+     "w": "LICK",
+     "t": 55.847,
+     "hl": true
+    },
+    {
+     "w": "TOO",
+     "t": 56.188,
+     "hl": true
+    }
+   ],
+   "text": "Humans can lick too."
+  },
+  {
+   "shot": "covers",
+   "start": 57.467,
+   "end": 62.384,
+   "words": [
+    {
+     "w": "SLEEP",
+     "t": 57.487,
+     "hl": false
+    },
+    {
+     "w": "WELL",
+     "t": 57.825,
+     "hl": false
+    },
+    {
+     "w": "KEEP",
+     "t": 58.111,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 58.398,
+     "hl": false
+    },
+    {
+     "w": "HANDS",
+     "t": 58.684,
+     "hl": false
+    },
+    {
+     "w": "UNDER",
+     "t": 59.022,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 59.36,
+     "hl": false
+    },
+    {
+     "w": "COVERS",
+     "t": 59.595,
+     "hl": true
+    }
+   ],
+   "text": "Sleep well. Keep your hands under the covers."
+  }
+ ]
+}

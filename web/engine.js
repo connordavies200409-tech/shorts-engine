@@ -615,10 +615,11 @@ function drawCard(o, age) {
   const cx = W / 2, cy = 150, w = 330, h = 168;
   ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s);
   ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.roundRect(-w / 2 + 4, -h / 2 + 8, w, h, 20); ctx.fill();
-  ctx.fillStyle = '#1d2233'; ctx.strokeStyle = '#f2c230'; ctx.lineWidth = 5;
+  const th = window.THEME || {};
+  ctx.fillStyle = th.cardBg || '#1d2233'; ctx.strokeStyle = th.accent || '#f2c230'; ctx.lineWidth = 5;
   ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 20); ctx.fill(); ctx.stroke();
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.fillStyle = '#f2c230'; ctx.font = FONT(24, 800); ctx.fillText(o.title, 0, -50);
+  ctx.fillStyle = th.accent || '#f2c230'; ctx.font = FONT(24, 800); ctx.fillText(o.title, 0, -50);
   ctx.fillStyle = '#ffffff'; ctx.font = FONT(fitSize(o.value, 70, w - 40)); ctx.fillText(o.value, 0, 2);
   ctx.fillStyle = '#ffffff'; ctx.font = FONT(fitSize(o.sub, 19, w - 40), 800); ctx.fillText(o.sub, 0, 55);
   ctx.restore();
@@ -697,7 +698,7 @@ function drawCaption(word, age, hl) {
   if (!word) return;
   const s = 1 + 0.28 * (1 - easeOut(clamp(age / 0.1)));
   const size = fitSize(word, 82, W - 80);
-  outlinedText(word, W / 2, 735, size, hl ? '#ffe94a' : '#ffffff', { scale: s, sw: size * 0.22 });
+  outlinedText(word, W / 2, 735, size, hl ? ((window.THEME || {}).hl || '#ffe94a') : '#ffffff', { scale: s, sw: size * 0.22 });
 }
 
 let SHOTS = {};

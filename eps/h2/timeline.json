@@ -1,0 +1,944 @@
+{
+ "duration": 64.896,
+ "lines": [
+  {
+   "shot": "date",
+   "start": 0.0,
+   "end": 4.094,
+   "words": [
+    {
+     "w": "DECEMBER",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "EIGHTEEN",
+     "t": 0.57,
+     "hl": true
+    },
+    {
+     "w": "SEVENTY",
+     "t": 1.12,
+     "hl": true
+    },
+    {
+     "w": "TWO",
+     "t": 1.612,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.876,
+     "hl": false
+    },
+    {
+     "w": "MIDDLE",
+     "t": 2.139,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 2.574,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 2.78,
+     "hl": false
+    },
+    {
+     "w": "ATLANTIC",
+     "t": 3.044,
+     "hl": true
+    }
+   ],
+   "text": "December, eighteen seventy two. The middle of the Atlantic."
+  },
+  {
+   "shot": "sailor",
+   "start": 4.094,
+   "end": 7.115,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 4.114,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 4.462,
+     "hl": false
+    },
+    {
+     "w": "SAILOR",
+     "t": 4.6,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 5.002,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 5.192,
+     "hl": false
+    },
+    {
+     "w": "SHIP",
+     "t": 5.329,
+     "hl": false
+    },
+    {
+     "w": "CALLED",
+     "t": 5.625,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.027,
+     "hl": false
+    },
+    {
+     "w": "DEI",
+     "t": 6.27,
+     "hl": false
+    },
+    {
+     "w": "GRATIA",
+     "t": 6.513,
+     "hl": false
+    }
+   ],
+   "text": "You're a sailor on a ship called the Dei Gratia."
+  },
+  {
+   "shot": "drifting",
+   "start": 7.115,
+   "end": 12.149,
+   "words": [
+    {
+     "w": "ON",
+     "t": 7.135,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.346,
+     "hl": false
+    },
+    {
+     "w": "HORIZON",
+     "t": 7.615,
+     "hl": false
+    },
+    {
+     "w": "THERE'S",
+     "t": 8.119,
+     "hl": false
+    },
+    {
+     "w": "ANOTHER",
+     "t": 8.564,
+     "hl": false
+    },
+    {
+     "w": "SHIP",
+     "t": 9.068,
+     "hl": false
+    },
+    {
+     "w": "DRIFTING",
+     "t": 9.396,
+     "hl": true
+    },
+    {
+     "w": "SAILS",
+     "t": 9.958,
+     "hl": false
+    },
+    {
+     "w": "HALF",
+     "t": 10.344,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 10.672,
+     "hl": false
+    },
+    {
+     "w": "STEERING",
+     "t": 10.883,
+     "hl": false
+    },
+    {
+     "w": "NOWHERE",
+     "t": 11.445,
+     "hl": true
+    }
+   ],
+   "text": "On the horizon, there's another ship. Drifting. Sails half up. Steering nowhere."
+  },
+  {
+   "shot": "name",
+   "start": 12.149,
+   "end": 14.711,
+   "words": [
+    {
+     "w": "HER",
+     "t": 12.169,
+     "hl": false
+    },
+    {
+     "w": "NAME",
+     "t": 12.457,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 12.808,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 13.033,
+     "hl": false
+    },
+    {
+     "w": "MARY",
+     "t": 13.321,
+     "hl": true
+    },
+    {
+     "w": "CELESTE",
+     "t": 13.672,
+     "hl": true
+    }
+   ],
+   "text": "Her name is the Mary Celeste."
+  },
+  {
+   "shot": "signal",
+   "start": 14.711,
+   "end": 17.166,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 14.731,
+     "hl": false
+    },
+    {
+     "w": "SIGNAL",
+     "t": 15.042,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 15.557,
+     "hl": false
+    },
+    {
+     "w": "NOBODY",
+     "t": 15.869,
+     "hl": true
+    },
+    {
+     "w": "ANSWERS",
+     "t": 16.383,
+     "hl": false
+    }
+   ],
+   "text": "You signal her. Nobody answers."
+  },
+  {
+   "shot": "row",
+   "start": 17.166,
+   "end": 20.033,
+   "words": [
+    {
+     "w": "SO",
+     "t": 17.186,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 17.402,
+     "hl": false
+    },
+    {
+     "w": "ROW",
+     "t": 17.677,
+     "hl": false
+    },
+    {
+     "w": "ACROSS",
+     "t": 17.952,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 18.407,
+     "hl": false
+    },
+    {
+     "w": "CLIMB",
+     "t": 18.683,
+     "hl": false
+    },
+    {
+     "w": "ABOARD",
+     "t": 19.078,
+     "hl": false
+    }
+   ],
+   "text": "So you row across, and climb aboard."
+  },
+  {
+   "shot": "deck",
+   "start": 20.033,
+   "end": 21.688,
+   "words": [
+    {
+     "w": "NOBODY",
+     "t": 20.053,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 20.702,
+     "hl": false
+    },
+    {
+     "w": "DECK",
+     "t": 21.01,
+     "hl": false
+    }
+   ],
+   "text": "Nobody on deck."
+  },
+  {
+   "shot": "below",
+   "start": 21.688,
+   "end": 23.676,
+   "words": [
+    {
+     "w": "NOBODY",
+     "t": 21.708,
+     "hl": true
+    },
+    {
+     "w": "BELOW",
+     "t": 22.386,
+     "hl": false
+    }
+   ],
+   "text": "Nobody below."
+  },
+  {
+   "shot": "cabin",
+   "start": 23.676,
+   "end": 28.842,
+   "words": [
+    {
+     "w": "IN",
+     "t": 23.696,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 23.885,
+     "hl": false
+    },
+    {
+     "w": "CAPTAIN'S",
+     "t": 24.126,
+     "hl": false
+    },
+    {
+     "w": "CABIN",
+     "t": 24.63,
+     "hl": false
+    },
+    {
+     "w": "THERE'S",
+     "t": 24.977,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 25.376,
+     "hl": false
+    },
+    {
+     "w": "TOY",
+     "t": 25.512,
+     "hl": true
+    },
+    {
+     "w": "HIS",
+     "t": 25.754,
+     "hl": false
+    },
+    {
+     "w": "WIFE",
+     "t": 25.995,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 26.289,
+     "hl": false
+    },
+    {
+     "w": "TWO",
+     "t": 26.531,
+     "hl": false
+    },
+    {
+     "w": "YEAR",
+     "t": 26.772,
+     "hl": false
+    },
+    {
+     "w": "OLD",
+     "t": 27.066,
+     "hl": false
+    },
+    {
+     "w": "DAUGHTER",
+     "t": 27.308,
+     "hl": true
+    },
+    {
+     "w": "WERE",
+     "t": 27.812,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 28.106,
+     "hl": false
+    },
+    {
+     "w": "BOARD",
+     "t": 28.295,
+     "hl": false
+    }
+   ],
+   "text": "In the captain's cabin, there's a toy. His wife and two year old daughter were on board."
+  },
+  {
+   "shot": "food",
+   "start": 28.842,
+   "end": 31.554,
+   "words": [
+    {
+     "w": "SIX",
+     "t": 28.862,
+     "hl": false
+    },
+    {
+     "w": "MONTHS",
+     "t": 29.154,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 29.637,
+     "hl": false
+    },
+    {
+     "w": "FOOD",
+     "t": 29.866,
+     "hl": true
+    },
+    {
+     "w": "PLENTY",
+     "t": 30.222,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 30.706,
+     "hl": false
+    },
+    {
+     "w": "WATER",
+     "t": 30.935,
+     "hl": true
+    }
+   ],
+   "text": "Six months of food. Plenty of water."
+  },
+  {
+   "shot": "things",
+   "start": 31.554,
+   "end": 34.129,
+   "words": [
+    {
+     "w": "THEIR",
+     "t": 31.574,
+     "hl": false
+    },
+    {
+     "w": "CLOTHES",
+     "t": 31.948,
+     "hl": true
+    },
+    {
+     "w": "THEIR",
+     "t": 32.435,
+     "hl": false
+    },
+    {
+     "w": "BOOTS",
+     "t": 32.808,
+     "hl": true
+    },
+    {
+     "w": "THEIR",
+     "t": 33.182,
+     "hl": false
+    },
+    {
+     "w": "PIPES",
+     "t": 33.555,
+     "hl": false
+    }
+   ],
+   "text": "Their clothes. Their boots. Their pipes."
+  },
+  {
+   "shot": "cargo",
+   "start": 34.129,
+   "end": 39.044,
+   "words": [
+    {
+     "w": "THE",
+     "t": 34.149,
+     "hl": false
+    },
+    {
+     "w": "CARGO",
+     "t": 34.445,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 34.869,
+     "hl": false
+    },
+    {
+     "w": "ALMOST",
+     "t": 35.101,
+     "hl": false
+    },
+    {
+     "w": "UNTOUCHED",
+     "t": 35.589,
+     "hl": false
+    },
+    {
+     "w": "SEVENTEEN",
+     "t": 36.271,
+     "hl": false
+    },
+    {
+     "w": "HUNDRED",
+     "t": 36.953,
+     "hl": false
+    },
+    {
+     "w": "BARRELS",
+     "t": 37.506,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 38.059,
+     "hl": false
+    },
+    {
+     "w": "ALCOHOL",
+     "t": 38.291,
+     "hl": true
+    }
+   ],
+   "text": "The cargo is almost untouched. Seventeen hundred barrels of alcohol."
+  },
+  {
+   "shot": "lifeboat",
+   "start": 39.044,
+   "end": 42.108,
+   "words": [
+    {
+     "w": "THE",
+     "t": 39.064,
+     "hl": false
+    },
+    {
+     "w": "ONLY",
+     "t": 39.324,
+     "hl": false
+    },
+    {
+     "w": "THING",
+     "t": 39.641,
+     "hl": false
+    },
+    {
+     "w": "MISSING",
+     "t": 40.014,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 40.501,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 40.705,
+     "hl": false
+    },
+    {
+     "w": "LIFEBOAT",
+     "t": 40.965,
+     "hl": true
+    }
+   ],
+   "text": "The only thing missing is the lifeboat."
+  },
+  {
+   "shot": "log",
+   "start": 42.108,
+   "end": 47.177,
+   "words": [
+    {
+     "w": "THE",
+     "t": 42.128,
+     "hl": false
+    },
+    {
+     "w": "LAST",
+     "t": 42.394,
+     "hl": false
+    },
+    {
+     "w": "ENTRY",
+     "t": 42.718,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 43.099,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 43.307,
+     "hl": false
+    },
+    {
+     "w": "LOG",
+     "t": 43.573,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 43.838,
+     "hl": false
+    },
+    {
+     "w": "NINE",
+     "t": 44.046,
+     "hl": false
+    },
+    {
+     "w": "DAYS",
+     "t": 44.37,
+     "hl": false
+    },
+    {
+     "w": "OLD",
+     "t": 44.693,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 44.959,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 45.167,
+     "hl": false
+    },
+    {
+     "w": "NOTHING",
+     "t": 45.491,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 45.988,
+     "hl": false
+    },
+    {
+     "w": "WRONG",
+     "t": 46.196,
+     "hl": true
+    }
+   ],
+   "text": "The last entry in the log is nine days old. It says nothing is wrong."
+  },
+  {
+   "shot": "ten",
+   "start": 47.177,
+   "end": 52.421,
+   "words": [
+    {
+     "w": "TEN",
+     "t": 47.197,
+     "hl": true
+    },
+    {
+     "w": "PEOPLE",
+     "t": 47.45,
+     "hl": false
+    },
+    {
+     "w": "LEFT",
+     "t": 47.869,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 48.177,
+     "hl": false
+    },
+    {
+     "w": "PERFECTLY",
+     "t": 48.321,
+     "hl": false
+    },
+    {
+     "w": "GOOD",
+     "t": 48.905,
+     "hl": false
+    },
+    {
+     "w": "SHIP",
+     "t": 49.213,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 49.522,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 49.775,
+     "hl": false
+    },
+    {
+     "w": "TINY",
+     "t": 49.918,
+     "hl": false
+    },
+    {
+     "w": "BOAT",
+     "t": 50.227,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 50.535,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 50.733,
+     "hl": false
+    },
+    {
+     "w": "MIDDLE",
+     "t": 50.987,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 51.405,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 51.604,
+     "hl": false
+    },
+    {
+     "w": "OCEAN",
+     "t": 51.857,
+     "hl": false
+    }
+   ],
+   "text": "Ten people left a perfectly good ship, for a tiny boat, in the middle of the ocean."
+  },
+  {
+   "shot": "never",
+   "start": 52.421,
+   "end": 55.306,
+   "words": [
+    {
+     "w": "NONE",
+     "t": 52.441,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 52.744,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 52.938,
+     "hl": false
+    },
+    {
+     "w": "WERE",
+     "t": 53.241,
+     "hl": false
+    },
+    {
+     "w": "EVER",
+     "t": 53.544,
+     "hl": false
+    },
+    {
+     "w": "SEEN",
+     "t": 53.847,
+     "hl": true
+    },
+    {
+     "w": "AGAIN",
+     "t": 54.149,
+     "hl": false
+    }
+   ],
+   "text": "None of them were ever seen again."
+  },
+  {
+   "shot": "theories",
+   "start": 55.306,
+   "end": 58.206,
+   "words": [
+    {
+     "w": "PIRATES?",
+     "t": 55.326,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 55.923,
+     "hl": false
+    },
+    {
+     "w": "SEA",
+     "t": 56.104,
+     "hl": false
+    },
+    {
+     "w": "MONSTER?",
+     "t": 56.423,
+     "hl": true
+    },
+    {
+     "w": "NOBODY",
+     "t": 57.02,
+     "hl": true
+    },
+    {
+     "w": "KNOWS",
+     "t": 57.548,
+     "hl": false
+    }
+   ],
+   "text": "Pirates? A sea monster? Nobody knows."
+  },
+  {
+   "shot": "reef",
+   "start": 58.206,
+   "end": 64.896,
+   "words": [
+    {
+     "w": "TWELVE",
+     "t": 58.226,
+     "hl": false
+    },
+    {
+     "w": "YEARS",
+     "t": 58.648,
+     "hl": false
+    },
+    {
+     "w": "LATER",
+     "t": 59.015,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 59.382,
+     "hl": false
+    },
+    {
+     "w": "LAST",
+     "t": 59.638,
+     "hl": false
+    },
+    {
+     "w": "CAPTAIN",
+     "t": 59.949,
+     "hl": false
+    },
+    {
+     "w": "WRECKED",
+     "t": 60.428,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 60.906,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 61.161,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 61.362,
+     "hl": false
+    },
+    {
+     "w": "REEF",
+     "t": 61.506,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 61.817,
+     "hl": false
+    },
+    {
+     "w": "PURPOSE",
+     "t": 62.018,
+     "hl": true
+    }
+   ],
+   "text": "Twelve years later, her last captain wrecked her on a reef. On purpose."
+  }
+ ]
+}
