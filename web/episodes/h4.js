@@ -94,7 +94,7 @@ const doorTex = canvasTex(256, 512, (g, w, h) => {
   for (let k = 0; k < 4; k++) { g.lineWidth = 16 - k * 2; g.beginPath(); g.moveTo(70 + k * 34, 150 + k * 6); g.bezierCurveTo(80 + k * 34, 230, 60 + k * 36, 300, 85 + k * 32, 380 - k * 10); g.stroke(); }
   g.fillStyle = 'rgba(20,14,10,0.25)'; g.beginPath(); g.ellipse(130, 270, 90, 140, 0, 0, 7); g.fill();
 });
-const sdoor = mesh(new THREE.PlaneGeometry(3.4, 6.8), new THREE.MeshStandardMaterial({ map: doorTex, roughness: 0.9 }), kirk, [-6.02, 3.4, -4], [1, 1, 1], [0, -Math.PI / 2, 0]);
+const sdoor = mesh(new THREE.PlaneGeometry(3.4, 6.8), new THREE.MeshBasicMaterial({ map: doorTex }), kirk, [-6.02, 3.4, -4], [1, 1, 1], [0, -Math.PI / 2, 0]);
 // dig site with the skeleton
 const dig = group(yard, [30, 0, 20]);
 mesh(rbox(10, 0.4, 6, 0.1), '#3a2a1c', dig, [0, 0.1, 0]);

@@ -228,7 +228,8 @@ amb_duck = 1 - 0.35 * np.clip(venv / (venv.max() * 0.25), 0, 1) if AMB else 1
 if AMB:
     # horror: keep the narration on top; duck effects under speech too, then soft-limit
     fx_duck = 1 - 0.45 * np.clip(venv / (venv.max() * 0.25), 0, 1)
-    mix = v * 1.0 + fx * 0.5 * fx_duck + amb * 0.45 * amb_duck
+    amb_duck = 1 - 0.55 * np.clip(venv / (venv.max() * 0.25), 0, 1)   # whispered narration needs more room
+    mix = v * 1.0 + fx * 0.5 * fx_duck + amb * 0.36 * amb_duck
     mix = np.tanh(mix * 1.6) / 1.6
 else:
     mix = v * 1.0 + fx * 0.9 + music * MUSIC_GAIN * duck + amb * amb_duck

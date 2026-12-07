@@ -1,8 +1,8 @@
 # Flannan Isles lighthouse, Scotland, December 1900 (true story; last line is local legend)
-N = "bm_george"
+N = "af_nicole"
 LINES = [
     ("date",       N, "Boxing Day, nineteen hundred.", 0.3),
-    ("sailing",    N, "You're the relief keeper, sailing to the Flannan Isles, off the coast of Scotland."),
+    ("sailing",    N, "You're the relief keeper, sailing to the Flannan Isles, off Scotland."),
     ("three",      N, "Three men live on this rock, keeping the lighthouse burning."),
     ("no_light",   N, "But for eleven days, nobody has seen the light.", 0.4),
     ("landing",    N, "No flag. Nobody on the landing."),
@@ -11,16 +11,15 @@ LINES = [
     ("climb",      N, "So you climb up alone."),
     ("door",       N, "The door is shut. Inside, the fire is cold."),
     ("clock",      N, "And the clock on the wall has stopped.", 0.5),
-    ("coats",      N, "Two of their waterproof coats are gone. The third is still hanging on its hook."),
-    ("one_man",    N, "So one of them ran out into a December storm, without it.", 0.4),
+    ("coats",      N, "Two of their waterproof coats are gone. The third is still on its hook."),
+    ("one_man",    N, "So one of them ran into a December storm, without it.", 0.4),
     ("west",       N, "On the west landing, the iron railings are bent like wire."),
-    ("slate",      N, "Their last notes are from the fifteenth of December.", 0.3),
     ("names",      N, "James Ducat. Thomas Marshall. Donald MacArthur.", 0.4),
     ("never",      N, "They were never found.", 0.6),
     ("legend",     N, "But fishermen say, on stormy nights, three men still stand on the landing.", 0.3),
     ("waiting",    N, "Waiting for a boat that came too late."),
 ]
-SPEED = 1.06
+SPEED = 1.2
 GAP = 0.16
 TAIL = 2.2
 HIGHLIGHT = {"NINETEEN", "HUNDRED", "FLANNAN", "ISLES", "SCOTLAND", "THREE", "LIGHT", "ELEVEN", "NOBODY", "NOTHING", "ALONE", "COLD", "EMPTY", "CLOCK", "STOPPED", "COATS", "THIRD", "STORM", "WITHOUT", "WEST", "TORN", "FIFTEENTH", "NEVER", "FOUND", "STORMY", "LANDING", "LATE", "DUCAT", "MARSHALL", "MACARTHUR"}

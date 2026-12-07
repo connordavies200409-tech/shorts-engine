@@ -136,7 +136,7 @@ export const SHOTS = {
   },
   socks(lt, d) {
     snow([], [], {});
-    cam([MX + 3.6, 2.6, 15 + lt * 0.3], [MX + 2.4, 0.5, 20], 40);
+    cam([MX + 3.6, 2.6, 18 + lt * 0.2], [MX + 2.4, 0.5, 23], 40);
     return { overlays: [flurries(0.5), ...std(), card('ON THEIR FEET', 'SOCKS', 'SOME BAREFOOT', 0.3)] };
   },
   cold(lt, d) {

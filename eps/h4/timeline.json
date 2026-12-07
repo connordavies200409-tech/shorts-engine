@@ -1,10 +1,10 @@
 {
- "duration": 64.644,
+ "duration": 63.505,
  "lines": [
   {
    "shot": "date",
    "start": 0.0,
-   "end": 4.383,
+   "end": 5.512,
    "words": [
     {
      "w": "AUGUST",
@@ -13,42 +13,42 @@
     },
     {
      "w": "THE",
-     "t": 0.483,
+     "t": 0.618,
      "hl": false
     },
     {
      "w": "FOURTH",
-     "t": 0.763,
+     "t": 0.981,
      "hl": false
     },
     {
      "w": "FIFTEEN",
-     "t": 1.226,
+     "t": 1.579,
      "hl": true
     },
     {
      "w": "SEVENTY",
-     "t": 1.75,
+     "t": 2.256,
      "hl": true
     },
     {
      "w": "SEVEN",
-     "t": 2.274,
+     "t": 2.933,
      "hl": true
     },
     {
      "w": "BUNGAY",
-     "t": 2.677,
+     "t": 3.453,
      "hl": true
     },
     {
      "w": "IN",
-     "t": 3.14,
+     "t": 4.051,
      "hl": false
     },
     {
      "w": "SUFFOLK",
-     "t": 3.359,
+     "t": 4.335,
      "hl": true
     }
    ],
@@ -56,42 +56,42 @@
   },
   {
    "shot": "church",
-   "start": 4.383,
-   "end": 6.975,
+   "start": 5.512,
+   "end": 8.319,
    "words": [
     {
      "w": "IT'S",
-     "t": 4.403,
+     "t": 5.532,
      "hl": false
     },
     {
      "w": "SUNDAY",
-     "t": 4.656,
+     "t": 5.807,
      "hl": false
     },
     {
      "w": "MORNING",
-     "t": 5.073,
+     "t": 6.262,
      "hl": false
     },
     {
      "w": "AND",
-     "t": 5.545,
+     "t": 6.777,
      "hl": false
     },
     {
      "w": "YOU'RE",
-     "t": 5.798,
+     "t": 7.053,
      "hl": false
     },
     {
      "w": "IN",
-     "t": 6.16,
+     "t": 7.448,
      "hl": false
     },
     {
      "w": "CHURCH",
-     "t": 6.358,
+     "t": 7.664,
      "hl": true
     }
    ],
@@ -99,115 +99,110 @@
   },
   {
    "shot": "storm",
-   "start": 6.975,
-   "end": 11.43,
+   "start": 8.319,
+   "end": 13.731,
    "words": [
     {
      "w": "OUTSIDE",
-     "t": 6.995,
+     "t": 8.339,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 7.5,
+     "t": 9.009,
      "hl": false
     },
     {
      "w": "SKY",
-     "t": 7.769,
+     "t": 9.368,
      "hl": false
     },
     {
      "w": "TURNS",
-     "t": 8.039,
+     "t": 9.727,
      "hl": false
     },
     {
      "w": "BLACK",
-     "t": 8.426,
+     "t": 10.241,
      "hl": true
     },
     {
      "w": "THE",
-     "t": 8.813,
+     "t": 10.756,
      "hl": false
     },
     {
      "w": "WORST",
-     "t": 9.083,
+     "t": 11.114,
      "hl": false
     },
     {
      "w": "STORM",
-     "t": 9.47,
+     "t": 11.629,
      "hl": true
     },
     {
      "w": "ANYONE",
-     "t": 9.857,
+     "t": 12.144,
      "hl": false
     },
     {
      "w": "HAS",
-     "t": 10.303,
-     "hl": false
-    },
-    {
-     "w": "EVER",
-     "t": 10.573,
+     "t": 12.736,
      "hl": false
     },
     {
      "w": "SEEN",
-     "t": 10.901,
+     "t": 13.095,
      "hl": false
     }
    ],
-   "text": "Outside, the sky turns black. The worst storm anyone has ever seen."
+   "text": "Outside, the sky turns black. The worst storm anyone has seen."
   },
   {
    "shot": "dark",
-   "start": 11.43,
-   "end": 14.856,
+   "start": 13.731,
+   "end": 17.652,
    "words": [
     {
      "w": "THUNDER",
-     "t": 11.45,
+     "t": 13.751,
      "hl": true
     },
     {
      "w": "SHAKES",
-     "t": 11.944,
+     "t": 14.333,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 12.381,
+     "t": 14.847,
      "hl": false
     },
     {
      "w": "WALLS",
-     "t": 12.646,
+     "t": 15.158,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 13.025,
+     "t": 15.604,
      "hl": false
     },
     {
      "w": "CANDLES",
-     "t": 13.29,
+     "t": 15.915,
      "hl": true
     },
     {
      "w": "GO",
-     "t": 13.785,
+     "t": 16.497,
      "hl": false
     },
     {
      "w": "OUT",
-     "t": 13.992,
+     "t": 16.741,
      "hl": false
     }
    ],
@@ -215,32 +210,32 @@
   },
   {
    "shot": "doors",
-   "start": 14.856,
-   "end": 17.208,
+   "start": 17.652,
+   "end": 19.607,
    "words": [
     {
      "w": "THEN",
-     "t": 14.876,
+     "t": 17.672,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 15.256,
+     "t": 17.969,
      "hl": false
     },
     {
      "w": "DOORS",
-     "t": 15.568,
+     "t": 18.214,
      "hl": true
     },
     {
      "w": "FLY",
-     "t": 16.016,
+     "t": 18.565,
      "hl": false
     },
     {
      "w": "OPEN",
-     "t": 16.328,
+     "t": 18.81,
      "hl": false
     }
    ],
@@ -248,42 +243,42 @@
   },
   {
    "shot": "dog",
-   "start": 17.208,
-   "end": 20.08,
+   "start": 19.607,
+   "end": 22.131,
    "words": [
     {
      "w": "AND",
-     "t": 17.228,
+     "t": 19.627,
      "hl": false
     },
     {
      "w": "A",
-     "t": 17.518,
+     "t": 19.87,
      "hl": false
     },
     {
      "w": "HUGE",
-     "t": 17.681,
+     "t": 20.007,
      "hl": false
     },
     {
      "w": "BLACK",
-     "t": 18.033,
+     "t": 20.303,
      "hl": true
     },
     {
      "w": "DOG",
-     "t": 18.449,
+     "t": 20.651,
      "hl": true
     },
     {
      "w": "WALKS",
-     "t": 18.738,
+     "t": 20.893,
      "hl": false
     },
     {
      "w": "IN",
-     "t": 19.153,
+     "t": 21.241,
      "hl": false
     }
    ],
@@ -291,206 +286,153 @@
   },
   {
    "shot": "aisle",
-   "start": 20.08,
-   "end": 23.552,
+   "start": 22.131,
+   "end": 25.449,
    "words": [
     {
      "w": "IT",
-     "t": 20.1,
+     "t": 22.151,
      "hl": false
     },
     {
      "w": "RUNS",
-     "t": 20.28,
+     "t": 22.353,
      "hl": false
     },
     {
      "w": "DOWN",
-     "t": 20.56,
+     "t": 22.666,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 20.84,
+     "t": 22.979,
      "hl": false
     },
     {
      "w": "AISLE",
-     "t": 21.07,
+     "t": 23.236,
      "hl": true
     },
     {
-     "w": "STRAIGHT",
-     "t": 21.401,
-     "hl": false
-    },
-    {
      "w": "BETWEEN",
-     "t": 21.881,
+     "t": 23.605,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 22.311,
+     "t": 24.086,
      "hl": false
     },
     {
      "w": "PEOPLE",
-     "t": 22.541,
+     "t": 24.343,
      "hl": false
     },
     {
      "w": "PRAYING",
-     "t": 22.922,
+     "t": 24.768,
      "hl": false
     }
    ],
-   "text": "It runs down the aisle, straight between the people praying."
+   "text": "It runs down the aisle, between the people praying."
   },
   {
    "shot": "two_men",
-   "start": 23.552,
-   "end": 28.071,
+   "start": 25.449,
+   "end": 30.507,
    "words": [
     {
      "w": "TWO",
-     "t": 23.572,
+     "t": 25.469,
      "hl": false
     },
     {
      "w": "MEN",
-     "t": 23.825,
+     "t": 25.757,
      "hl": false
     },
     {
      "w": "ARE",
-     "t": 24.079,
+     "t": 26.046,
      "hl": false
     },
     {
      "w": "KNEELING",
-     "t": 24.332,
+     "t": 26.334,
      "hl": true
     },
     {
      "w": "AS",
-     "t": 24.861,
+     "t": 26.936,
      "hl": false
     },
     {
      "w": "IT",
-     "t": 25.059,
+     "t": 27.161,
      "hl": false
     },
     {
      "w": "PASSES",
-     "t": 25.257,
+     "t": 27.387,
      "hl": false
     },
     {
      "w": "THEM",
-     "t": 25.676,
+     "t": 27.864,
      "hl": false
     },
     {
      "w": "THEY",
-     "t": 25.984,
+     "t": 28.215,
      "hl": false
     },
     {
      "w": "NEVER",
-     "t": 26.293,
+     "t": 28.566,
      "hl": true
     },
     {
      "w": "GET",
-     "t": 26.656,
+     "t": 28.979,
      "hl": false
     },
     {
      "w": "UP",
-     "t": 26.91,
+     "t": 29.268,
      "hl": false
     },
     {
      "w": "AGAIN",
-     "t": 27.108,
+     "t": 29.494,
      "hl": false
     }
    ],
    "text": "Two men are kneeling as it passes them. They never get up again."
   },
   {
-   "shot": "another",
-   "start": 28.071,
-   "end": 31.251,
-   "words": [
-    {
-     "w": "ANOTHER",
-     "t": 28.091,
-     "hl": false
-    },
-    {
-     "w": "MAN",
-     "t": 28.556,
-     "hl": false
-    },
-    {
-     "w": "IS",
-     "t": 28.804,
-     "hl": false
-    },
-    {
-     "w": "LEFT",
-     "t": 28.999,
-     "hl": false
-    },
-    {
-     "w": "SHRIVELLED",
-     "t": 29.301,
-     "hl": false
-    },
-    {
-     "w": "LIKE",
-     "t": 29.928,
-     "hl": false
-    },
-    {
-     "w": "BURNT",
-     "t": 30.23,
-     "hl": false
-    },
-    {
-     "w": "LEATHER",
-     "t": 30.587,
-     "hl": true
-    }
-   ],
-   "text": "Another man is left shrivelled, like burnt leather."
-  },
-  {
    "shot": "gone",
-   "start": 31.251,
-   "end": 33.123,
+   "start": 30.507,
+   "end": 32.157,
    "words": [
     {
      "w": "AND",
-     "t": 31.271,
+     "t": 30.527,
      "hl": false
     },
     {
      "w": "THEN",
-     "t": 31.531,
+     "t": 30.737,
      "hl": false
     },
     {
      "w": "IT'S",
-     "t": 31.847,
+     "t": 30.992,
      "hl": false
     },
     {
      "w": "GONE",
-     "t": 32.107,
+     "t": 31.202,
      "hl": true
     }
    ],
@@ -498,452 +440,387 @@
   },
   {
    "shot": "blythburgh",
-   "start": 33.123,
-   "end": 38.248,
+   "start": 32.157,
+   "end": 36.811,
    "words": [
     {
      "w": "THAT",
-     "t": 33.143,
+     "t": 32.177,
      "hl": false
     },
     {
      "w": "SAME",
-     "t": 33.457,
+     "t": 32.542,
      "hl": false
     },
     {
      "w": "MORNING",
-     "t": 33.772,
+     "t": 32.907,
      "hl": false
     },
     {
      "w": "IT",
-     "t": 34.254,
+     "t": 33.468,
      "hl": false
     },
     {
      "w": "BURSTS",
-     "t": 34.456,
+     "t": 33.703,
      "hl": false
     },
     {
      "w": "INTO",
-     "t": 34.883,
+     "t": 34.198,
      "hl": false
     },
     {
      "w": "ANOTHER",
-     "t": 35.197,
+     "t": 34.563,
      "hl": false
     },
     {
      "w": "CHURCH",
-     "t": 35.68,
+     "t": 35.124,
      "hl": true
     },
     {
-     "w": "A",
-     "t": 36.106,
-     "hl": false
-    },
-    {
-     "w": "FEW",
-     "t": 36.252,
-     "hl": false
-    },
-    {
-     "w": "MILES",
-     "t": 36.511,
-     "hl": false
-    },
-    {
-     "w": "AWAY",
-     "t": 36.881,
-     "hl": false
-    },
-    {
      "w": "IN",
-     "t": 37.195,
+     "t": 35.62,
      "hl": false
     },
     {
      "w": "BLYTHBURGH",
-     "t": 37.397,
+     "t": 35.854,
      "hl": true
     }
    ],
-   "text": "That same morning, it bursts into another church, a few miles away in Blythburgh."
+   "text": "That same morning, it bursts into another church, in Blythburgh."
   },
   {
    "shot": "spire",
-   "start": 38.248,
-   "end": 41.709,
+   "start": 36.811,
+   "end": 38.834,
    "words": [
     {
-     "w": "TWO",
-     "t": 38.268,
-     "hl": false
-    },
-    {
-     "w": "MORE",
-     "t": 38.513,
-     "hl": false
-    },
-    {
-     "w": "PEOPLE",
-     "t": 38.81,
-     "hl": false
-    },
-    {
-     "w": "DIE",
-     "t": 39.214,
-     "hl": false
-    },
-    {
      "w": "THE",
-     "t": 39.458,
+     "t": 36.831,
      "hl": false
     },
     {
      "w": "SPIRE",
-     "t": 39.703,
+     "t": 37.046,
      "hl": true
     },
     {
      "w": "CRASHES",
-     "t": 40.053,
+     "t": 37.354,
      "hl": false
     },
     {
      "w": "THROUGH",
-     "t": 40.51,
+     "t": 37.756,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 40.967,
+     "t": 38.158,
      "hl": false
     },
     {
      "w": "ROOF",
-     "t": 41.211,
+     "t": 38.373,
      "hl": false
     }
    ],
-   "text": "Two more people die. The spire crashes through the roof."
+   "text": "The spire crashes through the roof."
   },
   {
    "shot": "marks",
-   "start": 41.709,
-   "end": 47.626,
+   "start": 38.834,
+   "end": 44.692,
    "words": [
     {
      "w": "ON",
-     "t": 41.729,
+     "t": 38.854,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 41.934,
+     "t": 39.088,
      "hl": false
     },
     {
      "w": "CHURCH",
-     "t": 42.196,
+     "t": 39.386,
      "hl": true
     },
     {
      "w": "DOOR",
-     "t": 42.629,
+     "t": 39.879,
      "hl": false
     },
     {
      "w": "IT",
-     "t": 42.948,
+     "t": 40.242,
      "hl": false
     },
     {
      "w": "LEAVES",
-     "t": 43.153,
+     "t": 40.475,
      "hl": false
     },
     {
      "w": "BLACK",
-     "t": 43.586,
+     "t": 40.968,
      "hl": true
     },
     {
      "w": "SCORCH",
-     "t": 43.962,
+     "t": 41.396,
      "hl": true
     },
     {
      "w": "MARKS",
-     "t": 44.395,
-     "hl": false
-    },
-    {
-     "w": "LIKE",
-     "t": 44.771,
-     "hl": false
-    },
-    {
-     "w": "CLAWS",
-     "t": 45.09,
+     "t": 41.888,
      "hl": false
     },
     {
      "w": "THEY'RE",
-     "t": 45.466,
+     "t": 42.316,
      "hl": false
     },
     {
      "w": "STILL",
-     "t": 45.899,
+     "t": 42.809,
      "hl": false
     },
     {
      "w": "THERE",
-     "t": 46.274,
+     "t": 43.237,
      "hl": false
     },
     {
      "w": "TODAY",
-     "t": 46.65,
+     "t": 43.664,
      "hl": true
     }
    ],
-   "text": "On the church door, it leaves black scorch marks. Like claws. They're still there today."
+   "text": "On the church door, it leaves black scorch marks. They're still there today."
   },
   {
    "shot": "bones",
-   "start": 47.626,
-   "end": 52.314,
+   "start": 44.692,
+   "end": 49.872,
    "words": [
     {
      "w": "IN",
-     "t": 47.646,
+     "t": 44.712,
      "hl": false
     },
     {
      "w": "TWENTY",
-     "t": 47.867,
+     "t": 44.984,
      "hl": false
     },
     {
      "w": "FOURTEEN",
-     "t": 48.334,
-     "hl": false
-    },
-    {
-     "w": "THE",
-     "t": 48.923,
-     "hl": false
-    },
-    {
-     "w": "SKELETON",
-     "t": 49.205,
-     "hl": true
-    },
-    {
-     "w": "OF",
-     "t": 49.794,
+     "t": 45.559,
      "hl": false
     },
     {
      "w": "A",
-     "t": 50.015,
+     "t": 46.285,
      "hl": false
     },
     {
      "w": "GIANT",
-     "t": 50.175,
+     "t": 46.481,
      "hl": true
     },
     {
-     "w": "DOG",
-     "t": 50.58,
+     "w": "DOG'S",
+     "t": 46.98,
+     "hl": false
+    },
+    {
+     "w": "SKELETON",
+     "t": 47.404,
      "hl": true
     },
     {
      "w": "WAS",
-     "t": 50.862,
+     "t": 48.13,
      "hl": false
     },
     {
      "w": "DUG",
-     "t": 51.144,
+     "t": 48.477,
      "hl": false
     },
     {
      "w": "UP",
-     "t": 51.426,
+     "t": 48.825,
      "hl": false
     },
     {
      "w": "NEARBY",
-     "t": 51.647,
+     "t": 49.097,
      "hl": false
     }
    ],
-   "text": "In twenty fourteen, the skeleton of a giant dog was dug up nearby."
+   "text": "In twenty fourteen, a giant dog's skeleton was dug up nearby."
   },
   {
    "shot": "shuck",
-   "start": 52.314,
-   "end": 57.152,
+   "start": 49.872,
+   "end": 55.549,
    "words": [
     {
      "w": "LOCALS",
-     "t": 52.334,
+     "t": 49.892,
      "hl": false
     },
     {
      "w": "CALL",
-     "t": 52.739,
+     "t": 50.402,
      "hl": false
     },
     {
      "w": "HIM",
-     "t": 53.038,
+     "t": 50.777,
      "hl": false
     },
     {
      "w": "BLACK",
-     "t": 53.284,
+     "t": 51.086,
      "hl": true
     },
     {
      "w": "SHUCK",
-     "t": 53.637,
+     "t": 51.528,
      "hl": true
     },
     {
-     "w": "IF",
-     "t": 53.989,
-     "hl": false
-    },
-    {
-     "w": "YOU",
-     "t": 54.181,
-     "hl": false
-    },
-    {
      "w": "SEE",
-     "t": 54.427,
+     "t": 51.971,
      "hl": false
     },
     {
      "w": "HIM",
-     "t": 54.672,
-     "hl": false
-    },
-    {
-     "w": "YOU",
-     "t": 54.918,
-     "hl": false
-    },
-    {
-     "w": "WON'T",
-     "t": 55.164,
-     "hl": false
-    },
-    {
-     "w": "LIVE",
-     "t": 55.463,
-     "hl": false
-    },
-    {
-     "w": "OUT",
-     "t": 55.762,
-     "hl": false
-    },
-    {
-     "w": "THE",
-     "t": 56.007,
-     "hl": false
-    },
-    {
-     "w": "YEAR",
-     "t": 56.253,
-     "hl": true
-    }
-   ],
-   "text": "Locals call him Black Shuck. If you see him, you won't live out the year."
-  },
-  {
-   "shot": "end",
-   "start": 57.152,
-   "end": 61.321,
-   "words": [
-    {
-     "w": "SO",
-     "t": 57.172,
-     "hl": false
-    },
-    {
-     "w": "IF",
-     "t": 57.354,
-     "hl": false
-    },
-    {
-     "w": "YOU'RE",
-     "t": 57.535,
-     "hl": false
-    },
-    {
-     "w": "EVER",
-     "t": 57.868,
-     "hl": false
-    },
-    {
-     "w": "IN",
-     "t": 58.15,
-     "hl": false
-    },
-    {
-     "w": "SUFFOLK",
-     "t": 58.331,
-     "hl": true
-    },
-    {
-     "w": "AT",
-     "t": 58.764,
-     "hl": false
-    },
-    {
-     "w": "NIGHT",
-     "t": 58.946,
+     "t": 52.28,
      "hl": false
     },
     {
      "w": "AND",
-     "t": 59.278,
+     "t": 52.588,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 59.51,
+     "t": 52.897,
+     "hl": false
+    },
+    {
+     "w": "WON'T",
+     "t": 53.205,
+     "hl": false
+    },
+    {
+     "w": "LIVE",
+     "t": 53.581,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 53.956,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 54.265,
+     "hl": false
+    },
+    {
+     "w": "YEAR",
+     "t": 54.573,
+     "hl": true
+    }
+   ],
+   "text": "Locals call him Black Shuck. See him, and you won't live out the year."
+  },
+  {
+   "shot": "end",
+   "start": 55.549,
+   "end": 60.219,
+   "words": [
+    {
+     "w": "SO",
+     "t": 55.569,
+     "hl": false
+    },
+    {
+     "w": "IF",
+     "t": 55.775,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 55.98,
+     "hl": false
+    },
+    {
+     "w": "EVER",
+     "t": 56.357,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 56.677,
+     "hl": false
+    },
+    {
+     "w": "SUFFOLK",
+     "t": 56.883,
+     "hl": true
+    },
+    {
+     "w": "AT",
+     "t": 57.374,
+     "hl": false
+    },
+    {
+     "w": "NIGHT",
+     "t": 57.579,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 57.956,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 58.219,
      "hl": false
     },
     {
      "w": "HEAR",
-     "t": 59.742,
+     "t": 58.482,
      "hl": false
     },
     {
      "w": "PAWS",
-     "t": 60.024,
+     "t": 58.802,
      "hl": true
     },
     {
      "w": "BEHIND",
-     "t": 60.306,
+     "t": 59.122,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 60.689,
+     "t": 59.556,
      "hl": false
     }
    ],
@@ -951,22 +828,22 @@
   },
   {
    "shot": "dont",
-   "start": 61.321,
-   "end": 64.644,
+   "start": 60.219,
+   "end": 63.505,
    "words": [
     {
      "w": "DON'T",
-     "t": 61.341,
+     "t": 60.239,
      "hl": false
     },
     {
      "w": "LOOK",
-     "t": 61.642,
+     "t": 60.527,
      "hl": true
     },
     {
      "w": "BACK",
-     "t": 61.943,
+     "t": 60.816,
      "hl": true
     }
    ],

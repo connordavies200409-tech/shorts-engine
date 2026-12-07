@@ -1,10 +1,10 @@
 {
- "duration": 64.896,
+ "duration": 62.249,
  "lines": [
   {
    "shot": "date",
    "start": 0.0,
-   "end": 4.094,
+   "end": 4.696,
    "words": [
     {
      "w": "DECEMBER",
@@ -13,42 +13,42 @@
     },
     {
      "w": "EIGHTEEN",
-     "t": 0.57,
+     "t": 0.662,
      "hl": true
     },
     {
      "w": "SEVENTY",
-     "t": 1.12,
+     "t": 1.305,
      "hl": true
     },
     {
      "w": "TWO",
-     "t": 1.612,
+     "t": 1.88,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 1.876,
+     "t": 2.188,
      "hl": false
     },
     {
      "w": "MIDDLE",
-     "t": 2.139,
+     "t": 2.496,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 2.574,
+     "t": 3.004,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 2.78,
+     "t": 3.245,
      "hl": false
     },
     {
      "w": "ATLANTIC",
-     "t": 3.044,
+     "t": 3.553,
      "hl": true
     }
    ],
@@ -56,239 +56,176 @@
   },
   {
    "shot": "sailor",
-   "start": 4.094,
-   "end": 7.115,
+   "start": 4.696,
+   "end": 6.827,
    "words": [
     {
      "w": "YOU'RE",
-     "t": 4.114,
+     "t": 4.716,
      "hl": false
     },
     {
      "w": "A",
-     "t": 4.462,
+     "t": 5.055,
      "hl": false
     },
     {
      "w": "SAILOR",
-     "t": 4.6,
+     "t": 5.188,
      "hl": false
     },
     {
      "w": "ON",
-     "t": 5.002,
-     "hl": false
-    },
-    {
-     "w": "A",
-     "t": 5.192,
-     "hl": false
-    },
-    {
-     "w": "SHIP",
-     "t": 5.329,
-     "hl": false
-    },
-    {
-     "w": "CALLED",
-     "t": 5.625,
+     "t": 5.579,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 6.027,
+     "t": 5.764,
      "hl": false
     },
     {
      "w": "DEI",
-     "t": 6.27,
+     "t": 6.0,
      "hl": false
     },
     {
      "w": "GRATIA",
-     "t": 6.513,
+     "t": 6.237,
      "hl": false
     }
    ],
-   "text": "You're a sailor on a ship called the Dei Gratia."
+   "text": "You're a sailor on the Dei Gratia."
   },
   {
    "shot": "drifting",
-   "start": 7.115,
-   "end": 12.149,
+   "start": 6.827,
+   "end": 11.372,
    "words": [
     {
      "w": "ON",
-     "t": 7.135,
+     "t": 6.847,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 7.346,
+     "t": 7.123,
      "hl": false
     },
     {
      "w": "HORIZON",
-     "t": 7.615,
-     "hl": false
-    },
-    {
-     "w": "THERE'S",
-     "t": 8.119,
+     "t": 7.476,
      "hl": false
     },
     {
      "w": "ANOTHER",
-     "t": 8.564,
+     "t": 8.136,
      "hl": false
     },
     {
      "w": "SHIP",
-     "t": 9.068,
+     "t": 8.795,
      "hl": false
     },
     {
      "w": "DRIFTING",
-     "t": 9.396,
+     "t": 9.225,
      "hl": true
     },
     {
      "w": "SAILS",
-     "t": 9.958,
+     "t": 9.961,
      "hl": false
     },
     {
      "w": "HALF",
-     "t": 10.344,
+     "t": 10.467,
      "hl": false
     },
     {
      "w": "UP",
-     "t": 10.672,
+     "t": 10.896,
      "hl": false
-    },
-    {
-     "w": "STEERING",
-     "t": 10.883,
-     "hl": false
-    },
-    {
-     "w": "NOWHERE",
-     "t": 11.445,
-     "hl": true
     }
    ],
-   "text": "On the horizon, there's another ship. Drifting. Sails half up. Steering nowhere."
+   "text": "On the horizon, another ship. Drifting. Sails half up."
   },
   {
    "shot": "name",
-   "start": 12.149,
-   "end": 14.711,
+   "start": 11.372,
+   "end": 13.6,
    "words": [
     {
      "w": "HER",
-     "t": 12.169,
+     "t": 11.392,
      "hl": false
     },
     {
      "w": "NAME",
-     "t": 12.457,
+     "t": 11.633,
      "hl": false
     },
     {
      "w": "IS",
-     "t": 12.808,
+     "t": 11.927,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 13.033,
+     "t": 12.115,
      "hl": false
     },
     {
      "w": "MARY",
-     "t": 13.321,
+     "t": 12.356,
      "hl": true
     },
     {
      "w": "CELESTE",
-     "t": 13.672,
+     "t": 12.65,
      "hl": true
     }
    ],
    "text": "Her name is the Mary Celeste."
   },
   {
-   "shot": "signal",
-   "start": 14.711,
-   "end": 17.166,
-   "words": [
-    {
-     "w": "YOU",
-     "t": 14.731,
-     "hl": false
-    },
-    {
-     "w": "SIGNAL",
-     "t": 15.042,
-     "hl": false
-    },
-    {
-     "w": "HER",
-     "t": 15.557,
-     "hl": false
-    },
-    {
-     "w": "NOBODY",
-     "t": 15.869,
-     "hl": true
-    },
-    {
-     "w": "ANSWERS",
-     "t": 16.383,
-     "hl": false
-    }
-   ],
-   "text": "You signal her. Nobody answers."
-  },
-  {
    "shot": "row",
-   "start": 17.166,
-   "end": 20.033,
+   "start": 13.6,
+   "end": 16.691,
    "words": [
     {
      "w": "SO",
-     "t": 17.186,
+     "t": 13.62,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 17.402,
+     "t": 13.856,
      "hl": false
     },
     {
      "w": "ROW",
-     "t": 17.677,
+     "t": 14.158,
      "hl": false
     },
     {
      "w": "ACROSS",
-     "t": 17.952,
+     "t": 14.46,
      "hl": false
     },
     {
      "w": "AND",
-     "t": 18.407,
+     "t": 14.958,
      "hl": false
     },
     {
      "w": "CLIMB",
-     "t": 18.683,
+     "t": 15.26,
      "hl": false
     },
     {
      "w": "ABOARD",
-     "t": 19.078,
+     "t": 15.692,
      "hl": false
     }
    ],
@@ -296,22 +233,22 @@
   },
   {
    "shot": "deck",
-   "start": 20.033,
-   "end": 21.688,
+   "start": 16.691,
+   "end": 18.082,
    "words": [
     {
      "w": "NOBODY",
-     "t": 20.053,
+     "t": 16.711,
      "hl": true
     },
     {
      "w": "ON",
-     "t": 20.702,
+     "t": 17.24,
      "hl": false
     },
     {
      "w": "DECK",
-     "t": 21.01,
+     "t": 17.491,
      "hl": false
     }
    ],
@@ -319,17 +256,17 @@
   },
   {
    "shot": "below",
-   "start": 21.688,
-   "end": 23.676,
+   "start": 18.082,
+   "end": 19.742,
    "words": [
     {
      "w": "NOBODY",
-     "t": 21.708,
+     "t": 18.102,
      "hl": true
     },
     {
      "w": "BELOW",
-     "t": 22.386,
+     "t": 18.605,
      "hl": false
     }
    ],
@@ -337,92 +274,92 @@
   },
   {
    "shot": "cabin",
-   "start": 23.676,
-   "end": 28.842,
+   "start": 19.742,
+   "end": 26.104,
    "words": [
     {
      "w": "IN",
-     "t": 23.696,
+     "t": 19.762,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 23.885,
+     "t": 19.996,
      "hl": false
     },
     {
      "w": "CAPTAIN'S",
-     "t": 24.126,
+     "t": 20.296,
      "hl": false
     },
     {
      "w": "CABIN",
-     "t": 24.63,
+     "t": 20.922,
      "hl": false
     },
     {
      "w": "THERE'S",
-     "t": 24.977,
+     "t": 21.352,
      "hl": false
     },
     {
      "w": "A",
-     "t": 25.376,
+     "t": 21.848,
      "hl": false
     },
     {
      "w": "TOY",
-     "t": 25.512,
+     "t": 22.018,
      "hl": true
     },
     {
      "w": "HIS",
-     "t": 25.754,
+     "t": 22.317,
      "hl": false
     },
     {
      "w": "WIFE",
-     "t": 25.995,
+     "t": 22.617,
      "hl": false
     },
     {
      "w": "AND",
-     "t": 26.289,
+     "t": 22.983,
      "hl": false
     },
     {
      "w": "TWO",
-     "t": 26.531,
+     "t": 23.282,
      "hl": false
     },
     {
      "w": "YEAR",
-     "t": 26.772,
+     "t": 23.582,
      "hl": false
     },
     {
      "w": "OLD",
-     "t": 27.066,
+     "t": 23.948,
      "hl": false
     },
     {
      "w": "DAUGHTER",
-     "t": 27.308,
+     "t": 24.247,
      "hl": true
     },
     {
      "w": "WERE",
-     "t": 27.812,
+     "t": 24.873,
      "hl": false
     },
     {
      "w": "ON",
-     "t": 28.106,
+     "t": 25.239,
      "hl": false
     },
     {
      "w": "BOARD",
-     "t": 28.295,
+     "t": 25.473,
      "hl": false
     }
    ],
@@ -430,138 +367,100 @@
   },
   {
    "shot": "food",
-   "start": 28.842,
-   "end": 31.554,
+   "start": 26.104,
+   "end": 29.288,
    "words": [
     {
      "w": "SIX",
-     "t": 28.862,
+     "t": 26.124,
      "hl": false
     },
     {
      "w": "MONTHS",
-     "t": 29.154,
+     "t": 26.471,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 29.637,
+     "t": 27.046,
      "hl": false
     },
     {
      "w": "FOOD",
-     "t": 29.866,
+     "t": 27.318,
      "hl": true
     },
     {
      "w": "PLENTY",
-     "t": 30.222,
+     "t": 27.742,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 30.706,
+     "t": 28.317,
      "hl": false
     },
     {
      "w": "WATER",
-     "t": 30.935,
+     "t": 28.589,
      "hl": true
     }
    ],
    "text": "Six months of food. Plenty of water."
   },
   {
-   "shot": "things",
-   "start": 31.554,
-   "end": 34.129,
-   "words": [
-    {
-     "w": "THEIR",
-     "t": 31.574,
-     "hl": false
-    },
-    {
-     "w": "CLOTHES",
-     "t": 31.948,
-     "hl": true
-    },
-    {
-     "w": "THEIR",
-     "t": 32.435,
-     "hl": false
-    },
-    {
-     "w": "BOOTS",
-     "t": 32.808,
-     "hl": true
-    },
-    {
-     "w": "THEIR",
-     "t": 33.182,
-     "hl": false
-    },
-    {
-     "w": "PIPES",
-     "t": 33.555,
-     "hl": false
-    }
-   ],
-   "text": "Their clothes. Their boots. Their pipes."
-  },
-  {
    "shot": "cargo",
-   "start": 34.129,
-   "end": 39.044,
+   "start": 29.288,
+   "end": 35.409,
    "words": [
     {
      "w": "THE",
-     "t": 34.149,
+     "t": 29.308,
      "hl": false
     },
     {
      "w": "CARGO",
-     "t": 34.445,
+     "t": 29.68,
      "hl": false
     },
     {
      "w": "IS",
-     "t": 34.869,
+     "t": 30.213,
      "hl": false
     },
     {
      "w": "ALMOST",
-     "t": 35.101,
+     "t": 30.505,
      "hl": false
     },
     {
      "w": "UNTOUCHED",
-     "t": 35.589,
+     "t": 31.119,
      "hl": false
     },
     {
      "w": "SEVENTEEN",
-     "t": 36.271,
+     "t": 31.976,
      "hl": false
     },
     {
      "w": "HUNDRED",
-     "t": 36.953,
+     "t": 32.833,
      "hl": false
     },
     {
      "w": "BARRELS",
-     "t": 37.506,
+     "t": 33.528,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 38.059,
+     "t": 34.223,
      "hl": false
     },
     {
      "w": "ALCOHOL",
-     "t": 38.291,
+     "t": 34.514,
      "hl": true
     }
    ],
@@ -569,42 +468,42 @@
   },
   {
    "shot": "lifeboat",
-   "start": 39.044,
-   "end": 42.108,
+   "start": 35.409,
+   "end": 38.624,
    "words": [
     {
      "w": "THE",
-     "t": 39.064,
+     "t": 35.429,
      "hl": false
     },
     {
      "w": "ONLY",
-     "t": 39.324,
+     "t": 35.706,
      "hl": false
     },
     {
      "w": "THING",
-     "t": 39.641,
+     "t": 36.042,
      "hl": false
     },
     {
      "w": "MISSING",
-     "t": 40.014,
+     "t": 36.439,
      "hl": false
     },
     {
      "w": "IS",
-     "t": 40.501,
+     "t": 36.955,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 40.705,
+     "t": 37.171,
      "hl": false
     },
     {
      "w": "LIFEBOAT",
-     "t": 40.965,
+     "t": 37.448,
      "hl": true
     }
    ],
@@ -612,218 +511,193 @@
   },
   {
    "shot": "log",
-   "start": 42.108,
-   "end": 47.177,
+   "start": 38.624,
+   "end": 43.599,
    "words": [
     {
      "w": "THE",
-     "t": 42.128,
+     "t": 38.644,
      "hl": false
     },
     {
      "w": "LAST",
-     "t": 42.394,
-     "hl": false
-    },
-    {
-     "w": "ENTRY",
-     "t": 42.718,
-     "hl": false
-    },
-    {
-     "w": "IN",
-     "t": 43.099,
-     "hl": false
-    },
-    {
-     "w": "THE",
-     "t": 43.307,
+     "t": 38.98,
      "hl": false
     },
     {
      "w": "LOG",
-     "t": 43.573,
+     "t": 39.39,
      "hl": true
     },
     {
+     "w": "ENTRY",
+     "t": 39.726,
+     "hl": false
+    },
+    {
      "w": "IS",
-     "t": 43.838,
+     "t": 40.208,
      "hl": false
     },
     {
      "w": "NINE",
-     "t": 44.046,
+     "t": 40.471,
      "hl": false
     },
     {
      "w": "DAYS",
-     "t": 44.37,
+     "t": 40.88,
      "hl": false
     },
     {
      "w": "OLD",
-     "t": 44.693,
-     "hl": false
-    },
-    {
-     "w": "IT",
-     "t": 44.959,
-     "hl": false
-    },
-    {
-     "w": "SAYS",
-     "t": 45.167,
+     "t": 41.289,
      "hl": false
     },
     {
      "w": "NOTHING",
-     "t": 45.491,
+     "t": 41.625,
      "hl": true
     },
     {
      "w": "IS",
-     "t": 45.988,
+     "t": 42.254,
      "hl": false
     },
     {
      "w": "WRONG",
-     "t": 46.196,
+     "t": 42.517,
      "hl": true
     }
    ],
-   "text": "The last entry in the log is nine days old. It says nothing is wrong."
+   "text": "The last log entry is nine days old. Nothing is wrong."
   },
   {
    "shot": "ten",
-   "start": 47.177,
-   "end": 52.421,
+   "start": 43.599,
+   "end": 48.968,
    "words": [
     {
      "w": "TEN",
-     "t": 47.197,
+     "t": 43.619,
      "hl": true
     },
     {
      "w": "PEOPLE",
-     "t": 47.45,
+     "t": 43.913,
      "hl": false
     },
     {
      "w": "LEFT",
-     "t": 47.869,
+     "t": 44.398,
      "hl": false
     },
     {
      "w": "A",
-     "t": 48.177,
-     "hl": false
-    },
-    {
-     "w": "PERFECTLY",
-     "t": 48.321,
+     "t": 44.756,
      "hl": false
     },
     {
      "w": "GOOD",
-     "t": 48.905,
+     "t": 44.922,
      "hl": false
     },
     {
      "w": "SHIP",
-     "t": 49.213,
+     "t": 45.28,
      "hl": false
     },
     {
      "w": "FOR",
-     "t": 49.522,
+     "t": 45.638,
      "hl": false
     },
     {
      "w": "A",
-     "t": 49.775,
+     "t": 45.932,
      "hl": false
     },
     {
      "w": "TINY",
-     "t": 49.918,
+     "t": 46.098,
      "hl": false
     },
     {
      "w": "BOAT",
-     "t": 50.227,
+     "t": 46.456,
      "hl": false
     },
     {
      "w": "IN",
-     "t": 50.535,
+     "t": 46.813,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 50.733,
+     "t": 47.043,
      "hl": false
     },
     {
      "w": "MIDDLE",
-     "t": 50.987,
+     "t": 47.337,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 51.405,
+     "t": 47.823,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 51.604,
+     "t": 48.053,
      "hl": false
     },
     {
      "w": "OCEAN",
-     "t": 51.857,
+     "t": 48.347,
      "hl": false
     }
    ],
-   "text": "Ten people left a perfectly good ship, for a tiny boat, in the middle of the ocean."
+   "text": "Ten people left a good ship, for a tiny boat, in the middle of the ocean."
   },
   {
    "shot": "never",
-   "start": 52.421,
-   "end": 55.306,
+   "start": 48.968,
+   "end": 51.623,
    "words": [
     {
      "w": "NONE",
-     "t": 52.441,
+     "t": 48.988,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 52.744,
+     "t": 49.257,
      "hl": false
     },
     {
      "w": "THEM",
-     "t": 52.938,
+     "t": 49.43,
      "hl": false
     },
     {
      "w": "WERE",
-     "t": 53.241,
+     "t": 49.699,
      "hl": false
     },
     {
      "w": "EVER",
-     "t": 53.544,
+     "t": 49.968,
      "hl": false
     },
     {
      "w": "SEEN",
-     "t": 53.847,
+     "t": 50.237,
      "hl": true
     },
     {
      "w": "AGAIN",
-     "t": 54.149,
+     "t": 50.506,
      "hl": false
     }
    ],
@@ -831,37 +705,37 @@
   },
   {
    "shot": "theories",
-   "start": 55.306,
-   "end": 58.206,
+   "start": 51.623,
+   "end": 54.723,
    "words": [
     {
      "w": "PIRATES?",
-     "t": 55.326,
+     "t": 51.643,
      "hl": true
     },
     {
      "w": "A",
-     "t": 55.923,
+     "t": 52.285,
      "hl": false
     },
     {
      "w": "SEA",
-     "t": 56.104,
+     "t": 52.479,
      "hl": false
     },
     {
      "w": "MONSTER?",
-     "t": 56.423,
+     "t": 52.822,
      "hl": true
     },
     {
      "w": "NOBODY",
-     "t": 57.02,
+     "t": 53.463,
      "hl": true
     },
     {
      "w": "KNOWS",
-     "t": 57.548,
+     "t": 54.03,
      "hl": false
     }
    ],
@@ -869,72 +743,72 @@
   },
   {
    "shot": "reef",
-   "start": 58.206,
-   "end": 64.896,
+   "start": 54.723,
+   "end": 62.249,
    "words": [
     {
      "w": "TWELVE",
-     "t": 58.226,
+     "t": 54.743,
      "hl": false
     },
     {
      "w": "YEARS",
-     "t": 58.648,
+     "t": 55.248,
      "hl": false
     },
     {
      "w": "LATER",
-     "t": 59.015,
+     "t": 55.687,
      "hl": false
     },
     {
      "w": "HER",
-     "t": 59.382,
+     "t": 56.126,
      "hl": false
     },
     {
      "w": "LAST",
-     "t": 59.638,
+     "t": 56.432,
      "hl": false
     },
     {
      "w": "CAPTAIN",
-     "t": 59.949,
+     "t": 56.804,
      "hl": false
     },
     {
      "w": "WRECKED",
-     "t": 60.428,
+     "t": 57.376,
      "hl": false
     },
     {
      "w": "HER",
-     "t": 60.906,
+     "t": 57.948,
      "hl": false
     },
     {
      "w": "ON",
-     "t": 61.161,
+     "t": 58.253,
      "hl": false
     },
     {
      "w": "A",
-     "t": 61.362,
+     "t": 58.493,
      "hl": false
     },
     {
      "w": "REEF",
-     "t": 61.506,
+     "t": 58.666,
      "hl": true
     },
     {
      "w": "ON",
-     "t": 61.817,
+     "t": 59.038,
      "hl": false
     },
     {
      "w": "PURPOSE",
-     "t": 62.018,
+     "t": 59.277,
      "hl": true
     }
    ],

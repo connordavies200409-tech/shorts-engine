@@ -117,7 +117,7 @@ const hang = group(bed, [2.75, 3.05, 1.6]);
 mesh(cap(0.3, 1.3), '#7a6a9a', hang, [0, -0.85, 0]);
 mesh(sph(0.26), E.SKIN, hang, [0, -1.85, 0], [0.9, 1.1, 0.8]);
 addExtra('hang', hang, () => { hang.rotation.set(0, 0, 0); });
-const tongue = mesh(sph(0.35, 14, 10), mat('#d86a7a', { roughness: 0.4 }), scene, [0, 0, 0], [0.7, 0.3, 1.2]);
+const tongue = mesh(sph(0.24, 14, 10), mat('#d86a7a', { roughness: 0.4 }), scene, [0, 0, 0], [0.7, 0.3, 1.2]);
 addExtra('tongue', tongue);
 
 // ---------- staging ----------
@@ -157,8 +157,8 @@ export const SHOTS = {
   news(lt, d) {
     stage({ set: 'hall', chars: [], show: ['tv'] });
     mood({ fog: null, hemiI: 0.3, sunI: 0.1, exposure: 1.0, bg: '#0a0c12' });
-    tv.position.set(64, 4.5, 2); tv.rotation.set(0, -0.2, 0);
-    cam([64.8, 4.6, 11 - lt * 0.3], [64, 4.4, 2], 40);
+    tv.position.set(64, 4.5, 2); tv.rotation.set(0, 0, 0);
+    cam([64, 3.4, 17.5 - lt * 0.4], [64, 2.8, 2], 40);
     return { overlays: [...std(), vignette(0.85)] };
   },
   locks(lt, d) {
@@ -189,7 +189,7 @@ export const SHOTS = {
     bathroom([], ['drop0', 'drop1', 'drop2'], { hemiI: 0.2 }); bathLight.intensity = 4;
     drip(lt, BX - 2.5, 4.3, 3.9, -4.4);
     cam([BX - 1.5, 5.0, -1.2], [BX - 2.5, 4.0, -4.4], 40);
-    return { overlays: [...std(), vignette(0.95), bigText('drip.', 900, 60, '#bfe3ff', 0), bigText('drip.', 960, 60, '#bfe3ff', 0.55), bigText('drip.', 1020, 60, '#bfe3ff', 1.1)] };
+    return { overlays: [...std(), vignette(0.95), bigText('drip.', 900, 60, '#bfe3ff', 0), bigText('drip.', 960, 60, '#bfe3ff', d * 0.3), bigText('drip.', 1020, 60, '#bfe3ff', d * 0.6)] };
   },
   tap(lt, d) {
     bedroom(); inBed(); setClock('00:04');
@@ -211,7 +211,7 @@ export const SHOTS = {
     const l = lt > 0.3 ? Math.max(0, Math.sin((lt - 0.3) * 4)) : 0;
     tongue.position.set(hp.x + 0.25, hp.y - 0.4 + l * 0.25, hp.z + 0.05); tongue.visible = l > 0.05; tongue.rotation.x = -0.6;
     cam([hp.x + 2.8, hp.y - 0.2, hp.z + 2.6], [hp.x + 0.2, hp.y - 0.25, hp.z], 40);
-    return { overlays: [...std(), vignette(0.95), lt > 1.2 ? card('GOOD', 'BOY', '', 1.2) : null] };
+    return { overlays: [...std(), vignette(0.95), lt > d * 0.6 ? card('GOOD', 'BOY', '', d * 0.6) : null] };
   },
   sleep(lt, d) {
     bedroom([you], ['hang']); inBed(); setClock('00:21'); you.arms[1].sh.visible = false;
@@ -266,7 +266,7 @@ export const SHOTS = {
   },
   words(lt, d) {
     bathroom([], ['writing'], { hemiI: 0.55 });
-    cam([BX - 2.5, 6.4, -0.6 - lt * 0.12], [BX - 2.5, 6.4, -4.9], 40);
+    cam([BX - 2.5, 5.9, 3.6 - lt * 0.25], [BX - 2.5, 5.0, -4.9], 40);
     return { overlays: [...std(), vignette(0.95)], shake: lt < 0.5 ? Math.sin(lt * 70) * 0.02 : 0 };
   },
   covers(lt, d) {

@@ -34,3 +34,11 @@ python3 tts.py ep8 && ./build.sh ep8 stills && python3 sheet.py ep8   # check st
 ## Episode recipe
 1. A relatable drunk/geeked moment. 2. Escalate absurdly in 3-4 beats. 3. A gag card on most beats.
 4. A deadpan punchline, ideally a callback (Gary, the fridge). Aim for 20-40 s, 9-15 lines.
+
+## Horror channel (h1, h2, ...)
+Same engine, scary tone: episodes are `eps/hN/script.py` + `web/episodes/hN.js`, sharing `web/episodes/hkit.js`
+(dark theme, rain/lightning/vignette overlays, dog, sea). Script extras: `SPEED`, `GAP`, an optional 4th
+per-line value (extra pause in seconds) and `AMBIENCE = {'drone', 'wind', 'rain', 'root'}` for the baked-in bed
+(mix.py keeps the narration on top). Narrator: `af_nicole` (whisper) at SPEED 1.2; aim for 60-65 s.
+Real events are told factually and labelled TRUE STORY; legend parts get a LOCAL LEGEND / URBAN LEGEND badge.
+Finished videos go to `shorts-media/horror/`.

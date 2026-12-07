@@ -1,10 +1,10 @@
 {
- "duration": 61.029,
+ "duration": 62.394,
  "lines": [
   {
    "shot": "date",
    "start": 0.0,
-   "end": 2.562,
+   "end": 2.525,
    "words": [
     {
      "w": "BOXING",
@@ -13,17 +13,17 @@
     },
     {
      "w": "DAY",
-     "t": 0.531,
+     "t": 0.521,
      "hl": false
     },
     {
      "w": "NINETEEN",
-     "t": 0.84,
+     "t": 0.825,
      "hl": true
     },
     {
      "w": "HUNDRED",
-     "t": 1.484,
+     "t": 1.458,
      "hl": true
     }
    ],
@@ -31,135 +31,120 @@
   },
   {
    "shot": "sailing",
-   "start": 2.562,
-   "end": 7.522,
+   "start": 2.525,
+   "end": 7.383,
    "words": [
     {
      "w": "YOU'RE",
-     "t": 2.582,
+     "t": 2.545,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 2.94,
+     "t": 2.967,
      "hl": false
     },
     {
      "w": "RELIEF",
-     "t": 3.189,
+     "t": 3.261,
      "hl": false
     },
     {
      "w": "KEEPER",
-     "t": 3.602,
+     "t": 3.746,
      "hl": false
     },
     {
      "w": "SAILING",
-     "t": 4.014,
+     "t": 4.232,
      "hl": false
     },
     {
      "w": "TO",
-     "t": 4.48,
+     "t": 4.781,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 4.675,
+     "t": 5.011,
      "hl": false
     },
     {
      "w": "FLANNAN",
-     "t": 4.925,
+     "t": 5.305,
      "hl": true
     },
     {
      "w": "ISLES",
-     "t": 5.391,
+     "t": 5.854,
      "hl": true
     },
     {
      "w": "OFF",
-     "t": 5.749,
-     "hl": false
-    },
-    {
-     "w": "THE",
-     "t": 5.999,
-     "hl": false
-    },
-    {
-     "w": "COAST",
-     "t": 6.248,
-     "hl": false
-    },
-    {
-     "w": "OF",
-     "t": 6.606,
+     "t": 6.276,
      "hl": false
     },
     {
      "w": "SCOTLAND",
-     "t": 6.801,
+     "t": 6.569,
      "hl": true
     }
    ],
-   "text": "You're the relief keeper, sailing to the Flannan Isles, off the coast of Scotland."
+   "text": "You're the relief keeper, sailing to the Flannan Isles, off Scotland."
   },
   {
    "shot": "three",
-   "start": 7.522,
-   "end": 11.096,
+   "start": 7.383,
+   "end": 11.538,
    "words": [
     {
      "w": "THREE",
-     "t": 7.542,
+     "t": 7.403,
      "hl": true
     },
     {
      "w": "MEN",
-     "t": 7.882,
+     "t": 7.802,
      "hl": false
     },
     {
      "w": "LIVE",
-     "t": 8.12,
+     "t": 8.081,
      "hl": false
     },
     {
      "w": "ON",
-     "t": 8.409,
+     "t": 8.42,
      "hl": false
     },
     {
      "w": "THIS",
-     "t": 8.595,
+     "t": 8.638,
      "hl": false
     },
     {
      "w": "ROCK",
-     "t": 8.884,
+     "t": 8.977,
      "hl": false
     },
     {
      "w": "KEEPING",
-     "t": 9.173,
+     "t": 9.316,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 9.616,
+     "t": 9.836,
      "hl": false
     },
     {
      "w": "LIGHTHOUSE",
-     "t": 9.854,
+     "t": 10.115,
      "hl": false
     },
     {
      "w": "BURNING",
-     "t": 10.452,
+     "t": 10.817,
      "hl": false
     }
    ],
@@ -167,52 +152,52 @@
   },
   {
    "shot": "no_light",
-   "start": 11.096,
-   "end": 14.594,
+   "start": 11.538,
+   "end": 15.406,
    "words": [
     {
      "w": "BUT",
-     "t": 11.116,
+     "t": 11.558,
      "hl": false
     },
     {
      "w": "FOR",
-     "t": 11.374,
+     "t": 11.848,
      "hl": false
     },
     {
      "w": "ELEVEN",
-     "t": 11.631,
+     "t": 12.139,
      "hl": true
     },
     {
      "w": "DAYS",
-     "t": 12.057,
+     "t": 12.619,
      "hl": false
     },
     {
      "w": "NOBODY",
-     "t": 12.37,
+     "t": 12.973,
      "hl": true
     },
     {
      "w": "HAS",
-     "t": 12.796,
+     "t": 13.454,
      "hl": false
     },
     {
      "w": "SEEN",
-     "t": 13.053,
+     "t": 13.744,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 13.367,
+     "t": 14.098,
      "hl": false
     },
     {
      "w": "LIGHT",
-     "t": 13.624,
+     "t": 14.389,
      "hl": true
     }
    ],
@@ -220,37 +205,37 @@
   },
   {
    "shot": "landing",
-   "start": 14.594,
-   "end": 17.115,
+   "start": 15.406,
+   "end": 18.1,
    "words": [
     {
      "w": "NO",
-     "t": 14.614,
+     "t": 15.426,
      "hl": false
     },
     {
      "w": "FLAG",
-     "t": 14.86,
+     "t": 15.691,
      "hl": false
     },
     {
      "w": "NOBODY",
-     "t": 15.244,
+     "t": 16.104,
      "hl": true
     },
     {
      "w": "ON",
-     "t": 15.764,
+     "t": 16.663,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 16.011,
+     "t": 16.928,
      "hl": false
     },
     {
      "w": "LANDING",
-     "t": 16.326,
+     "t": 17.267,
      "hl": true
     }
    ],
@@ -258,47 +243,47 @@
   },
   {
    "shot": "horn",
-   "start": 17.115,
-   "end": 19.913,
+   "start": 18.1,
+   "end": 21.29,
    "words": [
     {
      "w": "THE",
-     "t": 17.135,
+     "t": 18.12,
      "hl": false
     },
     {
      "w": "BOAT",
-     "t": 17.406,
+     "t": 18.432,
      "hl": false
     },
     {
      "w": "SOUNDS",
-     "t": 17.735,
+     "t": 18.812,
      "hl": false
     },
     {
      "w": "ITS",
-     "t": 18.183,
+     "t": 19.327,
      "hl": false
     },
     {
      "w": "HORN",
-     "t": 18.453,
+     "t": 19.639,
      "hl": false
     },
     {
      "w": "FIRES",
-     "t": 18.783,
+     "t": 20.019,
      "hl": false
     },
     {
      "w": "A",
-     "t": 19.172,
+     "t": 20.466,
      "hl": false
     },
     {
      "w": "FLARE",
-     "t": 19.325,
+     "t": 20.643,
      "hl": false
     }
    ],
@@ -306,12 +291,12 @@
   },
   {
    "shot": "nothing",
-   "start": 19.913,
-   "end": 21.317,
+   "start": 21.29,
+   "end": 22.543,
    "words": [
     {
      "w": "NOTHING",
-     "t": 19.933,
+     "t": 21.31,
      "hl": true
     }
    ],
@@ -319,32 +304,32 @@
   },
   {
    "shot": "climb",
-   "start": 21.317,
-   "end": 22.945,
+   "start": 22.543,
+   "end": 23.934,
    "words": [
     {
      "w": "SO",
-     "t": 21.337,
+     "t": 22.563,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 21.54,
+     "t": 22.731,
      "hl": false
     },
     {
      "w": "CLIMB",
-     "t": 21.799,
+     "t": 22.947,
      "hl": false
     },
     {
      "w": "UP",
-     "t": 22.171,
+     "t": 23.256,
      "hl": false
     },
     {
      "w": "ALONE",
-     "t": 22.373,
+     "t": 23.425,
      "hl": true
     }
    ],
@@ -352,52 +337,52 @@
   },
   {
    "shot": "door",
-   "start": 22.945,
-   "end": 26.197,
+   "start": 23.934,
+   "end": 27.755,
    "words": [
     {
      "w": "THE",
-     "t": 22.965,
+     "t": 23.954,
      "hl": false
     },
     {
      "w": "DOOR",
-     "t": 23.265,
+     "t": 24.311,
      "hl": false
     },
     {
      "w": "IS",
-     "t": 23.631,
+     "t": 24.745,
      "hl": false
     },
     {
      "w": "SHUT",
-     "t": 23.867,
+     "t": 25.025,
      "hl": false
     },
     {
      "w": "INSIDE",
-     "t": 24.232,
+     "t": 25.46,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 24.729,
+     "t": 26.049,
      "hl": false
     },
     {
      "w": "FIRE",
-     "t": 25.03,
+     "t": 26.407,
      "hl": false
     },
     {
      "w": "IS",
-     "t": 25.396,
+     "t": 26.841,
      "hl": false
     },
     {
      "w": "COLD",
-     "t": 25.631,
+     "t": 27.121,
      "hl": true
     }
    ],
@@ -405,47 +390,47 @@
   },
   {
    "shot": "clock",
-   "start": 26.197,
-   "end": 29.122,
+   "start": 27.755,
+   "end": 30.58,
    "words": [
     {
      "w": "AND",
-     "t": 26.217,
+     "t": 27.775,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 26.454,
+     "t": 28.002,
      "hl": false
     },
     {
      "w": "CLOCK",
-     "t": 26.691,
+     "t": 28.228,
      "hl": true
     },
     {
      "w": "ON",
-     "t": 27.031,
+     "t": 28.552,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 27.216,
+     "t": 28.729,
      "hl": false
     },
     {
      "w": "WALL",
-     "t": 27.453,
+     "t": 28.956,
      "hl": false
     },
     {
      "w": "HAS",
-     "t": 27.742,
+     "t": 29.231,
      "hl": false
     },
     {
      "w": "STOPPED",
-     "t": 27.979,
+     "t": 29.457,
      "hl": true
     }
    ],
@@ -453,304 +438,241 @@
   },
   {
    "shot": "coats",
-   "start": 29.122,
-   "end": 33.67,
+   "start": 30.58,
+   "end": 36.142,
    "words": [
     {
      "w": "TWO",
-     "t": 29.142,
+     "t": 30.6,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 29.371,
+     "t": 30.914,
      "hl": false
     },
     {
      "w": "THEIR",
-     "t": 29.55,
+     "t": 31.159,
      "hl": false
     },
     {
      "w": "WATERPROOF",
-     "t": 29.878,
+     "t": 31.609,
      "hl": false
     },
     {
      "w": "COATS",
-     "t": 30.455,
+     "t": 32.399,
      "hl": true
     },
     {
      "w": "ARE",
-     "t": 30.784,
+     "t": 32.849,
      "hl": false
     },
     {
      "w": "GONE",
-     "t": 31.013,
+     "t": 33.162,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 31.291,
+     "t": 33.544,
      "hl": false
     },
     {
      "w": "THIRD",
-     "t": 31.52,
+     "t": 33.857,
      "hl": true
     },
     {
      "w": "IS",
-     "t": 31.848,
+     "t": 34.307,
      "hl": false
     },
     {
      "w": "STILL",
-     "t": 32.027,
-     "hl": false
-    },
-    {
-     "w": "HANGING",
-     "t": 32.356,
+     "t": 34.552,
      "hl": false
     },
     {
      "w": "ON",
-     "t": 32.784,
+     "t": 35.002,
      "hl": false
     },
     {
      "w": "ITS",
-     "t": 32.963,
+     "t": 35.247,
      "hl": false
     },
     {
      "w": "HOOK",
-     "t": 33.192,
+     "t": 35.56,
      "hl": false
     }
    ],
-   "text": "Two of their waterproof coats are gone. The third is still hanging on its hook."
+   "text": "Two of their waterproof coats are gone. The third is still on its hook."
   },
   {
    "shot": "one_man",
-   "start": 33.67,
-   "end": 37.716,
+   "start": 36.142,
+   "end": 40.486,
    "words": [
     {
      "w": "SO",
-     "t": 33.69,
+     "t": 36.162,
      "hl": false
     },
     {
      "w": "ONE",
-     "t": 33.885,
+     "t": 36.391,
      "hl": false
     },
     {
      "w": "OF",
-     "t": 34.135,
+     "t": 36.683,
      "hl": false
     },
     {
      "w": "THEM",
-     "t": 34.33,
+     "t": 36.912,
      "hl": false
     },
     {
      "w": "RAN",
-     "t": 34.633,
-     "hl": false
-    },
-    {
-     "w": "OUT",
-     "t": 34.883,
+     "t": 37.268,
      "hl": false
     },
     {
      "w": "INTO",
-     "t": 35.132,
+     "t": 37.56,
      "hl": false
     },
     {
      "w": "A",
-     "t": 35.435,
+     "t": 37.916,
      "hl": false
     },
     {
      "w": "DECEMBER",
-     "t": 35.576,
+     "t": 38.081,
      "hl": false
     },
     {
      "w": "STORM",
-     "t": 36.097,
+     "t": 38.691,
      "hl": true
     },
     {
      "w": "WITHOUT",
-     "t": 36.454,
+     "t": 39.111,
      "hl": true
     },
     {
      "w": "IT",
-     "t": 36.921,
+     "t": 39.657,
      "hl": false
     }
    ],
-   "text": "So one of them ran out into a December storm, without it."
+   "text": "So one of them ran into a December storm, without it."
   },
   {
    "shot": "west",
-   "start": 37.716,
-   "end": 41.614,
+   "start": 40.486,
+   "end": 44.885,
    "words": [
     {
      "w": "ON",
-     "t": 37.736,
+     "t": 40.506,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 37.944,
+     "t": 40.742,
      "hl": false
     },
     {
      "w": "WEST",
-     "t": 38.21,
+     "t": 41.045,
      "hl": true
     },
     {
      "w": "LANDING",
-     "t": 38.534,
+     "t": 41.413,
      "hl": true
     },
     {
      "w": "THE",
-     "t": 39.031,
+     "t": 41.978,
      "hl": false
     },
     {
      "w": "IRON",
-     "t": 39.297,
+     "t": 42.28,
      "hl": false
     },
     {
      "w": "RAILINGS",
-     "t": 39.621,
+     "t": 42.648,
      "hl": false
     },
     {
      "w": "ARE",
-     "t": 40.176,
+     "t": 43.279,
      "hl": false
     },
     {
      "w": "BENT",
-     "t": 40.442,
+     "t": 43.581,
      "hl": false
     },
     {
      "w": "LIKE",
-     "t": 40.766,
+     "t": 43.949,
      "hl": false
     },
     {
      "w": "WIRE",
-     "t": 41.09,
+     "t": 44.317,
      "hl": false
     }
    ],
    "text": "On the west landing, the iron railings are bent like wire."
   },
   {
-   "shot": "slate",
-   "start": 41.614,
-   "end": 44.98,
-   "words": [
-    {
-     "w": "THEIR",
-     "t": 41.634,
-     "hl": false
-    },
-    {
-     "w": "LAST",
-     "t": 41.961,
-     "hl": false
-    },
-    {
-     "w": "NOTES",
-     "t": 42.239,
-     "hl": false
-    },
-    {
-     "w": "ARE",
-     "t": 42.566,
-     "hl": false
-    },
-    {
-     "w": "FROM",
-     "t": 42.794,
-     "hl": false
-    },
-    {
-     "w": "THE",
-     "t": 43.072,
-     "hl": false
-    },
-    {
-     "w": "FIFTEENTH",
-     "t": 43.3,
-     "hl": true
-    },
-    {
-     "w": "OF",
-     "t": 43.826,
-     "hl": false
-    },
-    {
-     "w": "DECEMBER",
-     "t": 44.004,
-     "hl": false
-    }
-   ],
-   "text": "Their last notes are from the fifteenth of December."
-  },
-  {
    "shot": "names",
-   "start": 44.98,
-   "end": 49.112,
+   "start": 44.885,
+   "end": 49.828,
    "words": [
     {
      "w": "JAMES",
-     "t": 45.0,
+     "t": 44.905,
      "hl": false
     },
     {
      "w": "DUCAT",
-     "t": 45.477,
+     "t": 45.492,
      "hl": true
     },
     {
      "w": "THOMAS",
-     "t": 45.954,
+     "t": 46.079,
      "hl": false
     },
     {
      "w": "MARSHALL",
-     "t": 46.503,
+     "t": 46.755,
      "hl": true
     },
     {
      "w": "DONALD",
-     "t": 47.197,
+     "t": 47.609,
      "hl": false
     },
     {
      "w": "MACARTHUR",
-     "t": 47.746,
+     "t": 48.285,
      "hl": true
     }
    ],
@@ -758,27 +680,27 @@
   },
   {
    "shot": "never",
-   "start": 49.112,
-   "end": 51.214,
+   "start": 49.828,
+   "end": 51.751,
    "words": [
     {
      "w": "THEY",
-     "t": 49.132,
+     "t": 49.848,
      "hl": false
     },
     {
      "w": "WERE",
-     "t": 49.426,
+     "t": 50.101,
      "hl": false
     },
     {
      "w": "NEVER",
-     "t": 49.72,
+     "t": 50.354,
      "hl": true
     },
     {
      "w": "FOUND",
-     "t": 50.067,
+     "t": 50.653,
      "hl": true
     }
    ],
@@ -786,72 +708,72 @@
   },
   {
    "shot": "legend",
-   "start": 51.214,
-   "end": 56.208,
+   "start": 51.751,
+   "end": 57.574,
    "words": [
     {
      "w": "BUT",
-     "t": 51.234,
+     "t": 51.771,
      "hl": false
     },
     {
      "w": "FISHERMEN",
-     "t": 51.492,
+     "t": 52.077,
      "hl": false
     },
     {
      "w": "SAY",
-     "t": 52.086,
+     "t": 52.781,
      "hl": false
     },
     {
      "w": "ON",
-     "t": 52.344,
+     "t": 53.087,
      "hl": false
     },
     {
      "w": "STORMY",
-     "t": 52.546,
+     "t": 53.326,
      "hl": true
     },
     {
      "w": "NIGHTS",
-     "t": 52.972,
+     "t": 53.831,
      "hl": false
     },
     {
      "w": "THREE",
-     "t": 53.398,
+     "t": 54.336,
      "hl": true
     },
     {
      "w": "MEN",
-     "t": 53.768,
+     "t": 54.774,
      "hl": false
     },
     {
      "w": "STILL",
-     "t": 54.026,
+     "t": 55.08,
      "hl": false
     },
     {
      "w": "STAND",
-     "t": 54.396,
+     "t": 55.519,
      "hl": false
     },
     {
      "w": "ON",
-     "t": 54.766,
+     "t": 55.957,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 54.968,
+     "t": 56.197,
      "hl": false
     },
     {
      "w": "LANDING",
-     "t": 55.225,
+     "t": 56.502,
      "hl": true
     }
    ],
@@ -859,47 +781,47 @@
   },
   {
    "shot": "waiting",
-   "start": 56.208,
-   "end": 61.029,
+   "start": 57.574,
+   "end": 62.394,
    "words": [
     {
      "w": "WAITING",
-     "t": 56.228,
+     "t": 57.594,
      "hl": false
     },
     {
      "w": "FOR",
-     "t": 56.71,
+     "t": 58.076,
      "hl": false
     },
     {
      "w": "A",
-     "t": 56.968,
+     "t": 58.334,
      "hl": false
     },
     {
      "w": "BOAT",
-     "t": 57.114,
+     "t": 58.48,
      "hl": false
     },
     {
      "w": "THAT",
-     "t": 57.428,
+     "t": 58.794,
      "hl": false
     },
     {
      "w": "CAME",
-     "t": 57.743,
+     "t": 59.108,
      "hl": false
     },
     {
      "w": "TOO",
-     "t": 58.057,
+     "t": 59.422,
      "hl": false
     },
     {
      "w": "LATE",
-     "t": 58.315,
+     "t": 59.68,
      "hl": true
     }
    ],

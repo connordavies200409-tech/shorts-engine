@@ -245,7 +245,7 @@ export const SHOTS = {
   names(lt, d) {
     outside([], [], { exposure: 0.6, hemiI: 0.2 }); wave(lt + 30);
     cam([IX + 40, 10, 60], [IX, 9, -3], 36);
-    return { overlays: [vignette(0.95), grain(), blackFade(0.55), bigText('JAMES DUCAT', 480, 52, '#ffffff', 0.0), bigText('THOMAS MARSHALL', 560, 52, '#ffffff', 1.2), bigText('DONALD MACARTHUR', 640, 52, '#ffffff', 2.4)] };
+    return { overlays: [vignette(0.95), grain(), blackFade(0.55), bigText('JAMES DUCAT', 480, 52, '#ffffff', 0.0), bigText('THOMAS MARSHALL', 560, 52, '#ffffff', d * 0.3), bigText('DONALD MACARTHUR', 640, 52, '#ffffff', d * 0.6)] };
   },
   never(lt, d) {
     outside([], [], { exposure: 0.7, hemiI: 0.2, fog: '#0d131c', bg: '#0d131c' }); wave(lt + 33); lamp(true, lt);

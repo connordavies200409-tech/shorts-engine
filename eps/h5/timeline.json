@@ -1,10 +1,10 @@
 {
- "duration": 62.384,
+ "duration": 60.638,
  "lines": [
   {
    "shot": "legend",
    "start": 0.0,
-   "end": 4.833,
+   "end": 2.479,
    "words": [
     {
      "w": "THIS",
@@ -12,106 +12,61 @@
      "hl": false
     },
     {
-     "w": "IS",
-     "t": 0.333,
+     "w": "ONE'S",
+     "t": 0.379,
      "hl": false
     },
     {
      "w": "AN",
-     "t": 0.534,
+     "t": 0.738,
      "hl": false
     },
     {
      "w": "URBAN",
-     "t": 0.735,
+     "t": 0.969,
      "hl": true
     },
     {
      "w": "LEGEND",
-     "t": 1.104,
+     "t": 1.392,
      "hl": true
-    },
-    {
-     "w": "IT",
-     "t": 1.529,
-     "hl": false
-    },
-    {
-     "w": "ALWAYS",
-     "t": 1.73,
-     "hl": false
-    },
-    {
-     "w": "HAPPENED",
-     "t": 2.154,
-     "hl": false
-    },
-    {
-     "w": "TO",
-     "t": 2.691,
-     "hl": false
-    },
-    {
-     "w": "A",
-     "t": 2.892,
-     "hl": false
-    },
-    {
-     "w": "FRIEND",
-     "t": 3.037,
-     "hl": false
-    },
-    {
-     "w": "OF",
-     "t": 3.462,
-     "hl": false
-    },
-    {
-     "w": "A",
-     "t": 3.663,
-     "hl": false
-    },
-    {
-     "w": "FRIEND",
-     "t": 3.808,
-     "hl": false
     }
    ],
-   "text": "This is an urban legend. It always happened to a friend of a friend."
+   "text": "This one's an urban legend."
   },
   {
    "shot": "alone",
-   "start": 4.833,
-   "end": 6.949,
+   "start": 2.479,
+   "end": 4.262,
    "words": [
     {
      "w": "YOU'RE",
-     "t": 4.853,
+     "t": 2.499,
      "hl": false
     },
     {
      "w": "HOME",
-     "t": 5.215,
+     "t": 2.798,
      "hl": false
     },
     {
      "w": "ALONE",
-     "t": 5.522,
+     "t": 3.051,
      "hl": true
     },
     {
      "w": "FOR",
-     "t": 5.883,
+     "t": 3.349,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 6.135,
+     "t": 3.556,
      "hl": false
     },
     {
      "w": "NIGHT",
-     "t": 6.388,
+     "t": 3.764,
      "hl": true
     }
    ],
@@ -119,135 +74,115 @@
   },
   {
    "shot": "news",
-   "start": 6.949,
-   "end": 11.903,
+   "start": 4.262,
+   "end": 8.891,
    "words": [
     {
      "w": "ON",
-     "t": 6.969,
+     "t": 4.282,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 7.175,
+     "t": 4.532,
      "hl": false
     },
     {
      "w": "NEWS",
-     "t": 7.437,
-     "hl": false
-    },
-    {
-     "w": "THEY",
-     "t": 7.756,
-     "hl": false
-    },
-    {
-     "w": "SAY",
-     "t": 8.076,
+     "t": 4.851,
      "hl": false
     },
     {
      "w": "A",
-     "t": 8.338,
+     "t": 5.239,
      "hl": false
     },
     {
      "w": "DANGEROUS",
-     "t": 8.486,
+     "t": 5.419,
      "hl": false
     },
     {
      "w": "MAN",
-     "t": 9.091,
+     "t": 6.154,
      "hl": false
     },
     {
      "w": "HAS",
-     "t": 9.353,
+     "t": 6.473,
      "hl": false
     },
     {
      "w": "ESCAPED",
-     "t": 9.616,
+     "t": 6.792,
      "hl": true
     },
     {
-     "w": "NOT",
-     "t": 10.106,
-     "hl": false
-    },
-    {
-     "w": "FAR",
-     "t": 10.369,
-     "hl": false
-    },
-    {
-     "w": "FROM",
-     "t": 10.631,
+     "w": "NEAR",
+     "t": 7.388,
      "hl": false
     },
     {
      "w": "YOUR",
-     "t": 10.95,
+     "t": 7.776,
      "hl": false
     },
     {
      "w": "STREET",
-     "t": 11.27,
+     "t": 8.164,
      "hl": false
     }
    ],
-   "text": "On the news, they say a dangerous man has escaped, not far from your street."
+   "text": "On the news, a dangerous man has escaped, near your street."
   },
   {
    "shot": "locks",
-   "start": 11.903,
-   "end": 15.098,
+   "start": 8.891,
+   "end": 12.463,
    "words": [
     {
      "w": "SO",
-     "t": 11.923,
+     "t": 8.911,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 12.132,
+     "t": 9.146,
      "hl": false
     },
     {
      "w": "LOCK",
-     "t": 12.398,
+     "t": 9.446,
      "hl": true
     },
     {
      "w": "EVERY",
-     "t": 12.722,
+     "t": 9.811,
      "hl": true
     },
     {
      "w": "DOOR",
-     "t": 13.104,
+     "t": 10.241,
      "hl": false
     },
     {
      "w": "AND",
-     "t": 13.428,
+     "t": 10.606,
      "hl": false
     },
     {
      "w": "CHECK",
-     "t": 13.694,
+     "t": 10.906,
      "hl": false
     },
     {
      "w": "EVERY",
-     "t": 14.076,
+     "t": 11.337,
      "hl": true
     },
     {
      "w": "WINDOW",
-     "t": 14.458,
+     "t": 11.767,
      "hl": true
     }
    ],
@@ -255,52 +190,52 @@
   },
   {
    "shot": "dog",
-   "start": 15.098,
-   "end": 18.64,
+   "start": 12.463,
+   "end": 16.525,
    "words": [
     {
      "w": "YOUR",
-     "t": 15.118,
+     "t": 12.483,
      "hl": false
     },
     {
      "w": "DOG",
-     "t": 15.443,
+     "t": 12.865,
      "hl": true
     },
     {
      "w": "SLEEPS",
-     "t": 15.709,
+     "t": 13.18,
      "hl": false
     },
     {
      "w": "UNDER",
-     "t": 16.15,
+     "t": 13.698,
      "hl": false
     },
     {
      "w": "YOUR",
-     "t": 16.532,
+     "t": 14.149,
      "hl": false
     },
     {
      "w": "BED",
-     "t": 16.857,
+     "t": 14.532,
      "hl": false
     },
     {
      "w": "HE",
-     "t": 17.124,
+     "t": 14.846,
      "hl": false
     },
     {
      "w": "ALWAYS",
-     "t": 17.332,
+     "t": 15.091,
      "hl": false
     },
     {
      "w": "HAS",
-     "t": 17.773,
+     "t": 15.61,
      "hl": false
     }
    ],
@@ -308,32 +243,32 @@
   },
   {
    "shot": "wake",
-   "start": 18.64,
-   "end": 20.944,
+   "start": 16.525,
+   "end": 18.813,
    "words": [
     {
      "w": "AROUND",
-     "t": 18.66,
+     "t": 16.545,
      "hl": false
     },
     {
      "w": "MIDNIGHT",
-     "t": 19.097,
+     "t": 16.978,
      "hl": true
     },
     {
      "w": "YOU",
-     "t": 19.65,
+     "t": 17.526,
      "hl": false
     },
     {
      "w": "WAKE",
-     "t": 19.914,
+     "t": 17.788,
      "hl": false
     },
     {
      "w": "UP",
-     "t": 20.237,
+     "t": 18.108,
      "hl": false
     }
    ],
@@ -341,22 +276,22 @@
   },
   {
    "shot": "drip",
-   "start": 20.944,
-   "end": 22.941,
+   "start": 18.813,
+   "end": 20.613,
    "words": [
     {
      "w": "DRIP",
-     "t": 20.964,
+     "t": 18.833,
      "hl": true
     },
     {
      "w": "DRIP",
-     "t": 21.423,
+     "t": 19.226,
      "hl": true
     },
     {
      "w": "DRIP",
-     "t": 21.882,
+     "t": 19.62,
      "hl": true
     }
    ],
@@ -364,332 +299,279 @@
   },
   {
    "shot": "tap",
-   "start": 22.941,
-   "end": 26.146,
+   "start": 20.613,
+   "end": 24.001,
    "words": [
     {
      "w": "IT'S",
-     "t": 22.961,
+     "t": 20.633,
      "hl": false
     },
     {
      "w": "COMING",
-     "t": 23.204,
+     "t": 20.92,
      "hl": false
     },
     {
      "w": "FROM",
-     "t": 23.606,
+     "t": 21.394,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 23.903,
+     "t": 21.743,
      "hl": false
     },
     {
      "w": "BATHROOM",
-     "t": 24.146,
+     "t": 22.03,
      "hl": true
     },
     {
      "w": "PROBABLY",
-     "t": 24.654,
-     "hl": false
-    },
-    {
-     "w": "JUST",
-     "t": 25.162,
+     "t": 22.629,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 25.459,
+     "t": 23.227,
      "hl": false
     },
     {
      "w": "TAP",
-     "t": 25.702,
+     "t": 23.514,
      "hl": true
     }
    ],
-   "text": "It's coming from the bathroom. Probably just the tap."
+   "text": "It's coming from the bathroom. Probably the tap."
   },
   {
    "shot": "hand",
-   "start": 26.146,
-   "end": 30.405,
+   "start": 24.001,
+   "end": 28.068,
    "words": [
     {
      "w": "YOU'RE",
-     "t": 26.166,
+     "t": 24.021,
      "hl": false
     },
     {
      "w": "TOO",
-     "t": 26.486,
+     "t": 24.387,
      "hl": true
     },
     {
      "w": "SCARED",
-     "t": 26.709,
+     "t": 24.642,
      "hl": false
     },
     {
      "w": "TO",
-     "t": 27.078,
+     "t": 25.063,
      "hl": false
     },
     {
      "w": "GET",
-     "t": 27.253,
+     "t": 25.262,
      "hl": false
     },
     {
      "w": "UP",
-     "t": 27.477,
+     "t": 25.517,
      "hl": false
     },
     {
      "w": "SO",
-     "t": 27.651,
+     "t": 25.717,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 27.826,
+     "t": 25.917,
      "hl": false
     },
     {
      "w": "HANG",
-     "t": 28.049,
+     "t": 26.172,
      "hl": false
     },
     {
      "w": "YOUR",
-     "t": 28.321,
+     "t": 26.482,
      "hl": false
     },
     {
      "w": "HAND",
-     "t": 28.593,
+     "t": 26.792,
      "hl": true
     },
     {
      "w": "OFF",
-     "t": 28.865,
+     "t": 27.103,
      "hl": true
     },
     {
      "w": "THE",
-     "t": 29.088,
-     "hl": false
-    },
-    {
-     "w": "SIDE",
-     "t": 29.312,
-     "hl": false
-    },
-    {
-     "w": "OF",
-     "t": 29.584,
-     "hl": false
-    },
-    {
-     "w": "THE",
-     "t": 29.758,
+     "t": 27.358,
      "hl": false
     },
     {
      "w": "BED",
-     "t": 29.982,
+     "t": 27.613,
      "hl": false
     }
    ],
-   "text": "You're too scared to get up. So you hang your hand off the side of the bed."
+   "text": "You're too scared to get up. So you hang your hand off the bed."
   },
   {
    "shot": "lick",
-   "start": 30.405,
-   "end": 33.155,
+   "start": 28.068,
+   "end": 31.128,
    "words": [
     {
      "w": "AND",
-     "t": 30.425,
+     "t": 28.088,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 30.665,
+     "t": 28.363,
      "hl": false
     },
     {
      "w": "FEEL",
-     "t": 30.905,
+     "t": 28.638,
      "hl": false
     },
     {
      "w": "IT",
-     "t": 31.198,
+     "t": 28.973,
      "hl": false
     },
     {
      "w": "GET",
-     "t": 31.385,
+     "t": 29.188,
      "hl": false
     },
     {
      "w": "LICKED",
-     "t": 31.626,
+     "t": 29.464,
      "hl": true
     },
     {
      "w": "GOOD",
-     "t": 32.022,
+     "t": 29.918,
      "hl": false
     },
     {
      "w": "BOY",
-     "t": 32.314,
+     "t": 30.253,
      "hl": true
     }
    ],
    "text": "And you feel it get licked. Good boy."
   },
   {
-   "shot": "sleep",
-   "start": 33.155,
-   "end": 34.86,
-   "words": [
-    {
-     "w": "YOU",
-     "t": 33.175,
-     "hl": false
-    },
-    {
-     "w": "FALL",
-     "t": 33.467,
-     "hl": false
-    },
-    {
-     "w": "BACK",
-     "t": 33.822,
-     "hl": false
-    },
-    {
-     "w": "ASLEEP",
-     "t": 34.178,
-     "hl": false
-    }
-   ],
-   "text": "You fall back asleep."
-  },
-  {
    "shot": "again",
-   "start": 34.86,
-   "end": 38.768,
+   "start": 31.128,
+   "end": 35.301,
    "words": [
     {
      "w": "ALL",
-     "t": 34.88,
+     "t": 31.148,
      "hl": false
     },
     {
      "w": "NIGHT",
-     "t": 35.107,
+     "t": 31.4,
      "hl": true
     },
     {
-     "w": "EVERY",
-     "t": 35.433,
-     "hl": true
-    },
-    {
-     "w": "TIME",
-     "t": 35.758,
+     "w": "WHENEVER",
+     "t": 31.762,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 36.034,
+     "t": 32.287,
      "hl": false
     },
     {
      "w": "DRIPPING",
-     "t": 36.261,
+     "t": 32.539,
      "hl": false
     },
     {
      "w": "WAKES",
-     "t": 36.734,
+     "t": 33.065,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 37.06,
+     "t": 33.426,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 37.286,
+     "t": 33.678,
      "hl": false
     },
     {
      "w": "PUT",
-     "t": 37.513,
+     "t": 33.93,
      "hl": false
     },
     {
      "w": "YOUR",
-     "t": 37.74,
+     "t": 34.181,
      "hl": false
     },
     {
      "w": "HAND",
-     "t": 38.016,
+     "t": 34.488,
      "hl": true
     },
     {
      "w": "DOWN",
-     "t": 38.292,
+     "t": 34.795,
      "hl": false
     }
    ],
-   "text": "All night, every time the dripping wakes you, you put your hand down."
+   "text": "All night, whenever the dripping wakes you, you put your hand down."
   },
   {
    "shot": "every",
-   "start": 38.768,
-   "end": 41.437,
+   "start": 35.301,
+   "end": 38.04,
    "words": [
     {
      "w": "AND",
-     "t": 38.788,
+     "t": 35.321,
      "hl": false
     },
     {
      "w": "EVERY",
-     "t": 39.055,
+     "t": 35.598,
      "hl": true
     },
     {
      "w": "TIME",
-     "t": 39.438,
+     "t": 35.994,
      "hl": false
     },
     {
      "w": "IT",
-     "t": 39.763,
+     "t": 36.331,
      "hl": false
     },
     {
      "w": "GETS",
-     "t": 39.971,
+     "t": 36.547,
      "hl": false
     },
     {
      "w": "LICKED",
-     "t": 40.296,
+     "t": 36.884,
      "hl": true
     }
    ],
@@ -697,57 +579,57 @@
   },
   {
    "shot": "morning",
-   "start": 41.437,
-   "end": 43.992,
+   "start": 38.04,
+   "end": 40.652,
    "words": [
     {
      "w": "IN",
-     "t": 41.457,
+     "t": 38.06,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 41.632,
+     "t": 38.24,
      "hl": false
     },
     {
      "w": "MORNING",
-     "t": 41.856,
+     "t": 38.469,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 42.274,
+     "t": 38.897,
      "hl": false
     },
     {
      "w": "GO",
-     "t": 42.498,
+     "t": 39.127,
      "hl": false
     },
     {
      "w": "TO",
-     "t": 42.673,
+     "t": 39.306,
      "hl": false
     },
     {
      "w": "TURN",
-     "t": 42.848,
+     "t": 39.485,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 43.121,
+     "t": 39.764,
      "hl": false
     },
     {
      "w": "TAP",
-     "t": 43.344,
+     "t": 39.994,
      "hl": true
     },
     {
      "w": "OFF",
-     "t": 43.568,
+     "t": 40.223,
      "hl": true
     }
    ],
@@ -755,27 +637,27 @@
   },
   {
    "shot": "tap_off",
-   "start": 43.992,
-   "end": 45.72,
+   "start": 40.652,
+   "end": 42.24,
    "words": [
     {
      "w": "THE",
-     "t": 44.012,
+     "t": 40.672,
      "hl": false
     },
     {
      "w": "TAP",
-     "t": 44.305,
+     "t": 40.928,
      "hl": true
     },
     {
      "w": "IS",
-     "t": 44.598,
+     "t": 41.184,
      "hl": false
     },
     {
      "w": "OFF",
-     "t": 44.827,
+     "t": 41.384,
      "hl": true
     }
    ],
@@ -783,150 +665,145 @@
   },
   {
    "shot": "shower",
-   "start": 45.72,
-   "end": 51.832,
+   "start": 42.24,
+   "end": 49.346,
    "words": [
     {
      "w": "IT'S",
-     "t": 45.74,
+     "t": 42.26,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 46.004,
+     "t": 42.586,
      "hl": false
     },
     {
      "w": "SHOWER",
-     "t": 46.268,
+     "t": 42.913,
      "hl": true
     },
     {
      "w": "AND",
-     "t": 46.705,
+     "t": 43.452,
      "hl": false
     },
     {
      "w": "YOUR",
-     "t": 46.969,
+     "t": 43.778,
      "hl": false
     },
     {
      "w": "DOG",
-     "t": 47.29,
+     "t": 44.176,
      "hl": true
     },
     {
      "w": "IS",
-     "t": 47.554,
+     "t": 44.502,
      "hl": false
     },
     {
      "w": "SHUT",
-     "t": 47.761,
+     "t": 44.757,
      "hl": false
     },
     {
      "w": "INSIDE",
-     "t": 48.082,
+     "t": 45.155,
      "hl": false
     },
     {
      "w": "IT",
-     "t": 48.518,
+     "t": 45.694,
      "hl": false
     },
     {
      "w": "SHAKING",
-     "t": 48.725,
+     "t": 45.949,
      "hl": true
     },
     {
      "w": "HE'S",
-     "t": 49.219,
+     "t": 46.56,
      "hl": false
     },
     {
      "w": "BEEN",
-     "t": 49.483,
-     "hl": false
-    },
-    {
-     "w": "IN",
-     "t": 49.804,
+     "t": 46.886,
      "hl": false
     },
     {
      "w": "THERE",
-     "t": 50.011,
+     "t": 47.283,
      "hl": false
     },
     {
      "w": "ALL",
-     "t": 50.389,
+     "t": 47.752,
      "hl": false
     },
     {
      "w": "NIGHT",
-     "t": 50.653,
+     "t": 48.078,
      "hl": true
     }
    ],
-   "text": "It's the shower. And your dog is shut inside it. Shaking. He's been in there all night."
+   "text": "It's the shower. And your dog is shut inside it. Shaking. He's been there all night."
   },
   {
    "shot": "mirror",
-   "start": 51.832,
-   "end": 55.086,
+   "start": 49.346,
+   "end": 53.049,
    "words": [
     {
      "w": "THEN",
-     "t": 51.852,
+     "t": 49.366,
      "hl": false
     },
     {
      "w": "YOU",
-     "t": 52.116,
+     "t": 49.675,
      "hl": false
     },
     {
      "w": "SEE",
-     "t": 52.332,
+     "t": 49.928,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 52.548,
+     "t": 50.181,
      "hl": false
     },
     {
      "w": "MIRROR",
-     "t": 52.765,
+     "t": 50.434,
      "hl": true
     },
     {
      "w": "SOMEONE",
-     "t": 53.122,
+     "t": 50.853,
      "hl": false
     },
     {
      "w": "HAS",
-     "t": 53.527,
+     "t": 51.326,
      "hl": false
     },
     {
      "w": "WRITTEN",
-     "t": 53.743,
+     "t": 51.579,
      "hl": true
     },
     {
      "w": "ON",
-     "t": 54.148,
+     "t": 52.053,
      "hl": false
     },
     {
      "w": "IT",
-     "t": 54.317,
+     "t": 52.251,
      "hl": false
     }
    ],
@@ -934,27 +811,27 @@
   },
   {
    "shot": "words",
-   "start": 55.086,
-   "end": 57.467,
+   "start": 53.049,
+   "end": 55.203,
    "words": [
     {
      "w": "HUMANS",
-     "t": 55.106,
+     "t": 53.069,
      "hl": true
     },
     {
      "w": "CAN",
-     "t": 55.568,
+     "t": 53.454,
      "hl": false
     },
     {
      "w": "LICK",
-     "t": 55.847,
+     "t": 53.687,
      "hl": true
     },
     {
      "w": "TOO",
-     "t": 56.188,
+     "t": 53.97,
      "hl": true
     }
    ],
@@ -962,47 +839,47 @@
   },
   {
    "shot": "covers",
-   "start": 57.467,
-   "end": 62.384,
+   "start": 55.203,
+   "end": 60.638,
    "words": [
     {
      "w": "SLEEP",
-     "t": 57.487,
+     "t": 55.223,
      "hl": false
     },
     {
      "w": "WELL",
-     "t": 57.825,
+     "t": 55.631,
      "hl": false
     },
     {
      "w": "KEEP",
-     "t": 58.111,
+     "t": 55.977,
      "hl": false
     },
     {
      "w": "YOUR",
-     "t": 58.398,
+     "t": 56.323,
      "hl": false
     },
     {
      "w": "HANDS",
-     "t": 58.684,
+     "t": 56.669,
      "hl": false
     },
     {
      "w": "UNDER",
-     "t": 59.022,
+     "t": 57.077,
      "hl": false
     },
     {
      "w": "THE",
-     "t": 59.36,
+     "t": 57.484,
      "hl": false
     },
     {
      "w": "COVERS",
-     "t": 59.595,
+     "t": 57.769,
      "hl": true
     }
    ],
