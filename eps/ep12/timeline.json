@@ -1,0 +1,481 @@
+{
+ "duration": 23.297,
+ "lines": [
+  {
+   "shot": "arrive",
+   "start": 0.0,
+   "end": 3.626,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "3AM",
+     "t": 0.259,
+     "hl": true
+    },
+    {
+     "w": "YOU'RE",
+     "t": 0.499,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.842,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "HAMMERED",
+     "t": 1.29,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.789,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 2.029,
+     "hl": false
+    },
+    {
+     "w": "DECIDE",
+     "t": 2.268,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 2.664,
+     "hl": false
+    },
+    {
+     "w": "MAKE",
+     "t": 2.851,
+     "hl": false
+    },
+    {
+     "w": "TOAST",
+     "t": 3.142,
+     "hl": true
+    }
+   ],
+   "text": "It's 3am, you're F*CK hammered, and you decide to make toast."
+  },
+  {
+   "shot": "loaf",
+   "start": 3.626,
+   "end": 5.69,
+   "words": [
+    {
+     "w": "SO",
+     "t": 3.646,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 3.794,
+     "hl": false
+    },
+    {
+     "w": "PUT",
+     "t": 3.982,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 4.171,
+     "hl": false
+    },
+    {
+     "w": "WHOLE",
+     "t": 4.36,
+     "hl": true
+    },
+    {
+     "w": "LOAF",
+     "t": 4.631,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 4.861,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 5.008,
+     "hl": false
+    },
+    {
+     "w": "TOASTER",
+     "t": 5.197,
+     "hl": true
+    }
+   ],
+   "text": "So you put the whole loaf in the toaster."
+  },
+  {
+   "shot": "toaster",
+   "start": 5.69,
+   "end": 7.3,
+   "words": [
+    {
+     "w": "THE",
+     "t": 5.71,
+     "hl": false
+    },
+    {
+     "w": "TOASTER",
+     "t": 5.918,
+     "hl": true
+    },
+    {
+     "w": "JUST",
+     "t": 6.308,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 6.562,
+     "hl": false
+    },
+    {
+     "w": "REALLY?",
+     "t": 6.815,
+     "hl": true
+    }
+   ],
+   "text": "The toaster just says, really?"
+  },
+  {
+   "shot": "smoke",
+   "start": 7.3,
+   "end": 9.871,
+   "words": [
+    {
+     "w": "TWO",
+     "t": 7.32,
+     "hl": false
+    },
+    {
+     "w": "MINUTES",
+     "t": 7.531,
+     "hl": false
+    },
+    {
+     "w": "LATER",
+     "t": 7.927,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 8.231,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 8.443,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 8.839,
+     "hl": false
+    },
+    {
+     "w": "FULL",
+     "t": 9.004,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 9.262,
+     "hl": false
+    },
+    {
+     "w": "SMOKE",
+     "t": 9.428,
+     "hl": true
+    }
+   ],
+   "text": "Two minutes later, the kitchen is full of smoke."
+  },
+  {
+   "shot": "alarm",
+   "start": 9.871,
+   "end": 11.531,
+   "words": [
+    {
+     "w": "THE",
+     "t": 9.891,
+     "hl": false
+    },
+    {
+     "w": "SMOKE",
+     "t": 10.138,
+     "hl": true
+    },
+    {
+     "w": "ALARM",
+     "t": 10.491,
+     "hl": true
+    },
+    {
+     "w": "GOES",
+     "t": 10.845,
+     "hl": false
+    },
+    {
+     "w": "OFF",
+     "t": 11.145,
+     "hl": false
+    }
+   ],
+   "text": "The smoke alarm goes off."
+  },
+  {
+   "shot": "waft",
+   "start": 11.531,
+   "end": 13.531,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 11.551,
+     "hl": false
+    },
+    {
+     "w": "TRY",
+     "t": 11.755,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 11.96,
+     "hl": false
+    },
+    {
+     "w": "WAFT",
+     "t": 12.12,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 12.369,
+     "hl": false
+    },
+    {
+     "w": "WITH",
+     "t": 12.529,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 12.778,
+     "hl": false
+    },
+    {
+     "w": "TEA",
+     "t": 12.893,
+     "hl": true
+    },
+    {
+     "w": "TOWEL",
+     "t": 13.098,
+     "hl": true
+    }
+   ],
+   "text": "You try to waft it with a tea towel."
+  },
+  {
+   "shot": "dance",
+   "start": 13.531,
+   "end": 15.602,
+   "words": [
+    {
+     "w": "NOW",
+     "t": 13.551,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 13.747,
+     "hl": false
+    },
+    {
+     "w": "JUST",
+     "t": 14.029,
+     "hl": false
+    },
+    {
+     "w": "DANCING",
+     "t": 14.268,
+     "hl": true
+    },
+    {
+     "w": "WITH",
+     "t": 14.634,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 14.873,
+     "hl": false
+    },
+    {
+     "w": "TEA",
+     "t": 14.984,
+     "hl": true
+    },
+    {
+     "w": "TOWEL",
+     "t": 15.181,
+     "hl": true
+    }
+   ],
+   "text": "Now you're just dancing with a tea towel."
+  },
+  {
+   "shot": "brigade",
+   "start": 15.602,
+   "end": 17.406,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 15.622,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 15.888,
+     "hl": false
+    },
+    {
+     "w": "FIRE",
+     "t": 16.107,
+     "hl": true
+    },
+    {
+     "w": "BRIGADE",
+     "t": 16.373,
+     "hl": true
+    },
+    {
+     "w": "TURNS",
+     "t": 16.781,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 17.095,
+     "hl": false
+    }
+   ],
+   "text": "Then the fire brigade turns up."
+  },
+  {
+   "shot": "gary",
+   "start": 17.406,
+   "end": 19.105,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 17.426,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 17.665,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 17.956,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 18.143,
+     "hl": false
+    },
+    {
+     "w": "TINY",
+     "t": 18.278,
+     "hl": false
+    },
+    {
+     "w": "HELMET",
+     "t": 18.57,
+     "hl": true
+    }
+   ],
+   "text": "It's Gary. In a tiny helmet."
+  },
+  {
+   "shot": "rent",
+   "start": 19.105,
+   "end": 23.297,
+   "words": [
+    {
+     "w": "HE",
+     "t": 19.125,
+     "hl": false
+    },
+    {
+     "w": "PUTS",
+     "t": 19.281,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 19.525,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 19.725,
+     "hl": false
+    },
+    {
+     "w": "TOAST",
+     "t": 19.925,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 20.212,
+     "hl": false
+    },
+    {
+     "w": "ADDS",
+     "t": 20.413,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 20.656,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 20.813,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 20.97,
+     "hl": false
+    },
+    {
+     "w": "RENT",
+     "t": 21.213,
+     "hl": true
+    }
+   ],
+   "text": "He puts out the toast and adds it to your rent."
+  }
+ ]
+}

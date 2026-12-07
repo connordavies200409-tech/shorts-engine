@@ -17,7 +17,7 @@
    "time": "19:00",
    "episode": "ep1",
    "title": "Drunk kebab run",
-   "caption": "the fridge has seen too much \ud83d\udc80 #fyp #drunk #3am #kebab #animation #relatable #funny #british",
+   "caption": "the fridge has seen too much 💀 #fyp #drunk #3am #kebab #animation #relatable #funny #british",
    "file": "1_12-03_drunk_kebab_run.mp4"
   },
   {
@@ -25,7 +25,7 @@
    "time": "20:00",
    "episode": "ep4",
    "title": "Walk home",
-   "caption": "maps said 10 minutes \ud83d\udc27 #fyp #drunk #pub #nightout #animation #relatable #funny #british",
+   "caption": "maps said 10 minutes 🐧 #fyp #drunk #pub #nightout #animation #relatable #funny #british",
    "file": "2_12-04_walk_home.mp4"
   },
   {
@@ -33,7 +33,7 @@
    "time": "17:00",
    "episode": "ep2",
    "title": "Drunk text",
-   "caption": "my phone has more self control than me \ud83d\udc80 #fyp #drunk #2am #drunktext #animation #relatable #funny #british",
+   "caption": "my phone has more self control than me 💀 #fyp #drunk #2am #drunktext #animation #relatable #funny #british",
    "file": "3_12-05_drunk_text.mp4"
   },
   {
@@ -41,7 +41,7 @@
    "time": "16:00",
    "episode": "ep6",
    "title": "Hangover",
-   "caption": "gary always has a room ready \ud83d\udc27 #fyp #hungover #sundaymorning #animation #relatable #funny #british",
+   "caption": "gary always has a room ready 🐧 #fyp #hungover #sundaymorning #animation #relatable #funny #british",
    "file": "4_12-06_hangover.mp4"
   },
   {
@@ -49,7 +49,7 @@
    "time": "19:00",
    "episode": "ep3",
    "title": "Geeked fridge",
-   "caption": "the cheese was right tho \ud83e\uddc0 #fyp #geeked #3am #munchies #animation #relatable #funny #british",
+   "caption": "the cheese was right tho 🧀 #fyp #geeked #3am #munchies #animation #relatable #funny #british",
    "file": "5_12-07_geeked_fridge.mp4"
   },
   {
@@ -57,7 +57,7 @@
    "time": "18:00",
    "episode": "ep5",
    "title": "Geeked mirror",
-   "caption": "he didn't even get me one \ud83d\ude14 #fyp #geeked #mirror #kebab #animation #relatable #funny #british",
+   "caption": "he didn't even get me one 😔 #fyp #geeked #mirror #kebab #animation #relatable #funny #british",
    "file": "6_12-08_geeked_mirror.mp4"
   },
   {
@@ -65,8 +65,67 @@
    "time": "19:00",
    "episode": "ep7",
    "title": "Kebab shop",
-   "caption": "extra garlic sauce on the fan pls \ud83c\udf00 #fyp #drunk #kebab #4am #animation #relatable #funny #british",
+   "caption": "extra garlic sauce on the fan pls 🌀 #fyp #drunk #kebab #4am #animation #relatable #funny #british",
    "file": "7_12-09_kebab_shop.mp4"
   }
- ]
+ ],
+ "batch_2": [
+  {
+   "date": "2026-12-10",
+   "time": "19:00",
+   "episode": "ep8",
+   "title": "Geeked microwave",
+   "caption": "longest 2 minutes of my life 🍕 #fyp #geeked #munchies #3am #animation #relatable #funny #british",
+   "file": "1_12-10_geeked_microwave.mp4"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "20:00",
+   "episode": "ep9",
+   "title": "Locked out",
+   "caption": "in my defence the door was very confusing 🔑 #fyp #drunk #nightout #3am #animation #relatable #funny #british",
+   "file": "2_12-11_locked_out.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:00",
+   "episode": "ep10",
+   "title": "Christmas fridge",
+   "caption": "he's an appliance AND a tree now 🎄 #fyp #drunk #christmasparty #christmas #animation #relatable #funny #british",
+   "file": "3_12-12_christmas_fridge.mp4"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:00",
+   "episode": "ep11",
+   "title": "4am shopping",
+   "caption": "he still wears the hat tho 🥺 #fyp #hungover #drunkshopping #sunday #animation #relatable #funny #british",
+   "file": "4_12-13_4am_shopping.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "19:00",
+   "episode": "ep12",
+   "title": "Drunk toast",
+   "caption": "gary's rent is getting out of hand 🍞🔥 #fyp #drunk #3am #toast #animation #relatable #funny #british",
+   "file": "5_12-14_drunk_toast.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:00",
+   "episode": "ep13",
+   "title": "We need to talk",
+   "caption": "it was about the yoghurt the whole time 🥄 #fyp #geeked #overthinking #flatmates #animation #relatable #funny #british",
+   "file": "6_12-15_need_to_talk.mp4"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "19:00",
+   "episode": "ep14",
+   "title": "Manual breathing",
+   "caption": "in. out. in. out. why is my tongue so big 😶 #fyp #geeked #overthinking #3am #animation #relatable #funny #british",
+   "file": "7_12-16_manual_breathing.mp4"
+  }
+ ],
+ "review_2026-12-07": "Week 1: only one batch-1 post has Buffer metrics so far (walk home, posted Sat 5 Dec 13:18 by hand: 302 views, 10.3% eng, 9.8s avg watch). Not enough data (need 2+ weeks per slot) -> slots unchanged."
 }

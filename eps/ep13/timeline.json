@@ -1,0 +1,439 @@
+{
+ "duration": 22.297,
+ "lines": [
+  {
+   "shot": "text",
+   "start": 0.0,
+   "end": 3.511,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.326,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.726,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.078,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 1.292,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 1.552,
+     "hl": false
+    },
+    {
+     "w": "TEXTS",
+     "t": 1.997,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 2.304,
+     "hl": false
+    },
+    {
+     "w": "WE",
+     "t": 2.517,
+     "hl": false
+    },
+    {
+     "w": "NEED",
+     "t": 2.684,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 2.944,
+     "hl": false
+    },
+    {
+     "w": "TALK",
+     "t": 3.111,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, and your flatmate texts you, we need to talk."
+  },
+  {
+   "shot": "moving",
+   "start": 3.511,
+   "end": 5.475,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 3.531,
+     "hl": false
+    },
+    {
+     "w": "INSTANTLY",
+     "t": 3.746,
+     "hl": true
+    },
+    {
+     "w": "KNOW",
+     "t": 4.242,
+     "hl": false
+    },
+    {
+     "w": "SHE'S",
+     "t": 4.503,
+     "hl": false
+    },
+    {
+     "w": "MOVING",
+     "t": 4.765,
+     "hl": true
+    },
+    {
+     "w": "OUT",
+     "t": 5.12,
+     "hl": false
+    }
+   ],
+   "text": "You instantly know she's moving out."
+  },
+  {
+   "shot": "fridge",
+   "start": 5.475,
+   "end": 6.937,
+   "words": [
+    {
+     "w": "AND",
+     "t": 5.495,
+     "hl": false
+    },
+    {
+     "w": "SHE'S",
+     "t": 5.695,
+     "hl": false
+    },
+    {
+     "w": "TAKING",
+     "t": 5.938,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.268,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 6.467,
+     "hl": true
+    }
+   ],
+   "text": "And she's taking the fridge."
+  },
+  {
+   "shot": "packing",
+   "start": 6.937,
+   "end": 8.616,
+   "words": [
+    {
+     "w": "THE",
+     "t": 6.957,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 7.169,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 7.519,
+     "hl": false
+    },
+    {
+     "w": "ALREADY",
+     "t": 7.684,
+     "hl": false
+    },
+    {
+     "w": "PACKING",
+     "t": 8.08,
+     "hl": true
+    }
+   ],
+   "text": "The fridge is already packing."
+  },
+  {
+   "shot": "apology",
+   "start": 8.616,
+   "end": 10.915,
+   "words": [
+    {
+     "w": "SO",
+     "t": 8.636,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 8.816,
+     "hl": false
+    },
+    {
+     "w": "WRITE",
+     "t": 9.046,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 9.376,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 9.606,
+     "hl": false
+    },
+    {
+     "w": "THREE",
+     "t": 9.736,
+     "hl": true
+    },
+    {
+     "w": "PAGE",
+     "t": 10.065,
+     "hl": true
+    },
+    {
+     "w": "APOLOGY",
+     "t": 10.345,
+     "hl": true
+    }
+   ],
+   "text": "So you write her a three page apology."
+  },
+  {
+   "shot": "walks_in",
+   "start": 10.915,
+   "end": 11.972,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 10.935,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 11.181,
+     "hl": false
+    },
+    {
+     "w": "WALKS",
+     "t": 11.383,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 11.674,
+     "hl": false
+    }
+   ],
+   "text": "Then she walks in."
+  },
+  {
+   "shot": "yoghurt",
+   "start": 11.972,
+   "end": 13.456,
+   "words": [
+    {
+     "w": "DID",
+     "t": 11.992,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 12.226,
+     "hl": false
+    },
+    {
+     "w": "EAT",
+     "t": 12.461,
+     "hl": false
+    },
+    {
+     "w": "MY",
+     "t": 12.695,
+     "hl": false
+    },
+    {
+     "w": "YOGHURT?",
+     "t": 12.878,
+     "hl": true
+    }
+   ],
+   "text": "Did you eat my yoghurt?"
+  },
+  {
+   "shot": "thats_it",
+   "start": 13.456,
+   "end": 14.93,
+   "words": [
+    {
+     "w": "THAT'S",
+     "t": 13.476,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 13.769,
+     "hl": true
+    },
+    {
+     "w": "THAT'S",
+     "t": 13.929,
+     "hl": false
+    },
+    {
+     "w": "ALL",
+     "t": 14.222,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 14.426,
+     "hl": true
+    },
+    {
+     "w": "WAS",
+     "t": 14.586,
+     "hl": false
+    }
+   ],
+   "text": "That's it. That's all it was."
+  },
+  {
+   "shot": "confess",
+   "start": 14.93,
+   "end": 17.3,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 14.95,
+     "hl": false
+    },
+    {
+     "w": "CONFESS",
+     "t": 15.17,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 15.581,
+     "hl": false
+    },
+    {
+     "w": "ELEVEN",
+     "t": 15.754,
+     "hl": true
+    },
+    {
+     "w": "OTHER",
+     "t": 16.117,
+     "hl": false
+    },
+    {
+     "w": "THINGS",
+     "t": 16.433,
+     "hl": false
+    },
+    {
+     "w": "ANYWAY",
+     "t": 16.796,
+     "hl": false
+    }
+   ],
+   "text": "You confess to eleven other things anyway."
+  },
+  {
+   "shot": "actually",
+   "start": 17.3,
+   "end": 18.927,
+   "words": [
+    {
+     "w": "NOW",
+     "t": 17.32,
+     "hl": false
+    },
+    {
+     "w": "SHE'S",
+     "t": 17.531,
+     "hl": false
+    },
+    {
+     "w": "ACTUALLY",
+     "t": 17.788,
+     "hl": true
+    },
+    {
+     "w": "MOVING",
+     "t": 18.228,
+     "hl": true
+    },
+    {
+     "w": "OUT",
+     "t": 18.576,
+     "hl": false
+    }
+   ],
+   "text": "Now she's actually moving out."
+  },
+  {
+   "shot": "helping",
+   "start": 18.927,
+   "end": 22.297,
+   "words": [
+    {
+     "w": "THE",
+     "t": 18.947,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 19.148,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 19.48,
+     "hl": false
+    },
+    {
+     "w": "HELPING",
+     "t": 19.637,
+     "hl": true
+    },
+    {
+     "w": "HER",
+     "t": 20.012,
+     "hl": false
+    },
+    {
+     "w": "PACK",
+     "t": 20.213,
+     "hl": true
+    }
+   ],
+   "text": "The fridge is helping her pack."
+  }
+ ]
+}

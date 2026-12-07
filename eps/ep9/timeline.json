@@ -1,0 +1,540 @@
+{
+ "duration": 25.905,
+ "lines": [
+  {
+   "shot": "arrive",
+   "start": 0.0,
+   "end": 4.266,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 0.279,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 0.539,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 0.855,
+     "hl": false
+    },
+    {
+     "w": "3AM",
+     "t": 1.058,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 1.317,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "HAMMERED",
+     "t": 1.802,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 2.344,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 2.603,
+     "hl": false
+    },
+    {
+     "w": "CAN'T",
+     "t": 2.862,
+     "hl": false
+    },
+    {
+     "w": "FIND",
+     "t": 3.178,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 3.494,
+     "hl": false
+    },
+    {
+     "w": "KEYS",
+     "t": 3.81,
+     "hl": true
+    }
+   ],
+   "text": "You get home at 3am, F*CK hammered, and you can't find your keys."
+  },
+  {
+   "shot": "pockets",
+   "start": 4.266,
+   "end": 6.706,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 4.286,
+     "hl": false
+    },
+    {
+     "w": "CHECK",
+     "t": 4.515,
+     "hl": false
+    },
+    {
+     "w": "EVERY",
+     "t": 4.843,
+     "hl": false
+    },
+    {
+     "w": "POCKET",
+     "t": 5.172,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 5.55,
+     "hl": false
+    },
+    {
+     "w": "FIND",
+     "t": 5.779,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 6.058,
+     "hl": false
+    },
+    {
+     "w": "CHIP",
+     "t": 6.287,
+     "hl": true
+    }
+   ],
+   "text": "You check every pocket. You find one chip."
+  },
+  {
+   "shot": "chip",
+   "start": 6.706,
+   "end": 8.746,
+   "words": [
+    {
+     "w": "SO",
+     "t": 6.726,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 6.867,
+     "hl": false
+    },
+    {
+     "w": "TRY",
+     "t": 7.047,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 7.227,
+     "hl": false
+    },
+    {
+     "w": "OPEN",
+     "t": 7.368,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.587,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 7.768,
+     "hl": false
+    },
+    {
+     "w": "WITH",
+     "t": 7.987,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 8.207,
+     "hl": false
+    },
+    {
+     "w": "CHIP",
+     "t": 8.387,
+     "hl": true
+    }
+   ],
+   "text": "So you try to open the door with the chip."
+  },
+  {
+   "shot": "bell",
+   "start": 8.746,
+   "end": 11.949,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 8.766,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 9.026,
+     "hl": false
+    },
+    {
+     "w": "RING",
+     "t": 9.239,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 9.499,
+     "hl": false
+    },
+    {
+     "w": "DOORBELL",
+     "t": 9.712,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 10.158,
+     "hl": false
+    },
+    {
+     "w": "WAIT",
+     "t": 10.371,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 10.631,
+     "hl": false
+    },
+    {
+     "w": "YOURSELF",
+     "t": 10.844,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 11.29,
+     "hl": false
+    },
+    {
+     "w": "ANSWER",
+     "t": 11.457,
+     "hl": false
+    }
+   ],
+   "text": "Then you ring the doorbell and wait for yourself to answer."
+  },
+  {
+   "shot": "rude",
+   "start": 11.949,
+   "end": 13.372,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 11.969,
+     "hl": false
+    },
+    {
+     "w": "DON'T",
+     "t": 12.217,
+     "hl": false
+    },
+    {
+     "w": "ANSWER",
+     "t": 12.519,
+     "hl": false
+    },
+    {
+     "w": "RUDE",
+     "t": 12.93,
+     "hl": true
+    }
+   ],
+   "text": "You don't answer. Rude."
+  },
+  {
+   "shot": "catflap",
+   "start": 13.372,
+   "end": 14.969,
+   "words": [
+    {
+     "w": "SO",
+     "t": 13.392,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.539,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 13.727,
+     "hl": false
+    },
+    {
+     "w": "THROUGH",
+     "t": 13.874,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 14.225,
+     "hl": false
+    },
+    {
+     "w": "CAT",
+     "t": 14.413,
+     "hl": true
+    },
+    {
+     "w": "FLAP",
+     "t": 14.6,
+     "hl": true
+    }
+   ],
+   "text": "So you go through the cat flap."
+  },
+  {
+   "shot": "stuck",
+   "start": 14.969,
+   "end": 16.248,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 14.989,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 15.2,
+     "hl": false
+    },
+    {
+     "w": "STUCK",
+     "t": 15.411,
+     "hl": true
+    },
+    {
+     "w": "HALFWAY",
+     "t": 15.714,
+     "hl": true
+    }
+   ],
+   "text": "You get stuck halfway."
+  },
+  {
+   "shot": "mate_open",
+   "start": 16.248,
+   "end": 18.053,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 16.268,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 16.556,
+     "hl": true
+    },
+    {
+     "w": "OPENS",
+     "t": 17.049,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 17.388,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 17.625,
+     "hl": false
+    }
+   ],
+   "text": "Your flatmate opens the door."
+  },
+  {
+   "shot": "mate_ask",
+   "start": 18.053,
+   "end": 20.611,
+   "words": [
+    {
+     "w": "WHY",
+     "t": 18.073,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 18.272,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 18.472,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 18.672,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 18.829,
+     "hl": false
+    },
+    {
+     "w": "CAT",
+     "t": 19.028,
+     "hl": true
+    },
+    {
+     "w": "FLAP?",
+     "t": 19.228,
+     "hl": true
+    },
+    {
+     "w": "WE",
+     "t": 19.472,
+     "hl": false
+    },
+    {
+     "w": "HAVEN'T",
+     "t": 19.628,
+     "hl": false
+    },
+    {
+     "w": "GOT",
+     "t": 19.958,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 20.158,
+     "hl": false
+    },
+    {
+     "w": "CAT",
+     "t": 20.271,
+     "hl": true
+    }
+   ],
+   "text": "Why are you in the cat flap? We haven't got a cat."
+  },
+  {
+   "shot": "keys",
+   "start": 20.611,
+   "end": 22.128,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 20.631,
+     "hl": false
+    },
+    {
+     "w": "KEYS",
+     "t": 20.879,
+     "hl": true
+    },
+    {
+     "w": "ARE",
+     "t": 21.128,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 21.332,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 21.491,
+     "hl": false
+    },
+    {
+     "w": "HAND",
+     "t": 21.74,
+     "hl": true
+    }
+   ],
+   "text": "Your keys are in your hand."
+  },
+  {
+   "shot": "whole_time",
+   "start": 22.128,
+   "end": 25.905,
+   "words": [
+    {
+     "w": "THEY'VE",
+     "t": 22.148,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 22.435,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 22.647,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 22.783,
+     "hl": false
+    },
+    {
+     "w": "HAND",
+     "t": 22.994,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 23.206,
+     "hl": false
+    },
+    {
+     "w": "WHOLE",
+     "t": 23.379,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 23.629,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "TIME",
+     "t": 23.954,
+     "hl": true
+    }
+   ],
+   "text": "They've been in your hand the whole F*CK time."
+  }
+ ]
+}

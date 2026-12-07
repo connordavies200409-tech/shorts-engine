@@ -1,0 +1,456 @@
+{
+ "duration": 23.429,
+ "lines": [
+  {
+   "shot": "arrive",
+   "start": 0.0,
+   "end": 3.984,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 0.247,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 0.473,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 0.749,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.025,
+     "hl": false
+    },
+    {
+     "w": "WORK",
+     "t": 1.252,
+     "hl": false
+    },
+    {
+     "w": "CHRISTMAS",
+     "t": 1.528,
+     "hl": true
+    },
+    {
+     "w": "PARTY",
+     "t": 2.05,
+     "hl": true
+    },
+    {
+     "w": "ABSOLUTELY",
+     "t": 2.376,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 2.947,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "STEAMING",
+     "t": 3.371,
+     "hl": true
+    }
+   ],
+   "text": "You get home from the work Christmas party, absolutely F*CK steaming."
+  },
+  {
+   "shot": "no_tree",
+   "start": 3.984,
+   "end": 6.447,
+   "words": [
+    {
+     "w": "AND",
+     "t": 4.004,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 4.203,
+     "hl": false
+    },
+    {
+     "w": "REALISE",
+     "t": 4.401,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 4.772,
+     "hl": false
+    },
+    {
+     "w": "HAVEN'T",
+     "t": 4.97,
+     "hl": false
+    },
+    {
+     "w": "GOT",
+     "t": 5.298,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 5.496,
+     "hl": false
+    },
+    {
+     "w": "CHRISTMAS",
+     "t": 5.608,
+     "hl": true
+    },
+    {
+     "w": "TREE",
+     "t": 6.065,
+     "hl": true
+    }
+   ],
+   "text": "And you realise you haven't got a Christmas tree."
+  },
+  {
+   "shot": "fridge",
+   "start": 6.447,
+   "end": 7.752,
+   "words": [
+    {
+     "w": "BUT",
+     "t": 6.467,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 6.645,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 6.823,
+     "hl": false
+    },
+    {
+     "w": "GOT",
+     "t": 7.039,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 7.218,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 7.318,
+     "hl": true
+    }
+   ],
+   "text": "But you have got a fridge."
+  },
+  {
+   "shot": "tinsel",
+   "start": 7.752,
+   "end": 9.202,
+   "words": [
+    {
+     "w": "SO",
+     "t": 7.772,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 7.935,
+     "hl": false
+    },
+    {
+     "w": "WRAP",
+     "t": 8.142,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 8.395,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 8.557,
+     "hl": false
+    },
+    {
+     "w": "TINSEL",
+     "t": 8.719,
+     "hl": true
+    }
+   ],
+   "text": "So you wrap it in tinsel."
+  },
+  {
+   "shot": "appliance",
+   "start": 9.202,
+   "end": 11.53,
+   "words": [
+    {
+     "w": "THE",
+     "t": 9.222,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 9.464,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 9.864,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 10.158,
+     "hl": false
+    },
+    {
+     "w": "I'M",
+     "t": 10.453,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 10.642,
+     "hl": false
+    },
+    {
+     "w": "APPLIANCE",
+     "t": 10.832,
+     "hl": true
+    }
+   ],
+   "text": "The fridge says, mate. I'm an appliance."
+  },
+  {
+   "shot": "star",
+   "start": 11.53,
+   "end": 13.498,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 11.55,
+     "hl": false
+    },
+    {
+     "w": "STICK",
+     "t": 11.753,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 12.046,
+     "hl": false
+    },
+    {
+     "w": "STAR",
+     "t": 12.161,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 12.409,
+     "hl": false
+    },
+    {
+     "w": "ITS",
+     "t": 12.569,
+     "hl": false
+    },
+    {
+     "w": "HEAD",
+     "t": 12.773,
+     "hl": true
+    },
+    {
+     "w": "ANYWAY",
+     "t": 13.021,
+     "hl": false
+    }
+   ],
+   "text": "You stick a star on its head anyway."
+  },
+  {
+   "shot": "lights",
+   "start": 13.498,
+   "end": 15.229,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 13.518,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.748,
+     "hl": false
+    },
+    {
+     "w": "PLUG",
+     "t": 13.937,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 14.168,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 14.316,
+     "hl": false
+    },
+    {
+     "w": "FAIRY",
+     "t": 14.505,
+     "hl": true
+    },
+    {
+     "w": "LIGHTS",
+     "t": 14.777,
+     "hl": true
+    }
+   ],
+   "text": "Then you plug in the fairy lights."
+  },
+  {
+   "shot": "dark",
+   "start": 15.229,
+   "end": 16.805,
+   "words": [
+    {
+     "w": "THE",
+     "t": 15.249,
+     "hl": false
+    },
+    {
+     "w": "WHOLE",
+     "t": 15.466,
+     "hl": false
+    },
+    {
+     "w": "STREET",
+     "t": 15.778,
+     "hl": true
+    },
+    {
+     "w": "GOES",
+     "t": 16.136,
+     "hl": false
+    },
+    {
+     "w": "DARK",
+     "t": 16.401,
+     "hl": true
+    }
+   ],
+   "text": "The whole street goes dark."
+  },
+  {
+   "shot": "warm",
+   "start": 16.805,
+   "end": 18.578,
+   "words": [
+    {
+     "w": "AND",
+     "t": 16.825,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 17.017,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 17.209,
+     "hl": true
+    },
+    {
+     "w": "STARTS",
+     "t": 17.527,
+     "hl": false
+    },
+    {
+     "w": "GETTING",
+     "t": 17.845,
+     "hl": false
+    },
+    {
+     "w": "WARM",
+     "t": 18.204,
+     "hl": true
+    }
+   ],
+   "text": "And the fridge starts getting warm."
+  },
+  {
+   "shot": "gary",
+   "start": 18.578,
+   "end": 23.429,
+   "words": [
+    {
+     "w": "SO",
+     "t": 18.598,
+     "hl": false
+    },
+    {
+     "w": "GARY'S",
+     "t": 18.789,
+     "hl": true
+    },
+    {
+     "w": "COMING",
+     "t": 19.139,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 19.542,
+     "hl": false
+    },
+    {
+     "w": "CHRISTMAS",
+     "t": 19.786,
+     "hl": true
+    },
+    {
+     "w": "HE'S",
+     "t": 20.348,
+     "hl": false
+    },
+    {
+     "w": "BRINGING",
+     "t": 20.592,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 21.101,
+     "hl": false
+    },
+    {
+     "w": "ICE",
+     "t": 21.345,
+     "hl": true
+    }
+   ],
+   "text": "So Gary's coming for Christmas. He's bringing the ice."
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "duration": 23.931,
+ "lines": [
+  {
+   "shot": "put_in",
+   "start": 0.0,
+   "end": 4.16,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.344,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.767,
+     "hl": true
+    },
+    {
+     "w": "SO",
+     "t": 1.14,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 1.317,
+     "hl": false
+    },
+    {
+     "w": "PUT",
+     "t": 1.543,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 1.769,
+     "hl": false
+    },
+    {
+     "w": "PIZZA",
+     "t": 1.897,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 2.221,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 2.398,
+     "hl": false
+    },
+    {
+     "w": "MICROWAVE",
+     "t": 2.624,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 3.145,
+     "hl": false
+    },
+    {
+     "w": "TWO",
+     "t": 3.371,
+     "hl": true
+    },
+    {
+     "w": "MINUTES",
+     "t": 3.597,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, so you put a pizza in the microwave for two minutes."
+  },
+  {
+   "shot": "watch",
+   "start": 4.16,
+   "end": 5.65,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 4.18,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 4.375,
+     "hl": false
+    },
+    {
+     "w": "STAND",
+     "t": 4.535,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 4.764,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 4.994,
+     "hl": false
+    },
+    {
+     "w": "WATCH",
+     "t": 5.154,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 5.384,
+     "hl": false
+    }
+   ],
+   "text": "Then you stand there and watch it."
+  },
+  {
+   "shot": "beard",
+   "start": 5.65,
+   "end": 7.628,
+   "words": [
+    {
+     "w": "AFTER",
+     "t": 5.67,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 5.961,
+     "hl": false
+    },
+    {
+     "w": "MINUTE",
+     "t": 6.164,
+     "hl": false
+    },
+    {
+     "w": "YOU'VE",
+     "t": 6.499,
+     "hl": false
+    },
+    {
+     "w": "GROWN",
+     "t": 6.791,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 7.082,
+     "hl": false
+    },
+    {
+     "w": "BEARD",
+     "t": 7.197,
+     "hl": true
+    }
+   ],
+   "text": "After one minute, you've grown a beard."
+  },
+  {
+   "shot": "seasons",
+   "start": 7.628,
+   "end": 8.861,
+   "words": [
+    {
+     "w": "THE",
+     "t": 7.648,
+     "hl": false
+    },
+    {
+     "w": "SEASONS",
+     "t": 7.885,
+     "hl": true
+    },
+    {
+     "w": "CHANGE",
+     "t": 8.329,
+     "hl": false
+    }
+   ],
+   "text": "The seasons change."
+  },
+  {
+   "shot": "fridge",
+   "start": 8.861,
+   "end": 11.329,
+   "words": [
+    {
+     "w": "THE",
+     "t": 8.881,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 9.075,
+     "hl": true
+    },
+    {
+     "w": "STARTS",
+     "t": 9.395,
+     "hl": false
+    },
+    {
+     "w": "TELLING",
+     "t": 9.715,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 10.078,
+     "hl": false
+    },
+    {
+     "w": "ABOUT",
+     "t": 10.271,
+     "hl": false
+    },
+    {
+     "w": "ITS",
+     "t": 10.549,
+     "hl": false
+    },
+    {
+     "w": "CHILDHOOD",
+     "t": 10.743,
+     "hl": true
+    }
+   ],
+   "text": "The fridge starts telling you about its childhood."
+  },
+  {
+   "shot": "mate_back",
+   "start": 11.329,
+   "end": 13.954,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 11.349,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 11.608,
+     "hl": false
+    },
+    {
+     "w": "GETS",
+     "t": 12.051,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 12.309,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 12.568,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 12.826,
+     "hl": false
+    },
+    {
+     "w": "TWO",
+     "t": 12.946,
+     "hl": true
+    },
+    {
+     "w": "WEEK",
+     "t": 13.159,
+     "hl": true
+    },
+    {
+     "w": "HOLIDAY",
+     "t": 13.417,
+     "hl": true
+    }
+   ],
+   "text": "Your flatmate gets back from a two week holiday."
+  },
+  {
+   "shot": "mate_ask",
+   "start": 13.954,
+   "end": 16.002,
+   "words": [
+    {
+     "w": "HAVE",
+     "t": 13.974,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 14.2,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 14.386,
+     "hl": false
+    },
+    {
+     "w": "STOOD",
+     "t": 14.611,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 14.878,
+     "hl": false
+    },
+    {
+     "w": "THIS",
+     "t": 15.144,
+     "hl": false
+    },
+    {
+     "w": "WHOLE",
+     "t": 15.37,
+     "hl": false
+    },
+    {
+     "w": "TIME?",
+     "t": 15.636,
+     "hl": false
+    }
+   ],
+   "text": "Have you been stood there this whole time?"
+  },
+  {
+   "shot": "shush",
+   "start": 16.002,
+   "end": 18.6,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 16.022,
+     "hl": false
+    },
+    {
+     "w": "TELL",
+     "t": 16.221,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 16.462,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 16.66,
+     "hl": false
+    },
+    {
+     "w": "SHUSH",
+     "t": 16.815,
+     "hl": true
+    },
+    {
+     "w": "IT'S",
+     "t": 17.099,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 17.297,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 17.452,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 17.65,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GOOD",
+     "t": 18.021,
+     "hl": true
+    },
+    {
+     "w": "BIT",
+     "t": 18.262,
+     "hl": false
+    }
+   ],
+   "text": "You tell her to shush. It's at the F*CK good bit."
+  },
+  {
+   "shot": "ding",
+   "start": 18.6,
+   "end": 19.2,
+   "words": [
+    {
+     "w": "DING",
+     "t": 18.62,
+     "hl": true
+    }
+   ],
+   "text": "Ding."
+  },
+  {
+   "shot": "perfect",
+   "start": 19.2,
+   "end": 20.129,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 19.22,
+     "hl": false
+    },
+    {
+     "w": "PERFECT",
+     "t": 19.488,
+     "hl": true
+    }
+   ],
+   "text": "It's perfect."
+  },
+  {
+   "shot": "again",
+   "start": 20.129,
+   "end": 23.931,
+   "words": [
+    {
+     "w": "SO",
+     "t": 20.149,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 20.29,
+     "hl": false
+    },
+    {
+     "w": "PUT",
+     "t": 20.471,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 20.652,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 20.793,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 21.013,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 21.154,
+     "hl": false
+    },
+    {
+     "w": "ANOTHER",
+     "t": 21.335,
+     "hl": true
+    },
+    {
+     "w": "TWO",
+     "t": 21.673,
+     "hl": true
+    },
+    {
+     "w": "MINUTES",
+     "t": 21.854,
+     "hl": true
+    }
+   ],
+   "text": "So you put it back in for another two minutes."
+  }
+ ]
+}
