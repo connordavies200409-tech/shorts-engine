@@ -3,7 +3,7 @@ import * as E from '../engine.js';
 const { THREE, clamp, lerp, easeOut, backOut, hash, stage, cam, card, sfx, scene, hemi, sun, renderer,
   mesh, mat, sph, rbox, cap, group, Character, allChars, addExtra } = E;
 
-window.THEME = { cardBg: '#0d0d10', accent: '#c81e1e', hl: '#ff3b3b' };
+window.THEME = { cardBg: '#0d0d10', accent: '#c81e1e', hl: '#ff3b3b', capY: 880, capSize: 60 };   // captions lower + smaller than comedy
 
 // sober "you" for a given costume
 export function makeYou(o = {}) {

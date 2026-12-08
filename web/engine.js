@@ -697,8 +697,9 @@ function drawOverlays(list, lt, gt) {
 function drawCaption(word, age, hl) {
   if (!word) return;
   const s = 1 + 0.28 * (1 - easeOut(clamp(age / 0.1)));
-  const size = fitSize(word, 82, W - 80);
-  outlinedText(word, W / 2, 735, size, hl ? ((window.THEME || {}).hl || '#ffe94a') : '#ffffff', { scale: s, sw: size * 0.22 });
+  const th = window.THEME || {};
+  const size = fitSize(word, th.capSize || 82, W - 80);
+  outlinedText(word, W / 2, th.capY || 735, size, hl ? (th.hl || '#ffe94a') : '#ffffff', { scale: s, sw: size * 0.22 });
 }
 
 let SHOTS = {};

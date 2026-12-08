@@ -189,7 +189,7 @@ export const SHOTS = {
     bathroom([], ['drop0', 'drop1', 'drop2'], { hemiI: 0.2 }); bathLight.intensity = 4;
     drip(lt, BX - 2.5, 4.3, 3.9, -4.4);
     cam([BX - 1.5, 5.0, -1.2], [BX - 2.5, 4.0, -4.4], 40);
-    return { overlays: [...std(), vignette(0.95), bigText('drip.', 900, 60, '#bfe3ff', 0), bigText('drip.', 960, 60, '#bfe3ff', d * 0.3), bigText('drip.', 1020, 60, '#bfe3ff', d * 0.6)] };
+    return { overlays: [...std(), vignette(0.95), bigText('drip.', 300, 60, '#bfe3ff', 0), bigText('drip.', 360, 60, '#bfe3ff', d * 0.3), bigText('drip.', 420, 60, '#bfe3ff', d * 0.6)] };
   },
   tap(lt, d) {
     bedroom(); inBed(); setClock('00:04');
