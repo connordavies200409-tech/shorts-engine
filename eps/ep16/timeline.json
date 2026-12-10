@@ -1,0 +1,491 @@
+{
+ "duration": 26.95,
+ "lines": [
+  {
+   "shot": "wake",
+   "start": 0.0,
+   "end": 2.901,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "WAKE",
+     "t": 0.263,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 0.56,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.75,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "HUNGOVER",
+     "t": 1.205,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.713,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 1.957,
+     "hl": false
+    },
+    {
+     "w": "DOWNSTAIRS",
+     "t": 2.147,
+     "hl": false
+    }
+   ],
+   "text": "You wake up F*CK hungover, and go downstairs."
+  },
+  {
+   "shot": "cone",
+   "start": 2.901,
+   "end": 5.362,
+   "words": [
+    {
+     "w": "THERE'S",
+     "t": 2.921,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 3.255,
+     "hl": false
+    },
+    {
+     "w": "TRAFFIC",
+     "t": 3.369,
+     "hl": true
+    },
+    {
+     "w": "CONE",
+     "t": 3.747,
+     "hl": true
+    },
+    {
+     "w": "SAT",
+     "t": 3.993,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 4.195,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 4.353,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 4.555,
+     "hl": false
+    },
+    {
+     "w": "TABLE",
+     "t": 4.932,
+     "hl": true
+    }
+   ],
+   "text": "There's a traffic cone sat at the kitchen table."
+  },
+  {
+   "shot": "jumper",
+   "start": 5.362,
+   "end": 6.711,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 5.382,
+     "hl": false
+    },
+    {
+     "w": "WEARING",
+     "t": 5.589,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 5.977,
+     "hl": false
+    },
+    {
+     "w": "JUMPER",
+     "t": 6.229,
+     "hl": true
+    }
+   ],
+   "text": "It's wearing your jumper."
+  },
+  {
+   "shot": "mate",
+   "start": 6.711,
+   "end": 8.337,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 6.731,
+     "hl": false
+    },
+    {
+     "w": "INTRODUCED",
+     "t": 6.949,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 7.497,
+     "hl": false
+    },
+    {
+     "w": "AS",
+     "t": 7.715,
+     "hl": false
+    },
+    {
+     "w": "STEVE",
+     "t": 7.885,
+     "hl": true
+    }
+   ],
+   "text": "You introduced him as Steve."
+  },
+  {
+   "shot": "photos",
+   "start": 8.337,
+   "end": 11.703,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 8.357,
+     "hl": false
+    },
+    {
+     "w": "CHECK",
+     "t": 8.589,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 8.922,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 9.204,
+     "hl": false
+    },
+    {
+     "w": "FORTY",
+     "t": 9.537,
+     "hl": true
+    },
+    {
+     "w": "SEVEN",
+     "t": 9.869,
+     "hl": true
+    },
+    {
+     "w": "PHOTOS",
+     "t": 10.202,
+     "hl": true
+    },
+    {
+     "w": "OF",
+     "t": 10.585,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 10.767,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 10.999,
+     "hl": false
+    },
+    {
+     "w": "STEVE",
+     "t": 11.231,
+     "hl": true
+    }
+   ],
+   "text": "You check your phone. Forty seven photos of you and Steve."
+  },
+  {
+   "shot": "knee",
+   "start": 11.703,
+   "end": 13.85,
+   "words": [
+    {
+     "w": "IN",
+     "t": 11.723,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 11.884,
+     "hl": false
+    },
+    {
+     "w": "LAST",
+     "t": 12.09,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 12.341,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 12.547,
+     "hl": false
+    },
+    {
+     "w": "DOWN",
+     "t": 12.842,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 13.092,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 13.253,
+     "hl": false
+    },
+    {
+     "w": "KNEE",
+     "t": 13.459,
+     "hl": true
+    }
+   ],
+   "text": "In the last one, you're down on one knee."
+  },
+  {
+   "shot": "yes",
+   "start": 13.85,
+   "end": 14.995,
+   "words": [
+    {
+     "w": "STEVE",
+     "t": 13.87,
+     "hl": true
+    },
+    {
+     "w": "SAID",
+     "t": 14.257,
+     "hl": false
+    },
+    {
+     "w": "YES",
+     "t": 14.585,
+     "hl": true
+    }
+   ],
+   "text": "Steve said yes."
+  },
+  {
+   "shot": "fridge",
+   "start": 14.995,
+   "end": 18.049,
+   "words": [
+    {
+     "w": "THE",
+     "t": 15.015,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 15.245,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 15.624,
+     "hl": false
+    },
+    {
+     "w": "BEST",
+     "t": 15.803,
+     "hl": true
+    },
+    {
+     "w": "MAN",
+     "t": 16.083,
+     "hl": true
+    },
+    {
+     "w": "HE'S",
+     "t": 16.312,
+     "hl": false
+    },
+    {
+     "w": "ALREADY",
+     "t": 16.542,
+     "hl": false
+    },
+    {
+     "w": "WRITTEN",
+     "t": 16.971,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 17.4,
+     "hl": false
+    },
+    {
+     "w": "SPEECH",
+     "t": 17.53,
+     "hl": true
+    }
+   ],
+   "text": "The fridge is best man. He's already written a speech."
+  },
+  {
+   "shot": "council",
+   "start": 18.049,
+   "end": 20.533,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 18.069,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 18.333,
+     "hl": false
+    },
+    {
+     "w": "COUNCIL",
+     "t": 18.549,
+     "hl": true
+    },
+    {
+     "w": "TURN",
+     "t": 18.954,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 19.217,
+     "hl": false
+    },
+    {
+     "w": "THEY",
+     "t": 19.386,
+     "hl": false
+    },
+    {
+     "w": "WANT",
+     "t": 19.65,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 19.913,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 20.13,
+     "hl": true
+    }
+   ],
+   "text": "Then the council turn up. They want him back."
+  },
+  {
+   "shot": "gary",
+   "start": 20.533,
+   "end": 26.95,
+   "words": [
+    {
+     "w": "SO",
+     "t": 20.553,
+     "hl": false
+    },
+    {
+     "w": "STEVE",
+     "t": 20.771,
+     "hl": true
+    },
+    {
+     "w": "LIVES",
+     "t": 21.171,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 21.572,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 21.79,
+     "hl": true
+    },
+    {
+     "w": "NOW",
+     "t": 22.493,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 22.772,
+     "hl": true
+    },
+    {
+     "w": "CHARGES",
+     "t": 23.112,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 23.633,
+     "hl": false
+    },
+    {
+     "w": "TWELVE",
+     "t": 23.912,
+     "hl": true
+    },
+    {
+     "w": "FISH",
+     "t": 24.373,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 24.713,
+     "hl": false
+    },
+    {
+     "w": "WEEK",
+     "t": 24.87,
+     "hl": false
+    }
+   ],
+   "text": "So Steve lives in Antarctica now. Gary charges him twelve fish a week."
+  }
+ ]
+}

@@ -1,13 +1,18 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { OutlineEffect } from 'three/addons/effects/OutlineEffect.js';
+
+// Art style: 'toy' (default), 'toon' (cel shading + ink outlines), 'clay' (stop-motion plasticine), 'retro' (low-res, dithered)
+const STYLE = new URLSearchParams(location.search).get('style') || 'toy';
 
 const W = 720, H = 1280;
 const out = document.getElementById('out');
 const ctx = out.getContext('2d');
 
-const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-renderer.setSize(W, H, false);
+const RW = STYLE === 'retro' ? 180 : W, RH = STYLE === 'retro' ? 320 : H;
+const renderer = new THREE.WebGLRenderer({ antialias: STYLE !== 'retro', preserveDrawingBuffer: true });
+renderer.setSize(RW, RH, false);
 renderer.setPixelRatio(1);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -45,9 +50,36 @@ const backOut = t => { t = clamp(t); const c = 1.9; return 1 + (c + 1) * Math.po
 const hash = n => { const s = Math.sin(n * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
 
 const matCache = {};
+// ---- style helpers ----
+const toonRamp = (() => { const d = new Uint8Array([125, 125, 135, 255, 190, 190, 195, 255, 240, 240, 240, 255, 255, 255, 255, 255]); const t = new THREE.DataTexture(d, 4, 1, THREE.RGBAFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+const clayBump = (() => {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = '#808080'; g.fillRect(0, 0, 256, 256);
+  let sd = 7; const rnd = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; };
+  for (let i = 0; i < 260; i++) { const x = rnd() * 256, y = rnd() * 256, r = 6 + rnd() * 26, v = 128 + (rnd() - 0.5) * 90;
+    const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(${v},${v},${v},0.55)`); gr.addColorStop(1, `rgba(${v},${v},${v},0)`); g.fillStyle = gr; g.fillRect(x - r, y - r, r * 2, r * 2); }
+  g.strokeStyle = 'rgba(60,60,60,0.25)'; g.lineWidth = 1.2;
+  for (let i = 0; i < 40; i++) { const x = rnd() * 256, y = rnd() * 256; for (let k = 0; k < 4; k++) { g.beginPath(); g.ellipse(x, y, 5 + k * 3, 8 + k * 4, rnd() * 3, 0, 7); g.stroke(); } }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, 1); return t;
+})();
+function makeMat(color, opts) {
+  if (STYLE === 'toon') {
+    const o = { color, gradientMap: toonRamp };
+    for (const k of ['emissive', 'emissiveIntensity', 'transparent', 'opacity', 'side', 'map']) if (opts[k] !== undefined) o[k] = opts[k];
+    const m = new THREE.MeshToonMaterial(o);
+    if (opts.transparent) m.userData.outlineParameters = { visible: false };
+    return m;
+  }
+  if (STYLE === 'clay') {
+    const { metalness, roughness, ...rest } = opts;
+    return new THREE.MeshStandardMaterial({ color, roughness: rest.transparent ? 0.3 : 0.92, metalness: 0, bumpMap: clayBump, bumpScale: 9, ...rest });
+  }
+  if (STYLE === 'retro') return new THREE.MeshStandardMaterial({ color, roughness: 0.8, metalness: 0, flatShading: true, ...opts });
+  return new THREE.MeshStandardMaterial({ color, roughness: 0.62, metalness: 0, ...opts });
+}
 function mat(color, opts = {}) {
   const key = color + JSON.stringify(opts);
-  if (!matCache[key]) matCache[key] = new THREE.MeshStandardMaterial({ color, roughness: 0.62, metalness: 0, ...opts });
+  if (!matCache[key]) matCache[key] = makeMat(color, opts);
   return matCache[key];
 }
 function mesh(geo, m, parent, pos = [0, 0, 0], scale = [1, 1, 1], rot = [0, 0, 0]) {
@@ -702,6 +734,20 @@ function drawCaption(word, age, hl) {
   outlinedText(word, W / 2, th.capY || 735, size, hl ? (th.hl || '#ffe94a') : '#ffffff', { scale: s, sw: size * 0.22 });
 }
 
+const outline = STYLE === 'toon' ? new OutlineEffect(renderer, { defaultThickness: 0.009, defaultColor: [0.06, 0.05, 0.08], defaultAlpha: 1 }) : null;
+// retro: read back the low-res frame, quantise to 5 bits/channel with ordered dither, scale up with hard pixels
+const lowC = document.createElement('canvas'); lowC.width = RW; lowC.height = RH; const lowX = lowC.getContext('2d', { willReadFrequently: true });
+const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+function drawRetro() {
+  lowX.drawImage(renderer.domElement, 0, 0, RW, RH);
+  const im = lowX.getImageData(0, 0, RW, RH), a = im.data, L = 8;   // 32 levels per channel
+  for (let y = 0; y < RH; y++) for (let x = 0; x < RW; x++) {
+    const i = (y * RW + x) * 4, b = (BAYER[(y & 3) * 4 + (x & 3)] / 16 - 0.5) * L;
+    for (let c = 0; c < 3; c++) a[i + c] = Math.max(0, Math.min(255, Math.round((a[i + c] + b) / L) * L));
+  }
+  lowX.putImageData(im, 0, 0);
+  ctx.imageSmoothingEnabled = false; ctx.drawImage(lowC, 0, 0, W, H); ctx.imageSmoothingEnabled = true;
+}
 let SHOTS = {};
 function setShots(s) { SHOTS = s; }
 // ---------- frame API ----------
@@ -721,10 +767,14 @@ window.frame = (t, quality = 0.92) => {
   const lt = t - L.start, d = L.end - L.start;
   const fn = SHOTS[L.shot];
   if (!fn) throw new Error('missing shot ' + L.shot);
-  const res = fn(lt, d) || {};
+  // clay: animate "on twos" (12 fps poses) with a little plasticine boil
+  const st = STYLE === 'clay' ? Math.floor(lt * 12) / 12 : lt;
+  const res = fn(st, d) || {};
   if (res.shake) { camera.position.x += res.shake; }
-  renderer.render(scene, camera);
-  ctx.drawImage(renderer.domElement, 0, 0, W, H);
+  if (STYLE === 'clay') { const k = Math.floor(t * 6); clayBump.offset.set(hash(k) * 0.3, hash(k + 9) * 0.3); }
+  if (STYLE === 'toon') { renderer.toneMappingExposure *= 1.3; outline.render(scene, camera); } else renderer.render(scene, camera);
+  if (STYLE === 'retro') drawRetro(); else ctx.drawImage(renderer.domElement, 0, 0, W, H);
+  if (STYLE === 'clay') { const g = ctx.createRadialGradient(W / 2, H / 2, 420, W / 2, H / 2, 860); g.addColorStop(0, 'rgba(40,20,0,0)'); g.addColorStop(1, 'rgba(40,20,0,0.38)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
   drawOverlays(res.overlays || [], lt, t);
   // caption: current word
   let cw = null, cage = 0, chl = false;
@@ -737,6 +787,6 @@ window.shotAt = (t) => { const l = TL.lines.find(l => t >= l.start && t < l.end)
 
 
 
-export { THREE, scene, camera, renderer, hemi, sun, fridgeGlow, clamp, lerp, ease, easeOut, backOut, hash, mat, mesh, sph, rbox, cap, group, onSphere,
+export { STYLE, THREE, scene, camera, renderer, hemi, sun, fridgeGlow, clamp, lerp, ease, easeOut, backOut, hash, mat, mesh, sph, rbox, cap, group, onSphere,
   Character, SKIN, sets, setInfo, canvasTex, fridge, skyTex, hero, mate, peng, makeFish, pengFish, heroFish, phone, bag, allChars, extras, addExtra,
   stage, setLight, cam, V, sway, card, sfx, bubble, makeFace, setShots, outlinedText, heart, FONT };

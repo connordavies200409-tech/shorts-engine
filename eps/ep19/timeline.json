@@ -1,0 +1,488 @@
+{
+ "duration": 22.674,
+ "lines": [
+  {
+   "shot": "walk_in",
+   "start": 0.0,
+   "end": 2.642,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.31,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.689,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.023,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 1.226,
+     "hl": false
+    },
+    {
+     "w": "WALK",
+     "t": 1.428,
+     "hl": false
+    },
+    {
+     "w": "INTO",
+     "t": 1.674,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.921,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 2.123,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, and you walk into the kitchen."
+  },
+  {
+   "shot": "why",
+   "start": 2.642,
+   "end": 4.199,
+   "words": [
+    {
+     "w": "AND",
+     "t": 2.662,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 2.886,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 3.111,
+     "hl": false
+    },
+    {
+     "w": "NO",
+     "t": 3.385,
+     "hl": true
+    },
+    {
+     "w": "IDEA",
+     "t": 3.561,
+     "hl": true
+    },
+    {
+     "w": "WHY",
+     "t": 3.834,
+     "hl": true
+    }
+   ],
+   "text": "And you have no idea why."
+  },
+  {
+   "shot": "back",
+   "start": 4.199,
+   "end": 6.721,
+   "words": [
+    {
+     "w": "SO",
+     "t": 4.219,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 4.377,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 4.578,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 4.735,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 4.98,
+     "hl": false
+    },
+    {
+     "w": "WHERE",
+     "t": 5.138,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 5.426,
+     "hl": false
+    },
+    {
+     "w": "STARTED",
+     "t": 5.628,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 6.004,
+     "hl": false
+    },
+    {
+     "w": "REMEMBER",
+     "t": 6.161,
+     "hl": true
+    }
+   ],
+   "text": "So you go back to where you started, to remember."
+  },
+  {
+   "shot": "got_it",
+   "start": 6.721,
+   "end": 7.42,
+   "words": [
+    {
+     "w": "GOT",
+     "t": 6.741,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 7.043,
+     "hl": true
+    }
+   ],
+   "text": "Got it."
+  },
+  {
+   "shot": "walk_in2",
+   "start": 7.42,
+   "end": 8.967,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 7.44,
+     "hl": false
+    },
+    {
+     "w": "WALK",
+     "t": 7.624,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 7.849,
+     "hl": true
+    },
+    {
+     "w": "INTO",
+     "t": 8.073,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 8.298,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 8.482,
+     "hl": true
+    }
+   ],
+   "text": "You walk back into the kitchen."
+  },
+  {
+   "shot": "gone",
+   "start": 8.967,
+   "end": 9.577,
+   "words": [
+    {
+     "w": "GONE",
+     "t": 8.987,
+     "hl": true
+    }
+   ],
+   "text": "Gone."
+  },
+  {
+   "shot": "loop",
+   "start": 9.577,
+   "end": 11.322,
+   "words": [
+    {
+     "w": "THIS",
+     "t": 9.597,
+     "hl": false
+    },
+    {
+     "w": "HAPPENS",
+     "t": 9.909,
+     "hl": false
+    },
+    {
+     "w": "ELEVEN",
+     "t": 10.389,
+     "hl": true
+    },
+    {
+     "w": "TIMES",
+     "t": 10.813,
+     "hl": true
+    }
+   ],
+   "text": "This happens eleven times."
+  },
+  {
+   "shot": "fridge",
+   "start": 11.322,
+   "end": 14.135,
+   "words": [
+    {
+     "w": "THE",
+     "t": 11.342,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 11.564,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 11.93,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 12.2,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 12.471,
+     "hl": false
+    },
+    {
+     "w": "WANTED",
+     "t": 12.692,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 13.059,
+     "hl": false
+    },
+    {
+     "w": "GLASS",
+     "t": 13.185,
+     "hl": true
+    },
+    {
+     "w": "OF",
+     "t": 13.503,
+     "hl": false
+    },
+    {
+     "w": "WATER",
+     "t": 13.677,
+     "hl": true
+    }
+   ],
+   "text": "The fridge says, mate. You wanted a glass of water."
+  },
+  {
+   "shot": "water",
+   "start": 14.135,
+   "end": 16.673,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 14.155,
+     "hl": false
+    },
+    {
+     "w": "POUR",
+     "t": 14.378,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 14.65,
+     "hl": false
+    },
+    {
+     "w": "WATER",
+     "t": 14.873,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 15.193,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 15.417,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 15.591,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 15.863,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 16.038,
+     "hl": false
+    },
+    {
+     "w": "SOFA",
+     "t": 16.261,
+     "hl": true
+    }
+   ],
+   "text": "You pour the water, and go back to the sofa."
+  },
+  {
+   "shot": "left",
+   "start": 16.673,
+   "end": 18.697,
+   "words": [
+    {
+     "w": "THE",
+     "t": 16.693,
+     "hl": false
+    },
+    {
+     "w": "WATER'S",
+     "t": 16.887,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 17.207,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 17.486,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 17.637,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 17.831,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 18.194,
+     "hl": true
+    }
+   ],
+   "text": "The water's still in the F*CK kitchen."
+  },
+  {
+   "shot": "again",
+   "start": 18.697,
+   "end": 20.216,
+   "words": [
+    {
+     "w": "SO",
+     "t": 18.717,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 18.867,
+     "hl": false
+    },
+    {
+     "w": "WALK",
+     "t": 19.059,
+     "hl": false
+    },
+    {
+     "w": "INTO",
+     "t": 19.292,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 19.526,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 19.718,
+     "hl": true
+    }
+   ],
+   "text": "So you walk into the kitchen."
+  },
+  {
+   "shot": "why2",
+   "start": 20.216,
+   "end": 22.674,
+   "words": [
+    {
+     "w": "AND",
+     "t": 20.236,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 20.461,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 20.686,
+     "hl": false
+    },
+    {
+     "w": "NO",
+     "t": 20.96,
+     "hl": true
+    },
+    {
+     "w": "IDEA",
+     "t": 21.136,
+     "hl": true
+    },
+    {
+     "w": "WHY",
+     "t": 21.409,
+     "hl": true
+    }
+   ],
+   "text": "And you have no idea why."
+  }
+ ]
+}

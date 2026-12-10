@@ -159,6 +159,10 @@ def knock3():
     for o in (0.0, 0.28, 0.56):
         k = thud(); i = int(o * SR); out[i:i + len(k)] += k[:len(out) - i]
     return out
+def beep():
+    n = int(0.16 * SR); t = np.arange(n) / SR
+    return 0.3 * np.sin(2 * np.pi * 3100 * t) * np.minimum(1, t / 0.004) * np.minimum(1, (t[-1] - t) / 0.01)
+KINDS['beep'] = beep
 KINDS.update({'sting': sting, 'creak': creak, 'heart': heartbeat, 'thunder': thunder, 'drip': drip, 'howl': howl,
               'horn': horn, 'waves': waves, 'slam': door_slam, 'whisper': whisper, 'knock3': knock3})
 for cue in S.SFX:

@@ -42,3 +42,9 @@ per-line value (extra pause in seconds) and `AMBIENCE = {'drone', 'wind', 'rain'
 (mix.py keeps the narration on top). Narrator: `af_nicole` (whisper) at SPEED 1.2; aim for 60-65 s.
 Real events are told factually and labelled TRUE STORY; legend parts get a LOCAL LEGEND / URBAN LEGEND badge.
 Finished videos go to `shorts-media/horror/`.
+
+## Art styles
+A script can set `STYLE = "toon" | "clay" | "retro"` (default is the original toy look); `STYLE=... python3 render.py EP stills`
+overrides it for a quick comparison. `toon` = cel shading + ink outlines (used for ep15-ep19), `clay` = plasticine bump +
+animation on twos, `retro` = 180x320 dithered pixels. Styles only change materials/rendering in `web/engine.js`,
+so any episode can be re-rendered in any style. `web/episodes/lounge.js` is a shared sofa + telly set.

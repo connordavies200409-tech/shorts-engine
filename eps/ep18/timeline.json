@@ -1,0 +1,458 @@
+{
+ "duration": 23.847,
+ "lines": [
+  {
+   "shot": "start",
+   "start": 0.0,
+   "end": 3.733,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.347,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.772,
+     "hl": true
+    },
+    {
+     "w": "IT'S",
+     "t": 1.148,
+     "hl": false
+    },
+    {
+     "w": "4AM",
+     "t": 1.376,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.604,
+     "hl": false
+    },
+    {
+     "w": "SOMETHING",
+     "t": 1.831,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 2.356,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 2.534,
+     "hl": false
+    },
+    {
+     "w": "FLAT",
+     "t": 2.761,
+     "hl": false
+    },
+    {
+     "w": "GOES",
+     "t": 3.039,
+     "hl": false
+    },
+    {
+     "w": "BEEP",
+     "t": 3.316,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, it's 4am, and something in the flat goes beep."
+  },
+  {
+   "shot": "wait",
+   "start": 3.733,
+   "end": 5.026,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 3.753,
+     "hl": false
+    },
+    {
+     "w": "STAND",
+     "t": 3.976,
+     "hl": false
+    },
+    {
+     "w": "VERY",
+     "t": 4.295,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 4.567,
+     "hl": true
+    }
+   ],
+   "text": "You stand very still."
+  },
+  {
+   "shot": "beep1",
+   "start": 5.026,
+   "end": 5.685,
+   "words": [
+    {
+     "w": "BEEP",
+     "t": 5.046,
+     "hl": true
+    }
+   ],
+   "text": "Beep."
+  },
+  {
+   "shot": "alarm",
+   "start": 5.685,
+   "end": 8.134,
+   "words": [
+    {
+     "w": "SO",
+     "t": 5.705,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 5.86,
+     "hl": false
+    },
+    {
+     "w": "TAKE",
+     "t": 6.059,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.301,
+     "hl": false
+    },
+    {
+     "w": "BATTERY",
+     "t": 6.5,
+     "hl": true
+    },
+    {
+     "w": "OUT",
+     "t": 6.871,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 7.07,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.225,
+     "hl": false
+    },
+    {
+     "w": "SMOKE",
+     "t": 7.424,
+     "hl": true
+    },
+    {
+     "w": "ALARM",
+     "t": 7.709,
+     "hl": true
+    }
+   ],
+   "text": "So you take the battery out of the smoke alarm."
+  },
+  {
+   "shot": "beep2",
+   "start": 8.134,
+   "end": 8.793,
+   "words": [
+    {
+     "w": "BEEP",
+     "t": 8.154,
+     "hl": true
+    }
+   ],
+   "text": "Beep."
+  },
+  {
+   "shot": "everything",
+   "start": 8.793,
+   "end": 11.301,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 8.813,
+     "hl": false
+    },
+    {
+     "w": "TAKE",
+     "t": 9.011,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 9.253,
+     "hl": false
+    },
+    {
+     "w": "BATTERIES",
+     "t": 9.452,
+     "hl": true
+    },
+    {
+     "w": "OUT",
+     "t": 9.909,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 10.108,
+     "hl": false
+    },
+    {
+     "w": "EVERYTHING",
+     "t": 10.263,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 10.764,
+     "hl": false
+    },
+    {
+     "w": "OWN",
+     "t": 10.963,
+     "hl": false
+    }
+   ],
+   "text": "You take the batteries out of everything you own."
+  },
+  {
+   "shot": "list",
+   "start": 11.301,
+   "end": 14.09,
+   "words": [
+    {
+     "w": "THE",
+     "t": 11.321,
+     "hl": false
+    },
+    {
+     "w": "REMOTE",
+     "t": 11.544,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 11.913,
+     "hl": false
+    },
+    {
+     "w": "DOORBELL",
+     "t": 12.136,
+     "hl": true
+    },
+    {
+     "w": "YOUR",
+     "t": 12.601,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE'S",
+     "t": 12.873,
+     "hl": false
+    },
+    {
+     "w": "TOOTHBRUSH",
+     "t": 13.387,
+     "hl": true
+    }
+   ],
+   "text": "The remote. The doorbell. Your flatmate's toothbrush."
+  },
+  {
+   "shot": "beep3",
+   "start": 14.09,
+   "end": 14.748,
+   "words": [
+    {
+     "w": "BEEP",
+     "t": 14.11,
+     "hl": true
+    }
+   ],
+   "text": "Beep."
+  },
+  {
+   "shot": "fridge_look",
+   "start": 14.748,
+   "end": 17.46,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 14.768,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 15.041,
+     "hl": false
+    },
+    {
+     "w": "NOTICE",
+     "t": 15.265,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 15.635,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 15.859,
+     "hl": true
+    },
+    {
+     "w": "TRYING",
+     "t": 16.229,
+     "hl": false
+    },
+    {
+     "w": "NOT",
+     "t": 16.599,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 16.824,
+     "hl": false
+    },
+    {
+     "w": "LAUGH",
+     "t": 16.999,
+     "hl": true
+    }
+   ],
+   "text": "Then you notice the fridge. Trying not to laugh."
+  },
+  {
+   "shot": "eye",
+   "start": 17.46,
+   "end": 19.576,
+   "words": [
+    {
+     "w": "HE",
+     "t": 17.48,
+     "hl": false
+    },
+    {
+     "w": "LOOKS",
+     "t": 17.643,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 17.94,
+     "hl": false
+    },
+    {
+     "w": "DEAD",
+     "t": 18.147,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 18.4,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 18.562,
+     "hl": false
+    },
+    {
+     "w": "EYE",
+     "t": 18.769,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 18.977,
+     "hl": false
+    },
+    {
+     "w": "GOES",
+     "t": 19.184,
+     "hl": false
+    }
+   ],
+   "text": "He looks you dead in the eye, and goes,"
+  },
+  {
+   "shot": "beep4",
+   "start": 19.576,
+   "end": 20.227,
+   "words": [
+    {
+     "w": "BEEP",
+     "t": 19.596,
+     "hl": true
+    }
+   ],
+   "text": "Beep."
+  },
+  {
+   "shot": "week",
+   "start": 20.227,
+   "end": 23.847,
+   "words": [
+    {
+     "w": "HE'S",
+     "t": 20.247,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 20.465,
+     "hl": false
+    },
+    {
+     "w": "DOING",
+     "t": 20.731,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 21.044,
+     "hl": false
+    },
+    {
+     "w": "ALL",
+     "t": 21.215,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 21.433,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "WEEK",
+     "t": 21.841,
+     "hl": true
+    }
+   ],
+   "text": "He's been doing it all F*CK week."
+  }
+ ]
+}

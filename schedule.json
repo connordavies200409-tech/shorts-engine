@@ -127,5 +127,45 @@
    "file": "7_12-16_manual_breathing.mp4"
   }
  ],
- "review_2026-12-07": "Week 1: only one batch-1 post has Buffer metrics so far (walk home, posted Sat 5 Dec 13:18 by hand: 302 views, 10.3% eng, 9.8s avg watch). Not enough data (need 2+ weeks per slot) -> slots unchanged."
+ "review_2026-12-07": "Week 1: only one batch-1 post has Buffer metrics so far (walk home, posted Sat 5 Dec 13:18 by hand: 302 views, 10.3% eng, 9.8s avg watch). Not enough data (need 2+ weeks per slot) -> slots unchanged.",
+ "extras_cartoon_2026-12-10": {
+  "note": "5 extra episodes in the cartoon (toon) style, made on request. Not dated or scheduled.",
+  "episodes": [
+   {
+    "episode": "ep15",
+    "style": "toon",
+    "title": "Shh",
+    "caption": "the stairs were about to start something 🤫 #fyp #drunk #3am #nightout #animation #relatable #funny #british",
+    "file": "cartoon_1_shh.mp4"
+   },
+   {
+    "episode": "ep16",
+    "style": "toon",
+    "title": "Steve",
+    "caption": "happy for them honestly 🚧💍 #fyp #hungover #nightout #trafficcone #animation #relatable #funny #british",
+    "file": "cartoon_2_steve.mp4"
+   },
+   {
+    "episode": "ep17",
+    "style": "toon",
+    "title": "Gary's on telly",
+    "caption": "he's got a tv licence and i've got 12 fish to find 🐧📺 #fyp #geeked #munchies #documentary #animation #relatable #funny #british",
+    "file": "cartoon_3_garys_on_telly.mp4"
+   },
+   {
+    "episode": "ep18",
+    "style": "toon",
+    "title": "Beep",
+    "caption": "40 seconds between each one. he timed it 😐 #fyp #geeked #4am #overthinking #animation #relatable #funny #british",
+    "file": "cartoon_4_beep.mp4"
+   },
+   {
+    "episode": "ep19",
+    "style": "toon",
+    "title": "Why did I come in here",
+    "caption": "watch it twice. you'll see 🔁 #fyp #geeked #munchies #overthinking #animation #relatable #funny #british",
+    "file": "cartoon_5_why_did_i_come_in_here.mp4"
+   }
+  ]
+ }
 }

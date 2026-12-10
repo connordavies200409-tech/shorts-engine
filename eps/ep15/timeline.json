@@ -1,0 +1,558 @@
+{
+ "duration": 27.728,
+ "lines": [
+  {
+   "shot": "arrive",
+   "start": 0.0,
+   "end": 3.861,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 0.265,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 0.509,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 0.807,
+     "hl": false
+    },
+    {
+     "w": "3AM",
+     "t": 0.998,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 1.243,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "HAMMERED",
+     "t": 1.7,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 2.211,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 2.455,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE'S",
+     "t": 2.753,
+     "hl": false
+    },
+    {
+     "w": "ASLEEP",
+     "t": 3.317,
+     "hl": true
+    }
+   ],
+   "text": "You get home at 3am, F*CK hammered, and your flatmate's asleep."
+  },
+  {
+   "shot": "mission",
+   "start": 3.861,
+   "end": 5.328,
+   "words": [
+    {
+     "w": "SO",
+     "t": 3.881,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 4.045,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 4.256,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 4.512,
+     "hl": false
+    },
+    {
+     "w": "BE",
+     "t": 4.676,
+     "hl": false
+    },
+    {
+     "w": "SILENT",
+     "t": 4.841,
+     "hl": true
+    }
+   ],
+   "text": "So you have to be silent."
+  },
+  {
+   "shot": "door",
+   "start": 5.328,
+   "end": 7.932,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 5.348,
+     "hl": false
+    },
+    {
+     "w": "CLOSE",
+     "t": 5.564,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 5.874,
+     "hl": false
+    },
+    {
+     "w": "FRONT",
+     "t": 6.09,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 6.401,
+     "hl": true
+    },
+    {
+     "w": "AS",
+     "t": 6.664,
+     "hl": false
+    },
+    {
+     "w": "GENTLY",
+     "t": 6.833,
+     "hl": true
+    },
+    {
+     "w": "AS",
+     "t": 7.19,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 7.359,
+     "hl": false
+    },
+    {
+     "w": "CAN",
+     "t": 7.576,
+     "hl": false
+    }
+   ],
+   "text": "You close the front door as gently as you can."
+  },
+  {
+   "shot": "shush_door",
+   "start": 7.932,
+   "end": 9.067,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 7.952,
+     "hl": false
+    },
+    {
+     "w": "SHUSH",
+     "t": 8.161,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 8.462,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 8.672,
+     "hl": true
+    }
+   ],
+   "text": "You shush the door."
+  },
+  {
+   "shot": "keys",
+   "start": 9.067,
+   "end": 11.326,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 9.087,
+     "hl": false
+    },
+    {
+     "w": "DROP",
+     "t": 9.313,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 9.587,
+     "hl": false
+    },
+    {
+     "w": "KEYS",
+     "t": 9.862,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 10.136,
+     "hl": false
+    },
+    {
+     "w": "SHUSH",
+     "t": 10.362,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 10.686,
+     "hl": false
+    },
+    {
+     "w": "KEYS",
+     "t": 10.911,
+     "hl": true
+    }
+   ],
+   "text": "You drop your keys. You shush the keys."
+  },
+  {
+   "shot": "stairs",
+   "start": 11.326,
+   "end": 13.338,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 11.346,
+     "hl": false
+    },
+    {
+     "w": "SHUSH",
+     "t": 11.585,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 11.928,
+     "hl": false
+    },
+    {
+     "w": "STAIRS",
+     "t": 12.168,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 12.563,
+     "hl": false
+    },
+    {
+     "w": "ADVANCE",
+     "t": 12.751,
+     "hl": true
+    }
+   ],
+   "text": "You shush the stairs. In advance."
+  },
+  {
+   "shot": "pans",
+   "start": 13.338,
+   "end": 16.993,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 13.358,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.614,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 13.825,
+     "hl": false
+    },
+    {
+     "w": "HUNGRY",
+     "t": 14.035,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 14.383,
+     "hl": false
+    },
+    {
+     "w": "EVERY",
+     "t": 14.593,
+     "hl": false
+    },
+    {
+     "w": "PAN",
+     "t": 14.895,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 15.105,
+     "hl": false
+    },
+    {
+     "w": "OWN",
+     "t": 15.316,
+     "hl": false
+    },
+    {
+     "w": "FALLS",
+     "t": 15.526,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 15.828,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 16.039,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 16.203,
+     "hl": false
+    },
+    {
+     "w": "CUPBOARD",
+     "t": 16.414,
+     "hl": true
+    }
+   ],
+   "text": "Then you get hungry, and every pan you own falls out of the cupboard."
+  },
+  {
+   "shot": "fridge",
+   "start": 16.993,
+   "end": 18.334,
+   "words": [
+    {
+     "w": "THE",
+     "t": 17.013,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 17.211,
+     "hl": true
+    },
+    {
+     "w": "WHISPERS",
+     "t": 17.539,
+     "hl": true
+    },
+    {
+     "w": "MATE",
+     "t": 17.952,
+     "hl": true
+    }
+   ],
+   "text": "The fridge whispers, mate."
+  },
+  {
+   "shot": "tiptoe",
+   "start": 18.334,
+   "end": 21.195,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 18.354,
+     "hl": false
+    },
+    {
+     "w": "TIPTOE",
+     "t": 18.582,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 18.959,
+     "hl": false
+    },
+    {
+     "w": "BED",
+     "t": 19.138,
+     "hl": false
+    },
+    {
+     "w": "LIKE",
+     "t": 19.367,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 19.645,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 19.774,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "CARTOON",
+     "t": 20.201,
+     "hl": false
+    },
+    {
+     "w": "BURGLAR",
+     "t": 20.628,
+     "hl": true
+    }
+   ],
+   "text": "You tiptoe to bed like a F*CK cartoon burglar."
+  },
+  {
+   "shot": "mate_in",
+   "start": 21.195,
+   "end": 22.676,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 21.215,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 21.47,
+     "hl": false
+    },
+    {
+     "w": "FRONT",
+     "t": 21.68,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 21.98,
+     "hl": true
+    },
+    {
+     "w": "OPENS",
+     "t": 22.235,
+     "hl": true
+    }
+   ],
+   "text": "Then the front door opens."
+  },
+  {
+   "shot": "mate_line",
+   "start": 22.676,
+   "end": 24.909,
+   "words": [
+    {
+     "w": "I'VE",
+     "t": 22.696,
+     "hl": false
+    },
+    {
+     "w": "ONLY",
+     "t": 22.897,
+     "hl": false
+    },
+    {
+     "w": "JUST",
+     "t": 23.142,
+     "hl": false
+    },
+    {
+     "w": "GOT",
+     "t": 23.387,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 23.588,
+     "hl": false
+    },
+    {
+     "w": "WHO",
+     "t": 23.745,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 23.947,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 24.148,
+     "hl": false
+    },
+    {
+     "w": "SHUSHING?",
+     "t": 24.349,
+     "hl": true
+    }
+   ],
+   "text": "I've only just got in. Who are you shushing?"
+  },
+  {
+   "shot": "slam",
+   "start": 24.909,
+   "end": 27.728,
+   "words": [
+    {
+     "w": "AND",
+     "t": 24.929,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 25.134,
+     "hl": false
+    },
+    {
+     "w": "SLAMS",
+     "t": 25.339,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 25.633,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 25.838,
+     "hl": true
+    }
+   ],
+   "text": "And she slams the door."
+  }
+ ]
+}

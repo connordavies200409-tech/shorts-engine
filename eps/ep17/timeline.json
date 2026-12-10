@@ -1,0 +1,365 @@
+{
+ "duration": 20.036,
+ "lines": [
+  {
+   "shot": "sofa",
+   "start": 0.0,
+   "end": 3.07,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.368,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.821,
+     "hl": true
+    },
+    {
+     "w": "WATCHING",
+     "t": 1.222,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 1.728,
+     "hl": false
+    },
+    {
+     "w": "NATURE",
+     "t": 1.865,
+     "hl": true
+    },
+    {
+     "w": "DOCUMENTARY",
+     "t": 2.265,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, watching a nature documentary."
+  },
+  {
+   "shot": "penguins",
+   "start": 3.07,
+   "end": 4.289,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 3.09,
+     "hl": false
+    },
+    {
+     "w": "ABOUT",
+     "t": 3.324,
+     "hl": false
+    },
+    {
+     "w": "PENGUINS",
+     "t": 3.66,
+     "hl": true
+    }
+   ],
+   "text": "It's about penguins."
+  },
+  {
+   "shot": "recognise",
+   "start": 4.289,
+   "end": 5.94,
+   "words": [
+    {
+     "w": "AND",
+     "t": 4.309,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 4.513,
+     "hl": false
+    },
+    {
+     "w": "RECOGNISE",
+     "t": 4.717,
+     "hl": true
+    },
+    {
+     "w": "ONE",
+     "t": 5.187,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 5.392,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 5.551,
+     "hl": false
+    }
+   ],
+   "text": "And you recognise one of them."
+  },
+  {
+   "shot": "gary",
+   "start": 5.94,
+   "end": 6.735,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 5.96,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 6.246,
+     "hl": true
+    }
+   ],
+   "text": "It's Gary."
+  },
+  {
+   "shot": "wave",
+   "start": 6.735,
+   "end": 8.168,
+   "words": [
+    {
+     "w": "SO",
+     "t": 6.755,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 6.916,
+     "hl": false
+    },
+    {
+     "w": "WAVE",
+     "t": 7.12,
+     "hl": true
+    },
+    {
+     "w": "AT",
+     "t": 7.37,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.53,
+     "hl": false
+    },
+    {
+     "w": "TELLY",
+     "t": 7.735,
+     "hl": true
+    }
+   ],
+   "text": "So you wave at the telly."
+  },
+  {
+   "shot": "waves_back",
+   "start": 8.168,
+   "end": 9.344,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 8.188,
+     "hl": true
+    },
+    {
+     "w": "WAVES",
+     "t": 8.508,
+     "hl": true
+    },
+    {
+     "w": "BACK",
+     "t": 8.885,
+     "hl": true
+    }
+   ],
+   "text": "Gary waves back."
+  },
+  {
+   "shot": "doc1",
+   "start": 9.344,
+   "end": 11.985,
+   "words": [
+    {
+     "w": "THE",
+     "t": 9.364,
+     "hl": false
+    },
+    {
+     "w": "MALE",
+     "t": 9.641,
+     "hl": false
+    },
+    {
+     "w": "PENGUIN",
+     "t": 9.978,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 10.496,
+     "hl": false
+    },
+    {
+     "w": "OWED",
+     "t": 10.713,
+     "hl": true
+    },
+    {
+     "w": "TWELVE",
+     "t": 11.05,
+     "hl": true
+    },
+    {
+     "w": "FISH",
+     "t": 11.508,
+     "hl": true
+    }
+   ],
+   "text": "The male penguin is owed twelve fish."
+  },
+  {
+   "shot": "stare",
+   "start": 11.985,
+   "end": 13.764,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 12.005,
+     "hl": true
+    },
+    {
+     "w": "LOOKS",
+     "t": 12.234,
+     "hl": false
+    },
+    {
+     "w": "STRAIGHT",
+     "t": 12.504,
+     "hl": false
+    },
+    {
+     "w": "DOWN",
+     "t": 12.896,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 13.125,
+     "hl": false
+    },
+    {
+     "w": "CAMERA",
+     "t": 13.313,
+     "hl": true
+    }
+   ],
+   "text": "Gary looks straight down the camera."
+  },
+  {
+   "shot": "doc2",
+   "start": 13.764,
+   "end": 15.683,
+   "words": [
+    {
+     "w": "IT",
+     "t": 13.784,
+     "hl": false
+    },
+    {
+     "w": "WAS",
+     "t": 14.048,
+     "hl": false
+    },
+    {
+     "w": "DUE",
+     "t": 14.385,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 14.722,
+     "hl": false
+    },
+    {
+     "w": "FRIDAY",
+     "t": 14.986,
+     "hl": true
+    }
+   ],
+   "text": "It was due on Friday."
+  },
+  {
+   "shot": "off",
+   "start": 15.683,
+   "end": 16.925,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 15.703,
+     "hl": false
+    },
+    {
+     "w": "TURN",
+     "t": 15.894,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 16.127,
+     "hl": false
+    },
+    {
+     "w": "TELLY",
+     "t": 16.319,
+     "hl": true
+    },
+    {
+     "w": "OFF",
+     "t": 16.593,
+     "hl": true
+    }
+   ],
+   "text": "You turn the telly off."
+  },
+  {
+   "shot": "still",
+   "start": 16.925,
+   "end": 20.036,
+   "words": [
+    {
+     "w": "HE'S",
+     "t": 16.945,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 17.145,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 17.433,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 17.808,
+     "hl": true
+    }
+   ],
+   "text": "He's still F*CK there."
+  }
+ ]
+}

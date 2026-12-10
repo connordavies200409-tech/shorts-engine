@@ -5,6 +5,10 @@ PROJ = "/home/claude/proj"
 EP = sys.argv[1]
 EPD = f"{PROJ}/eps/{EP}"
 TL = json.load(open(f"{EPD}/timeline.json"))
+# art style: env STYLE overrides the script's STYLE (default 'toy')
+import importlib.util
+_spec = importlib.util.spec_from_file_location("epscript", f"{EPD}/script.py"); _S = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_S)
+STYLE = os.environ.get("STYLE") or getattr(_S, "STYLE", "toy")
 FPS = 30
 
 def open_page(p):
@@ -13,7 +17,7 @@ def open_page(p):
     pg = b.new_page(viewport={"width": 720, "height": 1280})
     pg.on("console", lambda m: print("console:", m.text) if m.type in ("error", "warning") else None)
     pg.on("pageerror", lambda e: print("pageerror:", e))
-    pg.goto(f"http://127.0.0.1:8765/index.html?ep={EP}")
+    pg.goto(f"http://127.0.0.1:8765/index.html?ep={EP}&style={STYLE}")
     pg.wait_for_function("window.loaded === true", timeout=60000)
     pg.evaluate("tl => window.setTimeline(tl)", TL)
     pg.evaluate("window.ready()")
