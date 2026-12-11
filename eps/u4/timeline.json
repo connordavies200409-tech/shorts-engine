@@ -1,0 +1,420 @@
+{
+ "duration": 28.033,
+ "lines": [
+  {
+   "shot": "driving",
+   "start": 0.0,
+   "end": 2.822,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "DRIVING",
+     "t": 0.48,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 1.08,
+     "hl": false
+    },
+    {
+     "w": "ALONE",
+     "t": 1.47,
+     "hl": true
+    },
+    {
+     "w": "IT'S",
+     "t": 1.931,
+     "hl": false
+    },
+    {
+     "w": "LATE",
+     "t": 2.251,
+     "hl": true
+    }
+   ],
+   "text": "You're driving home alone. It's late."
+  },
+  {
+   "shot": "truck",
+   "start": 2.822,
+   "end": 7.349,
+   "words": [
+    {
+     "w": "A",
+     "t": 2.842,
+     "hl": false
+    },
+    {
+     "w": "TRUCK",
+     "t": 3.022,
+     "hl": true
+    },
+    {
+     "w": "PULLS",
+     "t": 3.478,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 3.934,
+     "hl": false
+    },
+    {
+     "w": "BEHIND",
+     "t": 4.252,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 4.777,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 5.095,
+     "hl": false
+    },
+    {
+     "w": "FLASHES",
+     "t": 5.413,
+     "hl": false
+    },
+    {
+     "w": "ITS",
+     "t": 6.007,
+     "hl": false
+    },
+    {
+     "w": "HIGH",
+     "t": 6.325,
+     "hl": true
+    },
+    {
+     "w": "BEAMS",
+     "t": 6.712,
+     "hl": true
+    }
+   ],
+   "text": "A truck pulls out behind you. And flashes its high beams."
+  },
+  {
+   "shot": "again",
+   "start": 7.349,
+   "end": 8.256,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 7.369,
+     "hl": false
+    },
+    {
+     "w": "AGAIN",
+     "t": 7.693,
+     "hl": true
+    }
+   ],
+   "text": "Then again."
+  },
+  {
+   "shot": "faster",
+   "start": 8.256,
+   "end": 10.499,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 8.276,
+     "hl": false
+    },
+    {
+     "w": "SPEED",
+     "t": 8.563,
+     "hl": true
+    },
+    {
+     "w": "UP",
+     "t": 8.973,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 9.198,
+     "hl": false
+    },
+    {
+     "w": "SPEEDS",
+     "t": 9.422,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 9.895,
+     "hl": true
+    }
+   ],
+   "text": "You speed up. It speeds up."
+  },
+  {
+   "shot": "flash",
+   "start": 10.499,
+   "end": 13.114,
+   "words": [
+    {
+     "w": "EVERY",
+     "t": 10.519,
+     "hl": false
+    },
+    {
+     "w": "FEW",
+     "t": 11.002,
+     "hl": false
+    },
+    {
+     "w": "MINUTES",
+     "t": 11.339,
+     "hl": false
+    },
+    {
+     "w": "FLASH",
+     "t": 11.968,
+     "hl": true
+    },
+    {
+     "w": "FLASH",
+     "t": 12.451,
+     "hl": true
+    }
+   ],
+   "text": "Every few minutes. Flash. Flash."
+  },
+  {
+   "shot": "drive",
+   "start": 13.114,
+   "end": 16.414,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 13.134,
+     "hl": false
+    },
+    {
+     "w": "SWING",
+     "t": 13.403,
+     "hl": false
+    },
+    {
+     "w": "INTO",
+     "t": 13.789,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 14.117,
+     "hl": false
+    },
+    {
+     "w": "DRIVE",
+     "t": 14.444,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 14.83,
+     "hl": false
+    },
+    {
+     "w": "RUN",
+     "t": 15.099,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 15.368,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 15.637,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 15.906,
+     "hl": true
+    }
+   ],
+   "text": "You swing into your drive, and run for the door."
+  },
+  {
+   "shot": "shout",
+   "start": 16.414,
+   "end": 18.355,
+   "words": [
+    {
+     "w": "THE",
+     "t": 16.434,
+     "hl": false
+    },
+    {
+     "w": "TRUCKER",
+     "t": 16.67,
+     "hl": true
+    },
+    {
+     "w": "JUMPS",
+     "t": 17.11,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 17.448,
+     "hl": false
+    },
+    {
+     "w": "SHOUTING",
+     "t": 17.684,
+     "hl": true
+    }
+   ],
+   "text": "The trucker jumps out, shouting."
+  },
+  {
+   "shot": "lock",
+   "start": 18.355,
+   "end": 20.951,
+   "words": [
+    {
+     "w": "LOCK",
+     "t": 18.375,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 18.725,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 19.011,
+     "hl": true
+    },
+    {
+     "w": "CALL",
+     "t": 19.361,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 19.71,
+     "hl": false
+    },
+    {
+     "w": "POLICE",
+     "t": 19.997,
+     "hl": true
+    }
+   ],
+   "text": "Lock the door. Call the police."
+  },
+  {
+   "shot": "man",
+   "start": 20.951,
+   "end": 23.134,
+   "words": [
+    {
+     "w": "THERE'S",
+     "t": 20.971,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 21.313,
+     "hl": false
+    },
+    {
+     "w": "MAN",
+     "t": 21.43,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 21.636,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 21.798,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 22.05,
+     "hl": true
+    },
+    {
+     "w": "SEAT",
+     "t": 22.302,
+     "hl": true
+    }
+   ],
+   "text": "There's a man in your back seat."
+  },
+  {
+   "shot": "satup",
+   "start": 23.134,
+   "end": 28.033,
+   "words": [
+    {
+     "w": "EVERY",
+     "t": 23.154,
+     "hl": false
+    },
+    {
+     "w": "TIME",
+     "t": 23.579,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 23.94,
+     "hl": false
+    },
+    {
+     "w": "SAT",
+     "t": 24.173,
+     "hl": true
+    },
+    {
+     "w": "UP",
+     "t": 24.469,
+     "hl": true
+    },
+    {
+     "w": "I",
+     "t": 24.701,
+     "hl": false
+    },
+    {
+     "w": "HIT",
+     "t": 24.869,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 25.166,
+     "hl": false
+    },
+    {
+     "w": "LIGHTS",
+     "t": 25.463,
+     "hl": true
+    }
+   ],
+   "text": "Every time he sat up, I hit the lights."
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "duration": 27.944,
+ "lines": [
+  {
+   "shot": "house",
+   "start": 0.0,
+   "end": 3.771,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "BABYSITTING",
+     "t": 0.48,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 1.359,
+     "hl": false
+    },
+    {
+     "w": "KIDS",
+     "t": 1.68,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 2.071,
+     "hl": false
+    },
+    {
+     "w": "ASLEEP",
+     "t": 2.391,
+     "hl": true
+    },
+    {
+     "w": "UPSTAIRS",
+     "t": 2.922,
+     "hl": true
+    }
+   ],
+   "text": "You're babysitting. The kids are asleep upstairs."
+  },
+  {
+   "shot": "rings",
+   "start": 3.771,
+   "end": 6.339,
+   "words": [
+    {
+     "w": "THE",
+     "t": 3.791,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 4.125,
+     "hl": true
+    },
+    {
+     "w": "RINGS",
+     "t": 4.605,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 5.084,
+     "hl": false
+    },
+    {
+     "w": "MAN'S",
+     "t": 5.273,
+     "hl": false
+    },
+    {
+     "w": "VOICE",
+     "t": 5.68,
+     "hl": true
+    }
+   ],
+   "text": "The phone rings. A man's voice."
+  },
+  {
+   "shot": "checked",
+   "start": 6.339,
+   "end": 8.159,
+   "words": [
+    {
+     "w": "HAVE",
+     "t": 6.359,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 6.583,
+     "hl": false
+    },
+    {
+     "w": "CHECKED",
+     "t": 6.767,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 7.111,
+     "hl": false
+    },
+    {
+     "w": "CHILDREN?",
+     "t": 7.295,
+     "hl": true
+    }
+   ],
+   "text": "Have you checked the children?"
+  },
+  {
+   "shot": "again",
+   "start": 8.159,
+   "end": 10.247,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 8.179,
+     "hl": false
+    },
+    {
+     "w": "HANG",
+     "t": 8.463,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 8.809,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 9.031,
+     "hl": false
+    },
+    {
+     "w": "RINGS",
+     "t": 9.253,
+     "hl": true
+    },
+    {
+     "w": "AGAIN",
+     "t": 9.66,
+     "hl": true
+    }
+   ],
+   "text": "You hang up. It rings again."
+  },
+  {
+   "shot": "checked2",
+   "start": 10.247,
+   "end": 12.067,
+   "words": [
+    {
+     "w": "HAVE",
+     "t": 10.267,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 10.491,
+     "hl": false
+    },
+    {
+     "w": "CHECKED",
+     "t": 10.675,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 11.019,
+     "hl": false
+    },
+    {
+     "w": "CHILDREN?",
+     "t": 11.203,
+     "hl": true
+    }
+   ],
+   "text": "Have you checked the children?"
+  },
+  {
+   "shot": "police",
+   "start": 12.067,
+   "end": 16.921,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 12.087,
+     "hl": false
+    },
+    {
+     "w": "CALL",
+     "t": 12.406,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 12.794,
+     "hl": false
+    },
+    {
+     "w": "POLICE",
+     "t": 13.112,
+     "hl": true
+    },
+    {
+     "w": "THEY",
+     "t": 13.639,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 14.027,
+     "hl": false
+    },
+    {
+     "w": "KEEP",
+     "t": 14.345,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 14.733,
+     "hl": false
+    },
+    {
+     "w": "TALKING",
+     "t": 15.052,
+     "hl": true
+    },
+    {
+     "w": "WE'LL",
+     "t": 15.647,
+     "hl": false
+    },
+    {
+     "w": "TRACE",
+     "t": 16.035,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 16.492,
+     "hl": false
+    }
+   ],
+   "text": "You call the police. They say, keep him talking. We'll trace it."
+  },
+  {
+   "shot": "laugh",
+   "start": 16.921,
+   "end": 20.201,
+   "words": [
+    {
+     "w": "HE",
+     "t": 16.941,
+     "hl": false
+    },
+    {
+     "w": "CALLS",
+     "t": 17.193,
+     "hl": true
+    },
+    {
+     "w": "BACK",
+     "t": 17.654,
+     "hl": false
+    },
+    {
+     "w": "THIS",
+     "t": 18.046,
+     "hl": false
+    },
+    {
+     "w": "TIME",
+     "t": 18.437,
+     "hl": false
+    },
+    {
+     "w": "HE'S",
+     "t": 18.828,
+     "hl": false
+    },
+    {
+     "w": "LAUGHING",
+     "t": 19.15,
+     "hl": true
+    }
+   ],
+   "text": "He calls back. This time, he's laughing."
+  },
+  {
+   "shot": "ring3",
+   "start": 20.201,
+   "end": 21.542,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 20.221,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 20.494,
+     "hl": false
+    },
+    {
+     "w": "POLICE",
+     "t": 20.718,
+     "hl": true
+    },
+    {
+     "w": "RING",
+     "t": 21.089,
+     "hl": false
+    }
+   ],
+   "text": "Then the police ring."
+  },
+  {
+   "shot": "getout",
+   "start": 21.542,
+   "end": 23.818,
+   "words": [
+    {
+     "w": "GET",
+     "t": 21.562,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 21.848,
+     "hl": true
+    },
+    {
+     "w": "OF",
+     "t": 22.134,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 22.357,
+     "hl": false
+    },
+    {
+     "w": "HOUSE",
+     "t": 22.643,
+     "hl": true
+    },
+    {
+     "w": "NOW",
+     "t": 23.053,
+     "hl": true
+    }
+   ],
+   "text": "Get out of the house. Now."
+  },
+  {
+   "shot": "upstairs",
+   "start": 23.818,
+   "end": 27.944,
+   "words": [
+    {
+     "w": "THE",
+     "t": 23.838,
+     "hl": false
+    },
+    {
+     "w": "CALLS",
+     "t": 24.08,
+     "hl": true
+    },
+    {
+     "w": "ARE",
+     "t": 24.426,
+     "hl": false
+    },
+    {
+     "w": "COMING",
+     "t": 24.668,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 25.066,
+     "hl": false
+    },
+    {
+     "w": "UPSTAIRS",
+     "t": 25.36,
+     "hl": true
+    }
+   ],
+   "text": "The calls are coming from upstairs."
+  }
+ ]
+}

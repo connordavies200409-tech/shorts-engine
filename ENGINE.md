@@ -48,3 +48,11 @@ A script can set `STYLE = "toon" | "clay" | "retro"` (default is the original to
 overrides it for a quick comparison. `toon` = cel shading + ink outlines (used for ep15-ep19), `clay` = plasticine bump +
 animation on twos, `retro` = 180x320 dithered pixels. Styles only change materials/rendering in `web/engine.js`,
 so any episode can be re-rendered in any style. `web/episodes/lounge.js` is a shared sofa + telly set.
+
+## Flat 2D "shadow" style (u1, u2, ...)
+A second renderer for the horror channel: `web/flat.js` + `web/flat.html` (pure canvas, no three.js). Dark vector
+silhouettes with a thin warm rim light, flat mist, rain, and phrase captions in Oswald Bold (keyword tinted, punch
+lines red). A script opts in with `ENGINE = "flat"`; its scenes live in `web/episodes/uN.js`, which exports
+`SHOTS` (each `shot(ctx, lt, d, t)` draws the whole frame with the `flat.js` kit) and `RED` (shot names whose
+captions are red). Everything else (tts.py, mix.py, build.sh, sheet.py) is shared. A 30 s episode renders in ~25 s.
+Finished videos go to `shorts-media/horror/legend_*.mp4`. Aim for 20-40 s, narrator `af_nicole` at SPEED 1.2.

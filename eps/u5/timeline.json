@@ -1,0 +1,435 @@
+{
+ "duration": 27.762,
+ "lines": [
+  {
+   "shot": "knock",
+   "start": 0.0,
+   "end": 2.353,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "LATE",
+     "t": 0.257,
+     "hl": true
+    },
+    {
+     "w": "THERE'S",
+     "t": 0.545,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 0.937,
+     "hl": false
+    },
+    {
+     "w": "KNOCK",
+     "t": 1.071,
+     "hl": true
+    },
+    {
+     "w": "AT",
+     "t": 1.41,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 1.596,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 1.884,
+     "hl": true
+    }
+   ],
+   "text": "It's late. There's a knock at your door."
+  },
+  {
+   "shot": "two",
+   "start": 2.353,
+   "end": 6.011,
+   "words": [
+    {
+     "w": "TWO",
+     "t": 2.373,
+     "hl": false
+    },
+    {
+     "w": "CHILDREN",
+     "t": 2.688,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 3.347,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 3.594,
+     "hl": false
+    },
+    {
+     "w": "STEP",
+     "t": 3.91,
+     "hl": false
+    },
+    {
+     "w": "HOODS",
+     "t": 4.294,
+     "hl": true
+    },
+    {
+     "w": "UP",
+     "t": 4.747,
+     "hl": true
+    },
+    {
+     "w": "HEADS",
+     "t": 4.994,
+     "hl": true
+    },
+    {
+     "w": "DOWN",
+     "t": 5.447,
+     "hl": false
+    }
+   ],
+   "text": "Two children on the step. Hoods up. Heads down."
+  },
+  {
+   "shot": "please",
+   "start": 6.011,
+   "end": 9.169,
+   "words": [
+    {
+     "w": "THEY",
+     "t": 6.031,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 6.38,
+     "hl": false
+    },
+    {
+     "w": "PLEASE",
+     "t": 6.667,
+     "hl": true
+    },
+    {
+     "w": "WE",
+     "t": 7.142,
+     "hl": false
+    },
+    {
+     "w": "NEED",
+     "t": 7.366,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 7.716,
+     "hl": false
+    },
+    {
+     "w": "USE",
+     "t": 7.94,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 8.227,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 8.577,
+     "hl": true
+    }
+   ],
+   "text": "They say, please. We need to use your phone."
+  },
+  {
+   "shot": "cold",
+   "start": 9.169,
+   "end": 11.117,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 9.189,
+     "hl": false
+    },
+    {
+     "w": "COLD",
+     "t": 9.491,
+     "hl": true
+    },
+    {
+     "w": "LET",
+     "t": 9.86,
+     "hl": false
+    },
+    {
+     "w": "US",
+     "t": 10.163,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 10.4,
+     "hl": true
+    }
+   ],
+   "text": "It's cold. Let us in."
+  },
+  {
+   "shot": "lock",
+   "start": 11.117,
+   "end": 14.803,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 11.137,
+     "hl": false
+    },
+    {
+     "w": "REACH",
+     "t": 11.417,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 11.818,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 12.098,
+     "hl": false
+    },
+    {
+     "w": "LOCK",
+     "t": 12.378,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 12.718,
+     "hl": false
+    },
+    {
+     "w": "SOMETHING",
+     "t": 12.998,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 13.642,
+     "hl": false
+    },
+    {
+     "w": "DON'T",
+     "t": 13.983,
+     "hl": true
+    }
+   ],
+   "text": "You reach for the lock. And something says, don't."
+  },
+  {
+   "shot": "lookup",
+   "start": 14.803,
+   "end": 16.22,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 14.823,
+     "hl": false
+    },
+    {
+     "w": "THEY",
+     "t": 15.048,
+     "hl": false
+    },
+    {
+     "w": "LOOK",
+     "t": 15.272,
+     "hl": true
+    },
+    {
+     "w": "UP",
+     "t": 15.496,
+     "hl": true
+    }
+   ],
+   "text": "Then they look up."
+  },
+  {
+   "shot": "eyes",
+   "start": 16.22,
+   "end": 18.577,
+   "words": [
+    {
+     "w": "THEIR",
+     "t": 16.24,
+     "hl": false
+    },
+    {
+     "w": "EYES",
+     "t": 16.645,
+     "hl": true
+    },
+    {
+     "w": "ARE",
+     "t": 16.988,
+     "hl": false
+    },
+    {
+     "w": "BLACK",
+     "t": 17.27,
+     "hl": true
+    },
+    {
+     "w": "ALL",
+     "t": 17.674,
+     "hl": true
+    },
+    {
+     "w": "OF",
+     "t": 17.956,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 18.177,
+     "hl": false
+    }
+   ],
+   "text": "Their eyes are black. All of it."
+  },
+  {
+   "shot": "cant",
+   "start": 18.577,
+   "end": 21.723,
+   "words": [
+    {
+     "w": "WE",
+     "t": 18.597,
+     "hl": false
+    },
+    {
+     "w": "CAN'T",
+     "t": 18.843,
+     "hl": true
+    },
+    {
+     "w": "COME",
+     "t": 19.225,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 19.606,
+     "hl": true
+    },
+    {
+     "w": "UNLESS",
+     "t": 19.852,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 20.37,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 20.684,
+     "hl": false
+    },
+    {
+     "w": "SO",
+     "t": 20.997,
+     "hl": false
+    }
+   ],
+   "text": "We can't come in. Unless you say so."
+  },
+  {
+   "shot": "letusin",
+   "start": 21.723,
+   "end": 23.113,
+   "words": [
+    {
+     "w": "LET",
+     "t": 21.743,
+     "hl": false
+    },
+    {
+     "w": "US",
+     "t": 22.012,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 22.222,
+     "hl": true
+    }
+   ],
+   "text": "Let us in."
+  },
+  {
+   "shot": "window",
+   "start": 23.113,
+   "end": 27.762,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 23.133,
+     "hl": false
+    },
+    {
+     "w": "DON'T",
+     "t": 23.401,
+     "hl": true
+    },
+    {
+     "w": "ANSWER",
+     "t": 23.727,
+     "hl": false
+    },
+    {
+     "w": "SO",
+     "t": 24.169,
+     "hl": false
+    },
+    {
+     "w": "THEY",
+     "t": 24.379,
+     "hl": false
+    },
+    {
+     "w": "TRY",
+     "t": 24.704,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 24.972,
+     "hl": false
+    },
+    {
+     "w": "WINDOW",
+     "t": 25.24,
+     "hl": true
+    }
+   ],
+   "text": "You don't answer. So they try the window."
+  }
+ ]
+}

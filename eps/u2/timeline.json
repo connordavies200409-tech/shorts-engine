@@ -1,0 +1,408 @@
+{
+ "duration": 25.245,
+ "lines": [
+  {
+   "shot": "dare",
+   "start": 0.0,
+   "end": 2.6,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 0.314,
+     "hl": false
+    },
+    {
+     "w": "SLEEPOVER",
+     "t": 0.48,
+     "hl": true
+    },
+    {
+     "w": "SOMEONE",
+     "t": 1.156,
+     "hl": false
+    },
+    {
+     "w": "DARES",
+     "t": 1.705,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 2.126,
+     "hl": true
+    }
+   ],
+   "text": "It's a sleepover. Someone dares you."
+  },
+  {
+   "shot": "bathroom",
+   "start": 2.6,
+   "end": 5.482,
+   "words": [
+    {
+     "w": "GO",
+     "t": 2.62,
+     "hl": false
+    },
+    {
+     "w": "INTO",
+     "t": 2.836,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 3.171,
+     "hl": false
+    },
+    {
+     "w": "BATHROOM",
+     "t": 3.446,
+     "hl": true
+    },
+    {
+     "w": "TURN",
+     "t": 4.021,
+     "hl": false
+    },
+    {
+     "w": "OFF",
+     "t": 4.356,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 4.631,
+     "hl": false
+    },
+    {
+     "w": "LIGHT",
+     "t": 4.907,
+     "hl": true
+    }
+   ],
+   "text": "Go into the bathroom. Turn off the light."
+  },
+  {
+   "shot": "candle",
+   "start": 5.482,
+   "end": 8.191,
+   "words": [
+    {
+     "w": "LIGHT",
+     "t": 5.502,
+     "hl": true
+    },
+    {
+     "w": "ONE",
+     "t": 5.914,
+     "hl": false
+    },
+    {
+     "w": "CANDLE",
+     "t": 6.201,
+     "hl": true
+    },
+    {
+     "w": "LOOK",
+     "t": 6.675,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 7.025,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.249,
+     "hl": false
+    },
+    {
+     "w": "MIRROR",
+     "t": 7.536,
+     "hl": true
+    }
+   ],
+   "text": "Light one candle. Look in the mirror."
+  },
+  {
+   "shot": "three",
+   "start": 8.191,
+   "end": 10.329,
+   "words": [
+    {
+     "w": "AND",
+     "t": 8.211,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 8.442,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 8.673,
+     "hl": false
+    },
+    {
+     "w": "NAME",
+     "t": 8.904,
+     "hl": true
+    },
+    {
+     "w": "THREE",
+     "t": 9.185,
+     "hl": true
+    },
+    {
+     "w": "TIMES",
+     "t": 9.517,
+     "hl": false
+    }
+   ],
+   "text": "And say her name three times."
+  },
+  {
+   "shot": "mary1",
+   "start": 10.329,
+   "end": 11.744,
+   "words": [
+    {
+     "w": "BLOODY",
+     "t": 10.349,
+     "hl": true
+    },
+    {
+     "w": "MARY",
+     "t": 10.76,
+     "hl": true
+    }
+   ],
+   "text": "Bloody Mary."
+  },
+  {
+   "shot": "mary2",
+   "start": 11.744,
+   "end": 13.259,
+   "words": [
+    {
+     "w": "BLOODY",
+     "t": 11.764,
+     "hl": true
+    },
+    {
+     "w": "MARY",
+     "t": 12.176,
+     "hl": true
+    }
+   ],
+   "text": "Bloody Mary."
+  },
+  {
+   "shot": "stop",
+   "start": 13.259,
+   "end": 15.939,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 13.279,
+     "hl": true
+    },
+    {
+     "w": "STOP",
+     "t": 13.559,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 13.899,
+     "hl": true
+    },
+    {
+     "w": "CAN'T",
+     "t": 14.179,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 14.519,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 14.799,
+     "hl": false
+    },
+    {
+     "w": "THIRD",
+     "t": 15.078,
+     "hl": true
+    },
+    {
+     "w": "ONE",
+     "t": 15.48,
+     "hl": false
+    }
+   ],
+   "text": "You stop. You can't say the third one."
+  },
+  {
+   "shot": "leave",
+   "start": 15.939,
+   "end": 17.295,
+   "words": [
+    {
+     "w": "SO",
+     "t": 15.959,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 16.133,
+     "hl": true
+    },
+    {
+     "w": "TURN",
+     "t": 16.354,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 16.624,
+     "hl": false
+    },
+    {
+     "w": "LEAVE",
+     "t": 16.797,
+     "hl": true
+    }
+   ],
+   "text": "So you turn to leave."
+  },
+  {
+   "shot": "doesnt",
+   "start": 17.295,
+   "end": 19.854,
+   "words": [
+    {
+     "w": "BUT",
+     "t": 17.315,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 17.572,
+     "hl": false
+    },
+    {
+     "w": "REFLECTION",
+     "t": 17.885,
+     "hl": true
+    },
+    {
+     "w": "DOESN'T",
+     "t": 18.535,
+     "hl": true
+    },
+    {
+     "w": "TURN",
+     "t": 18.96,
+     "hl": false
+    }
+   ],
+   "text": "But your reflection doesn't turn."
+  },
+  {
+   "shot": "closer",
+   "start": 19.854,
+   "end": 21.701,
+   "words": [
+    {
+     "w": "IT",
+     "t": 19.874,
+     "hl": false
+    },
+    {
+     "w": "LEANS",
+     "t": 20.055,
+     "hl": false
+    },
+    {
+     "w": "CLOSER",
+     "t": 20.389,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 20.773,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 20.955,
+     "hl": false
+    },
+    {
+     "w": "GLASS",
+     "t": 21.187,
+     "hl": true
+    }
+   ],
+   "text": "It leans closer to the glass."
+  },
+  {
+   "shot": "third",
+   "start": 21.701,
+   "end": 25.245,
+   "words": [
+    {
+     "w": "AND",
+     "t": 21.721,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 21.904,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 22.047,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 22.27,
+     "hl": false
+    },
+    {
+     "w": "THIRD",
+     "t": 22.453,
+     "hl": true
+    },
+    {
+     "w": "ONE",
+     "t": 22.716,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 22.899,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 23.082,
+     "hl": true
+    }
+   ],
+   "text": "And it says the third one for you."
+  }
+ ]
+}

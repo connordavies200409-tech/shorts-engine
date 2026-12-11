@@ -1,0 +1,490 @@
+{
+ "duration": 35.213,
+ "lines": [
+  {
+   "shot": "road",
+   "start": 0.0,
+   "end": 5.139,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "MIDNIGHT",
+     "t": 0.346,
+     "hl": true
+    },
+    {
+     "w": "IT'S",
+     "t": 1.028,
+     "hl": false
+    },
+    {
+     "w": "RAINING",
+     "t": 1.354,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 1.964,
+     "hl": false
+    },
+    {
+     "w": "DRIVING",
+     "t": 2.433,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 3.043,
+     "hl": true
+    },
+    {
+     "w": "DOWN",
+     "t": 3.441,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 3.838,
+     "hl": false
+    },
+    {
+     "w": "EMPTY",
+     "t": 4.093,
+     "hl": true
+    },
+    {
+     "w": "ROAD",
+     "t": 4.562,
+     "hl": false
+    }
+   ],
+   "text": "It's midnight. It's raining. You're driving home down an empty road."
+  },
+  {
+   "shot": "girl",
+   "start": 5.139,
+   "end": 9.572,
+   "words": [
+    {
+     "w": "THERE'S",
+     "t": 5.159,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 5.646,
+     "hl": false
+    },
+    {
+     "w": "GIRL",
+     "t": 5.812,
+     "hl": true
+    },
+    {
+     "w": "AT",
+     "t": 6.171,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.401,
+     "hl": false
+    },
+    {
+     "w": "ROADSIDE",
+     "t": 6.696,
+     "hl": false
+    },
+    {
+     "w": "WHITE",
+     "t": 7.31,
+     "hl": true
+    },
+    {
+     "w": "DRESS",
+     "t": 7.733,
+     "hl": false
+    },
+    {
+     "w": "SOAKED",
+     "t": 8.155,
+     "hl": true
+    },
+    {
+     "w": "THROUGH",
+     "t": 8.642,
+     "hl": false
+    }
+   ],
+   "text": "There's a girl at the roadside. White dress. Soaked through."
+  },
+  {
+   "shot": "gets_in",
+   "start": 9.572,
+   "end": 12.02,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 9.592,
+     "hl": false
+    },
+    {
+     "w": "PULL",
+     "t": 9.852,
+     "hl": false
+    },
+    {
+     "w": "OVER",
+     "t": 10.169,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 10.485,
+     "hl": false
+    },
+    {
+     "w": "GETS",
+     "t": 10.745,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 11.061,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 11.264,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 11.524,
+     "hl": true
+    }
+   ],
+   "text": "You pull over. She gets in the back."
+  },
+  {
+   "shot": "address",
+   "start": 12.02,
+   "end": 16.354,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 12.04,
+     "hl": false
+    },
+    {
+     "w": "GIVES",
+     "t": 12.32,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 12.722,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 13.002,
+     "hl": false
+    },
+    {
+     "w": "ADDRESS",
+     "t": 13.222,
+     "hl": true
+    },
+    {
+     "w": "THEN",
+     "t": 13.745,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 14.086,
+     "hl": false
+    },
+    {
+     "w": "DOESN'T",
+     "t": 14.366,
+     "hl": false
+    },
+    {
+     "w": "SAY",
+     "t": 14.829,
+     "hl": false
+    },
+    {
+     "w": "ANOTHER",
+     "t": 15.109,
+     "hl": false
+    },
+    {
+     "w": "WORD",
+     "t": 15.633,
+     "hl": true
+    }
+   ],
+   "text": "She gives you an address. Then she doesn't say another word."
+  },
+  {
+   "shot": "arrive",
+   "start": 16.354,
+   "end": 19.289,
+   "words": [
+    {
+     "w": "WHEN",
+     "t": 16.374,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 16.708,
+     "hl": false
+    },
+    {
+     "w": "PULL",
+     "t": 16.983,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 17.318,
+     "hl": false
+    },
+    {
+     "w": "OUTSIDE",
+     "t": 17.532,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 18.046,
+     "hl": false
+    },
+    {
+     "w": "TURN",
+     "t": 18.321,
+     "hl": false
+    },
+    {
+     "w": "AROUND",
+     "t": 18.655,
+     "hl": true
+    }
+   ],
+   "text": "When you pull up outside, you turn around."
+  },
+  {
+   "shot": "empty",
+   "start": 19.289,
+   "end": 21.284,
+   "words": [
+    {
+     "w": "THE",
+     "t": 19.309,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 19.556,
+     "hl": true
+    },
+    {
+     "w": "SEAT",
+     "t": 19.856,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 20.157,
+     "hl": false
+    },
+    {
+     "w": "EMPTY",
+     "t": 20.35,
+     "hl": true
+    }
+   ],
+   "text": "The back seat is empty."
+  },
+  {
+   "shot": "door",
+   "start": 21.284,
+   "end": 24.55,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 21.304,
+     "hl": false
+    },
+    {
+     "w": "KNOCK",
+     "t": 21.639,
+     "hl": false
+    },
+    {
+     "w": "ANYWAY",
+     "t": 22.118,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 22.67,
+     "hl": false
+    },
+    {
+     "w": "OLD",
+     "t": 22.932,
+     "hl": false
+    },
+    {
+     "w": "WOMAN",
+     "t": 23.266,
+     "hl": true
+    },
+    {
+     "w": "ANSWERS",
+     "t": 23.745,
+     "hl": false
+    }
+   ],
+   "text": "You knock anyway. An old woman answers."
+  },
+  {
+   "shot": "daughter",
+   "start": 24.55,
+   "end": 26.575,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 24.57,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 24.804,
+     "hl": false
+    },
+    {
+     "w": "THAT'S",
+     "t": 25.088,
+     "hl": false
+    },
+    {
+     "w": "MY",
+     "t": 25.424,
+     "hl": false
+    },
+    {
+     "w": "DAUGHTER",
+     "t": 25.607,
+     "hl": true
+    }
+   ],
+   "text": "She says, that's my daughter."
+  },
+  {
+   "shot": "died",
+   "start": 26.575,
+   "end": 30.507,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 26.595,
+     "hl": false
+    },
+    {
+     "w": "DIED",
+     "t": 26.896,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 27.263,
+     "hl": false
+    },
+    {
+     "w": "THAT",
+     "t": 27.499,
+     "hl": false
+    },
+    {
+     "w": "ROAD",
+     "t": 27.866,
+     "hl": false
+    },
+    {
+     "w": "THIRTY",
+     "t": 28.232,
+     "hl": true
+    },
+    {
+     "w": "YEARS",
+     "t": 28.73,
+     "hl": false
+    },
+    {
+     "w": "AGO",
+     "t": 29.163,
+     "hl": false
+    },
+    {
+     "w": "TONIGHT",
+     "t": 29.464,
+     "hl": true
+    }
+   ],
+   "text": "She died on that road. Thirty years ago tonight."
+  },
+  {
+   "shot": "every",
+   "start": 30.507,
+   "end": 35.213,
+   "words": [
+    {
+     "w": "AND",
+     "t": 30.527,
+     "hl": false
+    },
+    {
+     "w": "EVERY",
+     "t": 30.816,
+     "hl": false
+    },
+    {
+     "w": "YEAR",
+     "t": 31.229,
+     "hl": true
+    },
+    {
+     "w": "SOMEONE",
+     "t": 31.58,
+     "hl": false
+    },
+    {
+     "w": "BRINGS",
+     "t": 32.118,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 32.595,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 32.883,
+     "hl": true
+    }
+   ],
+   "text": "And every year, someone brings her home."
+  }
+ ]
+}

@@ -17,7 +17,8 @@ def open_page(p):
     pg = b.new_page(viewport={"width": 720, "height": 1280})
     pg.on("console", lambda m: print("console:", m.text) if m.type in ("error", "warning") else None)
     pg.on("pageerror", lambda e: print("pageerror:", e))
-    pg.goto(f"http://127.0.0.1:8765/index.html?ep={EP}&style={STYLE}")
+    page = "flat.html" if getattr(_S, "ENGINE", "") == "flat" else "index.html"   # ENGINE = "flat": the 2D shadow style
+    pg.goto(f"http://127.0.0.1:8765/{page}?ep={EP}&style={STYLE}")
     pg.wait_for_function("window.loaded === true", timeout=60000)
     pg.evaluate("tl => window.setTimeline(tl)", TL)
     pg.evaluate("window.ready()")
