@@ -1,0 +1,58 @@
+{
+ "duration": 3.239,
+ "lines": [
+  {
+   "shot": "street",
+   "start": 0.0,
+   "end": 3.239,
+   "words": [
+    {
+     "w": "RUN",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 0.251,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 0.482,
+     "hl": false
+    },
+    {
+     "w": "CAR",
+     "t": 0.713,
+     "hl": false
+    },
+    {
+     "w": "OR",
+     "t": 0.944,
+     "hl": false
+    },
+    {
+     "w": "HIDE",
+     "t": 1.125,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 1.406,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.587,
+     "hl": false
+    },
+    {
+     "w": "SHOP?",
+     "t": 1.818,
+     "hl": false
+    }
+   ],
+   "text": "Run for the car, or hide in the shop?"
+  }
+ ]
+}

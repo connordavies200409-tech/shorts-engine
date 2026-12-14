@@ -1,0 +1,457 @@
+{
+ "duration": 32.667,
+ "lines": [
+  {
+   "shot": "recap",
+   "start": 0.0,
+   "end": 2.907,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": true
+    },
+    {
+     "w": "SAID",
+     "t": 0.288,
+     "hl": false
+    },
+    {
+     "w": "STAY",
+     "t": 0.615,
+     "hl": true
+    },
+    {
+     "w": "WHERE",
+     "t": 0.942,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 1.327,
+     "hl": true
+    },
+    {
+     "w": "ARE",
+     "t": 1.595,
+     "hl": false
+    },
+    {
+     "w": "SO",
+     "t": 1.864,
+     "hl": false
+    },
+    {
+     "w": "WE",
+     "t": 2.074,
+     "hl": false
+    },
+    {
+     "w": "STAYED",
+     "t": 2.284,
+     "hl": true
+    }
+   ],
+   "text": "You said, stay where you are. So we stayed."
+  },
+  {
+   "shot": "quiet",
+   "start": 2.907,
+   "end": 4.719,
+   "words": [
+    {
+     "w": "FOR",
+     "t": 2.927,
+     "hl": false
+    },
+    {
+     "w": "TEN",
+     "t": 3.156,
+     "hl": true
+    },
+    {
+     "w": "MINUTES",
+     "t": 3.384,
+     "hl": false
+    },
+    {
+     "w": "NOTHING",
+     "t": 3.811,
+     "hl": true
+    }
+   ],
+   "text": "For ten minutes, nothing."
+  },
+  {
+   "shot": "steps",
+   "start": 4.719,
+   "end": 8.585,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 4.739,
+     "hl": false
+    },
+    {
+     "w": "FOOTSTEPS",
+     "t": 5.138,
+     "hl": true
+    },
+    {
+     "w": "COMING",
+     "t": 5.894,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 6.436,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.693,
+     "hl": false
+    },
+    {
+     "w": "STAIRS",
+     "t": 7.021,
+     "hl": true
+    },
+    {
+     "w": "SLOWLY",
+     "t": 7.563,
+     "hl": true
+    }
+   ],
+   "text": "Then footsteps. Coming up the stairs. Slowly."
+  },
+  {
+   "shot": "knock",
+   "start": 8.585,
+   "end": 11.391,
+   "words": [
+    {
+     "w": "SOMEONE",
+     "t": 8.605,
+     "hl": false
+    },
+    {
+     "w": "KNOCKS",
+     "t": 9.186,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 9.699,
+     "hl": false
+    },
+    {
+     "w": "DEAD",
+     "t": 10.01,
+     "hl": true
+    },
+    {
+     "w": "DON'T",
+     "t": 10.388,
+     "hl": false
+    },
+    {
+     "w": "KNOCK",
+     "t": 10.766,
+     "hl": true
+    }
+   ],
+   "text": "Someone knocks. The dead don't knock."
+  },
+  {
+   "shot": "voice",
+   "start": 11.391,
+   "end": 15.2,
+   "words": [
+    {
+     "w": "A",
+     "t": 11.411,
+     "hl": true
+    },
+    {
+     "w": "GIRL'S",
+     "t": 11.57,
+     "hl": true
+    },
+    {
+     "w": "VOICE",
+     "t": 11.975,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 12.379,
+     "hl": false
+    },
+    {
+     "w": "PLEASE",
+     "t": 12.723,
+     "hl": true
+    },
+    {
+     "w": "I",
+     "t": 13.188,
+     "hl": false
+    },
+    {
+     "w": "KNOW",
+     "t": 13.348,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 13.691,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 14.095,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 14.316,
+     "hl": true
+    }
+   ],
+   "text": "A girl's voice says, please. I know you're in there."
+  },
+  {
+   "shot": "outside",
+   "start": 15.2,
+   "end": 20.697,
+   "words": [
+    {
+     "w": "AND",
+     "t": 15.22,
+     "hl": false
+    },
+    {
+     "w": "OUTSIDE",
+     "t": 15.531,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 16.112,
+     "hl": false
+    },
+    {
+     "w": "STREET",
+     "t": 16.423,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 16.936,
+     "hl": false
+    },
+    {
+     "w": "FILLING",
+     "t": 17.179,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 17.76,
+     "hl": false
+    },
+    {
+     "w": "WHOEVER",
+     "t": 18.004,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 18.584,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 18.895,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 19.138,
+     "hl": false
+    },
+    {
+     "w": "LED",
+     "t": 19.449,
+     "hl": true
+    },
+    {
+     "w": "THEM",
+     "t": 19.76,
+     "hl": false
+    },
+    {
+     "w": "HERE",
+     "t": 20.138,
+     "hl": true
+    }
+   ],
+   "text": "And outside, the street is filling up. Whoever she is, she led them here."
+  },
+  {
+   "shot": "handle",
+   "start": 20.697,
+   "end": 23.012,
+   "words": [
+    {
+     "w": "THE",
+     "t": 20.716,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 20.958,
+     "hl": true
+    },
+    {
+     "w": "HANDLE",
+     "t": 21.252,
+     "hl": true
+    },
+    {
+     "w": "STARTS",
+     "t": 21.65,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 22.049,
+     "hl": false
+    },
+    {
+     "w": "TURN",
+     "t": 22.238,
+     "hl": true
+    }
+   ],
+   "text": "The door handle starts to turn."
+  },
+  {
+   "shot": "choice",
+   "start": 23.012,
+   "end": 28.445,
+   "words": [
+    {
+     "w": "SO",
+     "t": 23.032,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 23.283,
+     "hl": true
+    },
+    {
+     "w": "DECIDE",
+     "t": 23.604,
+     "hl": true
+    },
+    {
+     "w": "DOES",
+     "t": 24.134,
+     "hl": false
+    },
+    {
+     "w": "BRIAN",
+     "t": 24.525,
+     "hl": false
+    },
+    {
+     "w": "OPEN",
+     "t": 24.985,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 25.376,
+     "hl": false
+    },
+    {
+     "w": "DOOR?",
+     "t": 25.697,
+     "hl": true
+    },
+    {
+     "w": "OR",
+     "t": 26.088,
+     "hl": false
+    },
+    {
+     "w": "DO",
+     "t": 26.339,
+     "hl": false
+    },
+    {
+     "w": "WE",
+     "t": 26.59,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 26.842,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 27.093,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 27.414,
+     "hl": false
+    },
+    {
+     "w": "WINDOW?",
+     "t": 27.735,
+     "hl": true
+    }
+   ],
+   "text": "So you decide. Does Brian open the door? Or do we go out the window?"
+  },
+  {
+   "shot": "comment",
+   "start": 28.445,
+   "end": 32.667,
+   "words": [
+    {
+     "w": "COMMENT",
+     "t": 28.465,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 29.068,
+     "hl": true
+    },
+    {
+     "w": "OR",
+     "t": 29.25,
+     "hl": false
+    },
+    {
+     "w": "B",
+     "t": 29.502,
+     "hl": true
+    },
+    {
+     "w": "QUICKLY",
+     "t": 29.684,
+     "hl": true
+    }
+   ],
+   "text": "Comment A or B. Quickly."
+  }
+ ]
+}

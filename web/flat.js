@@ -261,6 +261,6 @@ window.frame = (t, quality = 0.92) => {
   const f = Math.floor(t * 24); for (let i = 0; i < 180; i++) { ctx.fillStyle = hash(i + f) > 0.5 ? 'rgba(255,255,255,0.045)' : 'rgba(0,0,0,0.07)'; ctx.fillRect(hash(i * 3.1 + f) * W, hash(i * 7.7 + f * 1.3) * H, 3, 3); }
   if (res.fade) fade(ctx, res.fade);
   if (res.after) res.after(ctx);
-  drawCaption(t, RED.has(L.shot));
+  if (!window.NO_CAPTIONS) drawCaption(t, RED.has(L.shot));
   return out.toDataURL('image/jpeg', quality);
 };

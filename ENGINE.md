@@ -56,3 +56,19 @@ lines red). A script opts in with `ENGINE = "flat"`; its scenes live in `web/epi
 `SHOTS` (each `shot(ctx, lt, d, t)` draws the whole frame with the `flat.js` kit) and `RED` (shot names whose
 captions are red). Everything else (tts.py, mix.py, build.sh, sheet.py) is shared. A 30 s episode renders in ~25 s.
 Finished videos go to `shorts-media/horror/legend_*.mp4`. Aim for 20-40 s, narrator `af_nicole` at SPEED 1.2.
+
+## "Dead Air" zombie series (z1, z2a, z2b, ...): the comments decide
+Found-footage zombie-apocalypse serial for the horror channel. Every episode ends on an A/B vote ("comment A or B");
+the next episode is the branch the comments picked, so **each follow-up is made twice** (`z2a` = they chose A,
+`z2b` = they chose B) and only the winning one gets posted. Scripts set `STYLE = "vhs"` (camcorder post-pass in
+`engine.js`: colour bleed, scanlines, noise, REC + `window.VHS_STAMP` timestamp). Other new styles: `noir` (ink + halftone).
+- `web/episodes/zkit.js`: the street (`street()`, `horde()`), the house (`bedroom()`, `stairs()`, `kitchen()`), the cast
+  (`brian`, `maya`, 18 zombies via Character `skin:`), `hcam()` hand-held camera with the camcorder spotlight,
+  and the overlays `choice(A, B, head, tA, tB)`, `chose(letter, text)`, `title()`, `header()`. Captions sit at y=880 and
+  move to 770 (`capsUp()`) while the vote boxes are on screen.
+- Story so far (the narrator is the unseen person filming; Brian is on camera): day 12, six days in the bedroom, food gone,
+  a noise downstairs. Ep 1 vote: A go downstairs / B stay. **2A**: they find Maya raiding the kitchen, she hides her arm,
+  the horde followed her; vote: let her stay / send her back out. **2B**: footsteps, a knock, a girl's voice at the
+  bedroom door, horde outside; vote: open the door / out the window. Original story: no Walking Dead names or branding.
+- 30-35 s each, narrator `af_nicole` SPEED 1.2, `AMBIENCE` drone. A vhs episode takes ~8 min to render; `build.sh`
+  re-encodes noisy output to ~6 Mbps (about 25 MB). Finished videos go to `shorts-media/horror/zombie_*.mp4`.

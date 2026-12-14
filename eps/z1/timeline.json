@@ -1,0 +1,452 @@
+{
+ "duration": 33.441,
+ "lines": [
+  {
+   "shot": "intro",
+   "start": 0.0,
+   "end": 3.822,
+   "words": [
+    {
+     "w": "DAY",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "TWELVE",
+     "t": 0.376,
+     "hl": true
+    },
+    {
+     "w": "I'M",
+     "t": 0.964,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 1.243,
+     "hl": true
+    },
+    {
+     "w": "FILMING",
+     "t": 1.754,
+     "hl": true
+    },
+    {
+     "w": "THIS",
+     "t": 2.419,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 2.853,
+     "hl": false
+    },
+    {
+     "w": "BRIAN",
+     "t": 3.131,
+     "hl": true
+    }
+   ],
+   "text": "Day twelve. I'm still filming. This is Brian."
+  },
+  {
+   "shot": "food",
+   "start": 3.822,
+   "end": 9.253,
+   "words": [
+    {
+     "w": "WE'VE",
+     "t": 3.842,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 4.265,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 4.689,
+     "hl": false
+    },
+    {
+     "w": "THIS",
+     "t": 4.961,
+     "hl": false
+    },
+    {
+     "w": "BEDROOM",
+     "t": 5.384,
+     "hl": false
+    },
+    {
+     "w": "SIX",
+     "t": 6.034,
+     "hl": true
+    },
+    {
+     "w": "DAYS",
+     "t": 6.382,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.805,
+     "hl": false
+    },
+    {
+     "w": "FOOD",
+     "t": 7.153,
+     "hl": true
+    },
+    {
+     "w": "RAN",
+     "t": 7.576,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 7.924,
+     "hl": false
+    },
+    {
+     "w": "YESTERDAY",
+     "t": 8.272,
+     "hl": true
+    }
+   ],
+   "text": "We've been in this bedroom six days. The food ran out yesterday."
+  },
+  {
+   "shot": "window",
+   "start": 9.253,
+   "end": 10.909,
+   "words": [
+    {
+     "w": "AND",
+     "t": 9.273,
+     "hl": false
+    },
+    {
+     "w": "THEY'RE",
+     "t": 9.45,
+     "hl": false
+    },
+    {
+     "w": "STILL",
+     "t": 9.743,
+     "hl": true
+    },
+    {
+     "w": "OUT",
+     "t": 9.997,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 10.174,
+     "hl": true
+    }
+   ],
+   "text": "And they're still out there."
+  },
+  {
+   "shot": "noise",
+   "start": 10.909,
+   "end": 15.123,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 10.929,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 11.33,
+     "hl": false
+    },
+    {
+     "w": "HOUR",
+     "t": 11.588,
+     "hl": false
+    },
+    {
+     "w": "AGO",
+     "t": 11.99,
+     "hl": false
+    },
+    {
+     "w": "WE",
+     "t": 12.32,
+     "hl": false
+    },
+    {
+     "w": "HEARD",
+     "t": 12.578,
+     "hl": false
+    },
+    {
+     "w": "SOMETHING",
+     "t": 13.051,
+     "hl": true
+    },
+    {
+     "w": "DOWNSTAIRS",
+     "t": 13.812,
+     "hl": true
+    }
+   ],
+   "text": "Then, an hour ago, we heard something. Downstairs."
+  },
+  {
+   "shot": "not_them",
+   "start": 15.123,
+   "end": 18.153,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 15.143,
+     "hl": false
+    },
+    {
+     "w": "NOT",
+     "t": 15.452,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 15.76,
+     "hl": true
+    },
+    {
+     "w": "THEY",
+     "t": 16.136,
+     "hl": false
+    },
+    {
+     "w": "DON'T",
+     "t": 16.511,
+     "hl": false
+    },
+    {
+     "w": "OPEN",
+     "t": 16.887,
+     "hl": false
+    },
+    {
+     "w": "CUPBOARDS",
+     "t": 17.262,
+     "hl": true
+    }
+   ],
+   "text": "It's not them. They don't open cupboards."
+  },
+  {
+   "shot": "landing",
+   "start": 18.153,
+   "end": 20.552,
+   "words": [
+    {
+     "w": "BRIAN",
+     "t": 18.173,
+     "hl": true
+    },
+    {
+     "w": "WANTS",
+     "t": 18.574,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 18.975,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 19.193,
+     "hl": false
+    },
+    {
+     "w": "DOWN",
+     "t": 19.412,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 19.752,
+     "hl": false
+    },
+    {
+     "w": "LOOK",
+     "t": 20.032,
+     "hl": true
+    }
+   ],
+   "text": "Brian wants to go down and look."
+  },
+  {
+   "shot": "me",
+   "start": 20.552,
+   "end": 23.177,
+   "words": [
+    {
+     "w": "I",
+     "t": 20.572,
+     "hl": false
+    },
+    {
+     "w": "THINK",
+     "t": 20.729,
+     "hl": false
+    },
+    {
+     "w": "WE",
+     "t": 21.127,
+     "hl": false
+    },
+    {
+     "w": "STAY",
+     "t": 21.344,
+     "hl": true
+    },
+    {
+     "w": "QUIET",
+     "t": 21.683,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 22.081,
+     "hl": false
+    },
+    {
+     "w": "WAIT",
+     "t": 22.359,
+     "hl": true
+    }
+   ],
+   "text": "I think we stay quiet, and wait."
+  },
+  {
+   "shot": "choice",
+   "start": 23.177,
+   "end": 28.326,
+   "words": [
+    {
+     "w": "SO",
+     "t": 23.197,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 23.458,
+     "hl": true
+    },
+    {
+     "w": "DECIDE",
+     "t": 23.792,
+     "hl": true
+    },
+    {
+     "w": "SHOULD",
+     "t": 24.343,
+     "hl": false
+    },
+    {
+     "w": "BRIAN",
+     "t": 24.895,
+     "hl": true
+    },
+    {
+     "w": "GO",
+     "t": 25.374,
+     "hl": false
+    },
+    {
+     "w": "DOWNSTAIRS?",
+     "t": 25.635,
+     "hl": true
+    },
+    {
+     "w": "OR",
+     "t": 26.477,
+     "hl": false
+    },
+    {
+     "w": "STAY",
+     "t": 26.738,
+     "hl": true
+    },
+    {
+     "w": "WHERE",
+     "t": 27.145,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 27.624,
+     "hl": false
+    },
+    {
+     "w": "IS?",
+     "t": 27.885,
+     "hl": false
+    }
+   ],
+   "text": "So you decide. Should Brian go downstairs? Or stay where he is?"
+  },
+  {
+   "shot": "comment",
+   "start": 28.326,
+   "end": 33.441,
+   "words": [
+    {
+     "w": "COMMENT",
+     "t": 28.346,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 28.91,
+     "hl": true
+    },
+    {
+     "w": "OR",
+     "t": 29.081,
+     "hl": false
+    },
+    {
+     "w": "B",
+     "t": 29.317,
+     "hl": true
+    },
+    {
+     "w": "WE'LL",
+     "t": 29.487,
+     "hl": false
+    },
+    {
+     "w": "DO",
+     "t": 29.854,
+     "hl": false
+    },
+    {
+     "w": "WHAT",
+     "t": 30.09,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 30.458,
+     "hl": true
+    },
+    {
+     "w": "SAY",
+     "t": 30.759,
+     "hl": false
+    }
+   ],
+   "text": "Comment A or B. We'll do what you say."
+  }
+ ]
+}

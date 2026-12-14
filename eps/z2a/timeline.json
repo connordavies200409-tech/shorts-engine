@@ -1,0 +1,472 @@
+{
+ "duration": 34.551,
+ "lines": [
+  {
+   "shot": "recap",
+   "start": 0.0,
+   "end": 2.987,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": true
+    },
+    {
+     "w": "SAID",
+     "t": 0.331,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 0.71,
+     "hl": false
+    },
+    {
+     "w": "DOWNSTAIRS",
+     "t": 0.953,
+     "hl": true
+    },
+    {
+     "w": "SO",
+     "t": 1.738,
+     "hl": false
+    },
+    {
+     "w": "WE'RE",
+     "t": 1.982,
+     "hl": false
+    },
+    {
+     "w": "GOING",
+     "t": 2.36,
+     "hl": true
+    }
+   ],
+   "text": "You said, go downstairs. So we're going."
+  },
+  {
+   "shot": "stairs",
+   "start": 2.987,
+   "end": 6.105,
+   "words": [
+    {
+     "w": "EVERY",
+     "t": 3.007,
+     "hl": false
+    },
+    {
+     "w": "STEP",
+     "t": 3.506,
+     "hl": false
+    },
+    {
+     "w": "CREAKS",
+     "t": 3.929,
+     "hl": true
+    },
+    {
+     "w": "BRIAN",
+     "t": 4.504,
+     "hl": true
+    },
+    {
+     "w": "GOES",
+     "t": 5.003,
+     "hl": false
+    },
+    {
+     "w": "FIRST",
+     "t": 5.426,
+     "hl": true
+    }
+   ],
+   "text": "Every step creaks. Brian goes first."
+  },
+  {
+   "shot": "kitchen",
+   "start": 6.105,
+   "end": 10.413,
+   "words": [
+    {
+     "w": "THE",
+     "t": 6.125,
+     "hl": false
+    },
+    {
+     "w": "KITCHEN",
+     "t": 6.43,
+     "hl": true
+    },
+    {
+     "w": "DOOR",
+     "t": 7.001,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 7.372,
+     "hl": false
+    },
+    {
+     "w": "OPEN",
+     "t": 7.611,
+     "hl": true
+    },
+    {
+     "w": "SOMETHING'S",
+     "t": 7.983,
+     "hl": false
+    },
+    {
+     "w": "MOVING",
+     "t": 8.752,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 9.256,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 9.495,
+     "hl": false
+    }
+   ],
+   "text": "The kitchen door is open. Something's moving in there."
+  },
+  {
+   "shot": "girl",
+   "start": 10.413,
+   "end": 13.815,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 10.433,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 10.729,
+     "hl": true
+    },
+    {
+     "w": "GIRL",
+     "t": 10.896,
+     "hl": true
+    },
+    {
+     "w": "ALIVE",
+     "t": 11.256,
+     "hl": true
+    },
+    {
+     "w": "GOING",
+     "t": 11.68,
+     "hl": true
+    },
+    {
+     "w": "THROUGH",
+     "t": 12.105,
+     "hl": false
+    },
+    {
+     "w": "OUR",
+     "t": 12.658,
+     "hl": false
+    },
+    {
+     "w": "CUPBOARDS",
+     "t": 12.954,
+     "hl": true
+    }
+   ],
+   "text": "It's a girl. Alive. Going through our cupboards."
+  },
+  {
+   "shot": "name",
+   "start": 13.815,
+   "end": 17.332,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 13.835,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 14.129,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 14.486,
+     "hl": false
+    },
+    {
+     "w": "NAME",
+     "t": 14.78,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 15.137,
+     "hl": false
+    },
+    {
+     "w": "MAYA",
+     "t": 15.366,
+     "hl": true
+    },
+    {
+     "w": "SHE",
+     "t": 15.724,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 16.017,
+     "hl": false
+    },
+    {
+     "w": "SHE'S",
+     "t": 16.374,
+     "hl": false
+    },
+    {
+     "w": "ALONE",
+     "t": 16.731,
+     "hl": true
+    }
+   ],
+   "text": "She says her name is Maya. She says she's alone."
+  },
+  {
+   "shot": "sleeve",
+   "start": 17.332,
+   "end": 20.662,
+   "words": [
+    {
+     "w": "BUT",
+     "t": 17.352,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 17.581,
+     "hl": false
+    },
+    {
+     "w": "KEEPS",
+     "t": 17.809,
+     "hl": false
+    },
+    {
+     "w": "PULLING",
+     "t": 18.137,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 18.564,
+     "hl": false
+    },
+    {
+     "w": "SLEEVE",
+     "t": 18.792,
+     "hl": true
+    },
+    {
+     "w": "DOWN",
+     "t": 19.17,
+     "hl": false
+    },
+    {
+     "w": "OVER",
+     "t": 19.448,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 19.726,
+     "hl": false
+    },
+    {
+     "w": "ARM",
+     "t": 19.954,
+     "hl": true
+    }
+   ],
+   "text": "But she keeps pulling her sleeve down over her arm."
+  },
+  {
+   "shot": "outside",
+   "start": 20.662,
+   "end": 25.348,
+   "words": [
+    {
+     "w": "AND",
+     "t": 20.682,
+     "hl": false
+    },
+    {
+     "w": "OUTSIDE",
+     "t": 20.995,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 21.579,
+     "hl": false
+    },
+    {
+     "w": "STREET",
+     "t": 21.892,
+     "hl": true
+    },
+    {
+     "w": "IS",
+     "t": 22.408,
+     "hl": false
+    },
+    {
+     "w": "FILLING",
+     "t": 22.653,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 23.237,
+     "hl": false
+    },
+    {
+     "w": "SHE",
+     "t": 23.481,
+     "hl": false
+    },
+    {
+     "w": "LED",
+     "t": 23.794,
+     "hl": true
+    },
+    {
+     "w": "THEM",
+     "t": 24.107,
+     "hl": false
+    },
+    {
+     "w": "HERE",
+     "t": 24.487,
+     "hl": true
+    }
+   ],
+   "text": "And outside, the street is filling up. She led them here."
+  },
+  {
+   "shot": "choice",
+   "start": 25.348,
+   "end": 30.329,
+   "words": [
+    {
+     "w": "SO",
+     "t": 25.368,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 25.625,
+     "hl": true
+    },
+    {
+     "w": "DECIDE",
+     "t": 25.954,
+     "hl": true
+    },
+    {
+     "w": "DOES",
+     "t": 26.499,
+     "hl": false
+    },
+    {
+     "w": "BRIAN",
+     "t": 26.899,
+     "hl": true
+    },
+    {
+     "w": "LET",
+     "t": 27.372,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 27.701,
+     "hl": false
+    },
+    {
+     "w": "STAY?",
+     "t": 28.03,
+     "hl": true
+    },
+    {
+     "w": "OR",
+     "t": 28.431,
+     "hl": false
+    },
+    {
+     "w": "SEND",
+     "t": 28.689,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 29.09,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 29.419,
+     "hl": false
+    },
+    {
+     "w": "OUT?",
+     "t": 29.82,
+     "hl": true
+    }
+   ],
+   "text": "So you decide. Does Brian let her stay? Or send her back out?"
+  },
+  {
+   "shot": "comment",
+   "start": 30.329,
+   "end": 34.551,
+   "words": [
+    {
+     "w": "COMMENT",
+     "t": 30.349,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 30.952,
+     "hl": true
+    },
+    {
+     "w": "OR",
+     "t": 31.134,
+     "hl": false
+    },
+    {
+     "w": "B",
+     "t": 31.386,
+     "hl": true
+    },
+    {
+     "w": "QUICKLY",
+     "t": 31.568,
+     "hl": true
+    }
+   ],
+   "text": "Comment A or B. Quickly."
+  }
+ ]
+}

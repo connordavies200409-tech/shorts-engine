@@ -3,8 +3,10 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { OutlineEffect } from 'three/addons/effects/OutlineEffect.js';
 
-// Art style: 'toy' (default), 'toon' (cel shading + ink outlines), 'clay' (stop-motion plasticine), 'retro' (low-res, dithered)
+// Art style: 'toy' (default), 'toon' (cel shading + ink outlines), 'clay' (stop-motion plasticine), 'retro' (low-res, dithered),
+// 'noir' (black-and-white comic ink with halftone and a red spot colour), 'vhs' (found-footage camcorder)
 const STYLE = new URLSearchParams(location.search).get('style') || 'toy';
+const TOON = STYLE === 'toon' || STYLE === 'noir';
 
 const W = 720, H = 1280;
 const out = document.getElementById('out');
@@ -63,7 +65,7 @@ const clayBump = (() => {
   const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, 1); return t;
 })();
 function makeMat(color, opts) {
-  if (STYLE === 'toon') {
+  if (TOON) {
     const o = { color, gradientMap: toonRamp };
     for (const k of ['emissive', 'emissiveIntensity', 'transparent', 'opacity', 'side', 'map']) if (opts[k] !== undefined) o[k] = opts[k];
     const m = new THREE.MeshToonMaterial(o);
@@ -105,10 +107,12 @@ function onSphere(parent, r, az, el) {
 }
 
 // ---------- Character ----------
-const SKIN = '#f1c9a0';
+const SKIN_DEFAULT = '#f1c9a0';
+const SKIN = SKIN_DEFAULT;
 class Character {
   constructor(o) {
     this.o = o;
+    const SKIN = o.skin || SKIN_DEFAULT;      // o.skin: e.g. grey-green for the undead
     this.root = group(scene);
     this.body = group(this.root, [0, 5.55, 0]); // pelvis-ish origin: head centre at y=0 of body
     const B = this.body;
@@ -126,7 +130,7 @@ class Character {
     mesh(sph(0.22), SKIN, H_, [1.0, -0.05, 0], [0.6, 1, 0.8]);
     mesh(sph(0.22), SKIN, H_, [-1.0, -0.05, 0], [0.6, 1, 0.8]);
     // nose
-    mesh(sph(0.22), '#efb991', H_, [0, -0.12, 0.98]);
+    mesh(sph(0.22), o.nose || '#efb991', H_, [0, -0.12, 0.98]);
     // eyes
     this.eyes = [];
     for (const s of [-1, 1]) {
@@ -734,7 +738,7 @@ function drawCaption(word, age, hl) {
   outlinedText(word, W / 2, th.capY || 735, size, hl ? (th.hl || '#ffe94a') : '#ffffff', { scale: s, sw: size * 0.22 });
 }
 
-const outline = STYLE === 'toon' ? new OutlineEffect(renderer, { defaultThickness: 0.009, defaultColor: [0.06, 0.05, 0.08], defaultAlpha: 1 }) : null;
+const outline = TOON ? new OutlineEffect(renderer, { defaultThickness: 0.009, defaultColor: [0.06, 0.05, 0.08], defaultAlpha: 1 }) : null;
 // retro: read back the low-res frame, quantise to 5 bits/channel with ordered dither, scale up with hard pixels
 const lowC = document.createElement('canvas'); lowC.width = RW; lowC.height = RH; const lowX = lowC.getContext('2d', { willReadFrequently: true });
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
@@ -747,6 +751,41 @@ function drawRetro() {
   }
   lowX.putImageData(im, 0, 0);
   ctx.imageSmoothingEnabled = false; ctx.drawImage(lowC, 0, 0, W, H); ctx.imageSmoothingEnabled = true;
+}
+// noir: collapse the frame to ink / halftone / paper, keeping strong reds as a spot colour
+function inkPass() {
+  const im = ctx.getImageData(0, 0, W, H), a = im.data, k = Math.PI / 5.5;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const i = (y * W + x) * 4, r = a[i], g = a[i + 1], b = a[i + 2];
+    const l = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+    if (r > 95 && r > g * 1.9 && r > b * 1.7) { const d = l < 0.16 ? 0.6 : 1; a[i] = 178 * d; a[i + 1] = 28 * d; a[i + 2] = 36 * d; continue; }
+    const pat = 0.5 + 0.5 * Math.cos((x + y) * k) * Math.cos((x - y) * k);
+    if (l + (pat - 0.5) * 0.42 < 0.3) { a[i] = 13; a[i + 1] = 13; a[i + 2] = 16; } else { a[i] = 236; a[i + 1] = 231; a[i + 2] = 218; }
+  }
+  ctx.putImageData(im, 0, 0);
+  ctx.strokeStyle = '#ece7da'; ctx.lineWidth = 26; ctx.strokeRect(0, 0, W, H); ctx.strokeStyle = '#0d0d10'; ctx.lineWidth = 6; ctx.strokeRect(16, 16, W - 32, H - 32);
+}
+// vhs: washed-out camcorder tape with colour bleed, scanlines, noise and an on-screen display
+function vhsPass(t) {
+  const im = ctx.getImageData(0, 0, W, H), a = im.data, src = new Uint8ClampedArray(a), f = Math.floor(t * 30);
+  const band = (f * 37) % (H + 400) - 200;
+  for (let y = 0; y < H; y++) {
+    const tear = Math.abs(y - band) < 14 ? Math.round(10 * Math.sin(y * 0.9 + f)) : 0, sl = y % 3 === 0 ? 0.82 : 1;
+    for (let x = 0; x < W; x++) {
+      const i = (y * W + x) * 4, xr = Math.min(W - 1, Math.max(0, x - 4 + tear)), xb = Math.min(W - 1, Math.max(0, x + 4 + tear)), xg = Math.min(W - 1, Math.max(0, x + tear));
+      const r = src[(y * W + xr) * 4], g = src[(y * W + xg) * 4 + 1], b = src[(y * W + xb) * 4 + 2], l = 0.299 * r + 0.587 * g + 0.114 * b;
+      const n = (hash(x * 0.37 + y * 1.71 + f * 3.3) - 0.5) * 34;
+      a[i] = ((r * 0.55 + l * 0.45) * 1.02 + 10 + n) * sl; a[i + 1] = ((g * 0.55 + l * 0.45) * 1.06 + 14 + n) * sl; a[i + 2] = ((b * 0.55 + l * 0.45) * 0.96 + 12 + n) * sl;
+    }
+  }
+  ctx.putImageData(im, 0, 0);
+  const g = ctx.createRadialGradient(W / 2, H / 2, 300, W / 2, H / 2, 820); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.7)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.font = FONT(30, 800); ctx.textBaseline = 'middle'; ctx.fillStyle = 'rgba(255,255,255,0.92)'; ctx.textAlign = 'left';
+  if (Math.floor(t * 2) % 2 === 0) { ctx.fillStyle = '#ff2a2a'; ctx.beginPath(); ctx.arc(64, 290, 12, 0, 7); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,0.92)'; }
+  ctx.fillText('REC', 88, 292);
+  ctx.textAlign = 'right'; ctx.fillText((window.VHS_STAMP || 'DAY 12') + '   02:4' + (Math.floor(t) % 10) + ' AM', W - 110, 292);
+  ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.lineWidth = 4;
+  for (const [x, y, dx, dy] of [[36, 236, 1, 1], [W - 36, 236, -1, 1], [36, 1080, 1, -1], [W - 36, 1080, -1, -1]]) { ctx.beginPath(); ctx.moveTo(x + dx * 44, y); ctx.lineTo(x, y); ctx.lineTo(x, y + dy * 44); ctx.stroke(); }
 }
 let SHOTS = {};
 function setShots(s) { SHOTS = s; }
@@ -772,8 +811,9 @@ window.frame = (t, quality = 0.92) => {
   const res = fn(st, d) || {};
   if (res.shake) { camera.position.x += res.shake; }
   if (STYLE === 'clay') { const k = Math.floor(t * 6); clayBump.offset.set(hash(k) * 0.3, hash(k + 9) * 0.3); }
-  if (STYLE === 'toon') { renderer.toneMappingExposure *= 1.3; outline.render(scene, camera); } else renderer.render(scene, camera);
+  if (TOON) { renderer.toneMappingExposure *= 1.3; outline.render(scene, camera); } else renderer.render(scene, camera);
   if (STYLE === 'retro') drawRetro(); else ctx.drawImage(renderer.domElement, 0, 0, W, H);
+  if (STYLE === 'noir') inkPass(); else if (STYLE === 'vhs') vhsPass(t);
   if (STYLE === 'clay') { const g = ctx.createRadialGradient(W / 2, H / 2, 420, W / 2, H / 2, 860); g.addColorStop(0, 'rgba(40,20,0,0)'); g.addColorStop(1, 'rgba(40,20,0,0.38)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
   drawOverlays(res.overlays || [], lt, t);
   // caption: current word
