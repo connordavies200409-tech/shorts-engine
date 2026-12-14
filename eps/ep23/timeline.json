@@ -1,0 +1,435 @@
+{
+ "duration": 23.399,
+ "lines": [
+  {
+   "shot": "open",
+   "start": 0.0,
+   "end": 2.813,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.336,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.748,
+     "hl": true
+    },
+    {
+     "w": "SO",
+     "t": 1.112,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 1.284,
+     "hl": false
+    },
+    {
+     "w": "OPEN",
+     "t": 1.505,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 1.773,
+     "hl": false
+    },
+    {
+     "w": "TAKEAWAY",
+     "t": 1.993,
+     "hl": true
+    },
+    {
+     "w": "APP",
+     "t": 2.453,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, so you open the takeaway app."
+  },
+  {
+   "shot": "scroll",
+   "start": 2.813,
+   "end": 4.389,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 2.833,
+     "hl": false
+    },
+    {
+     "w": "SCROLL",
+     "t": 3.03,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 3.357,
+     "hl": false
+    },
+    {
+     "w": "TWENTY",
+     "t": 3.554,
+     "hl": true
+    },
+    {
+     "w": "MINUTES",
+     "t": 3.88,
+     "hl": true
+    }
+   ],
+   "text": "You scroll for twenty minutes."
+  },
+  {
+   "shot": "hour",
+   "start": 4.389,
+   "end": 5.409,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 4.409,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 4.735,
+     "hl": false
+    },
+    {
+     "w": "HOUR",
+     "t": 4.944,
+     "hl": true
+    }
+   ],
+   "text": "Then an hour."
+  },
+  {
+   "shot": "closed",
+   "start": 5.409,
+   "end": 7.392,
+   "words": [
+    {
+     "w": "EVERY",
+     "t": 5.429,
+     "hl": true
+    },
+    {
+     "w": "RESTAURANT",
+     "t": 5.733,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 6.267,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.433,
+     "hl": false
+    },
+    {
+     "w": "CITY",
+     "t": 6.644,
+     "hl": false
+    },
+    {
+     "w": "CLOSES",
+     "t": 6.902,
+     "hl": true
+    }
+   ],
+   "text": "Every restaurant in the city closes."
+  },
+  {
+   "shot": "fridge",
+   "start": 7.392,
+   "end": 9.057,
+   "words": [
+    {
+     "w": "THE",
+     "t": 7.412,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 7.606,
+     "hl": true
+    },
+    {
+     "w": "OFFERS",
+     "t": 7.928,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 8.249,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 8.444,
+     "hl": false
+    },
+    {
+     "w": "YOGHURT",
+     "t": 8.553,
+     "hl": true
+    }
+   ],
+   "text": "The fridge offers you a yoghurt."
+  },
+  {
+   "shot": "animal",
+   "start": 9.057,
+   "end": 11.21,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 9.077,
+     "hl": false
+    },
+    {
+     "w": "TELL",
+     "t": 9.296,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 9.563,
+     "hl": false
+    },
+    {
+     "w": "I'M",
+     "t": 9.783,
+     "hl": false
+    },
+    {
+     "w": "NOT",
+     "t": 9.954,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 10.173,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 10.297,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "ANIMAL",
+     "t": 10.707,
+     "hl": true
+    }
+   ],
+   "text": "You tell him, I'm not a F*CK animal."
+  },
+  {
+   "shot": "kebab",
+   "start": 11.21,
+   "end": 13.526,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 11.23,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 11.569,
+     "hl": false
+    },
+    {
+     "w": "PLACE",
+     "t": 11.847,
+     "hl": false
+    },
+    {
+     "w": "OPENS",
+     "t": 12.247,
+     "hl": false
+    },
+    {
+     "w": "KEBAB",
+     "t": 12.647,
+     "hl": true
+    },
+    {
+     "w": "KING",
+     "t": 13.047,
+     "hl": true
+    }
+   ],
+   "text": "Then one place opens. Kebab King."
+  },
+  {
+   "shot": "order",
+   "start": 13.526,
+   "end": 15.082,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 13.546,
+     "hl": false
+    },
+    {
+     "w": "ORDER",
+     "t": 13.767,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 14.085,
+     "hl": false
+    },
+    {
+     "w": "ENTIRE",
+     "t": 14.307,
+     "hl": true
+    },
+    {
+     "w": "MENU",
+     "t": 14.673,
+     "hl": true
+    }
+   ],
+   "text": "You order the entire menu."
+  },
+  {
+   "shot": "knock",
+   "start": 15.082,
+   "end": 17.681,
+   "words": [
+    {
+     "w": "FORTY",
+     "t": 15.102,
+     "hl": true
+    },
+    {
+     "w": "MINUTES",
+     "t": 15.409,
+     "hl": true
+    },
+    {
+     "w": "LATER",
+     "t": 15.81,
+     "hl": false
+    },
+    {
+     "w": "THERE'S",
+     "t": 16.117,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 16.471,
+     "hl": false
+    },
+    {
+     "w": "KNOCK",
+     "t": 16.592,
+     "hl": true
+    },
+    {
+     "w": "AT",
+     "t": 16.899,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 17.066,
+     "hl": false
+    },
+    {
+     "w": "DOOR",
+     "t": 17.281,
+     "hl": true
+    }
+   ],
+   "text": "Forty minutes later, there's a knock at the door."
+  },
+  {
+   "shot": "gary",
+   "start": 17.681,
+   "end": 19.897,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 17.701,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 17.949,
+     "hl": true
+    },
+    {
+     "w": "HE'S",
+     "t": 18.25,
+     "hl": false
+    },
+    {
+     "w": "DRIVING",
+     "t": 18.498,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 18.961,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 19.208,
+     "hl": false
+    },
+    {
+     "w": "NOW",
+     "t": 19.51,
+     "hl": false
+    }
+   ],
+   "text": "It's Gary. He's driving for them now."
+  },
+  {
+   "shot": "fee",
+   "start": 19.897,
+   "end": 23.399,
+   "words": [
+    {
+     "w": "DELIVERY",
+     "t": 19.917,
+     "hl": true
+    },
+    {
+     "w": "FEE",
+     "t": 20.457,
+     "hl": true
+    },
+    {
+     "w": "TWELVE",
+     "t": 20.716,
+     "hl": true
+    },
+    {
+     "w": "FISH",
+     "t": 21.144,
+     "hl": true
+    }
+   ],
+   "text": "Delivery fee. Twelve fish."
+  }
+ ]
+}

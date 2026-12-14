@@ -1,0 +1,452 @@
+{
+ "duration": 22.847,
+ "lines": [
+  {
+   "shot": "bed",
+   "start": 0.0,
+   "end": 3.653,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.337,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.749,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 1.114,
+     "hl": false
+    },
+    {
+     "w": "BED",
+     "t": 1.287,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.507,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 1.728,
+     "hl": false
+    },
+    {
+     "w": "THINK",
+     "t": 1.949,
+     "hl": false
+    },
+    {
+     "w": "YOU'VE",
+     "t": 2.266,
+     "hl": false
+    },
+    {
+     "w": "LEFT",
+     "t": 2.582,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 2.851,
+     "hl": false
+    },
+    {
+     "w": "OVEN",
+     "t": 3.072,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 3.34,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, in bed, and you think you've left the oven on."
+  },
+  {
+   "shot": "check",
+   "start": 3.653,
+   "end": 5.377,
+   "words": [
+    {
+     "w": "SO",
+     "t": 3.673,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 3.848,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 4.071,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 4.246,
+     "hl": false
+    },
+    {
+     "w": "CHECK",
+     "t": 4.47,
+     "hl": true
+    },
+    {
+     "w": "IT'S",
+     "t": 4.79,
+     "hl": false
+    },
+    {
+     "w": "OFF",
+     "t": 5.014,
+     "hl": true
+    }
+   ],
+   "text": "So you go and check. It's off."
+  },
+  {
+   "shot": "walk",
+   "start": 5.377,
+   "end": 6.352,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 5.397,
+     "hl": false
+    },
+    {
+     "w": "WALK",
+     "t": 5.634,
+     "hl": true
+    },
+    {
+     "w": "AWAY",
+     "t": 5.923,
+     "hl": true
+    }
+   ],
+   "text": "You walk away."
+  },
+  {
+   "shot": "is_it",
+   "start": 6.352,
+   "end": 7.455,
+   "words": [
+    {
+     "w": "BUT",
+     "t": 6.372,
+     "hl": false
+    },
+    {
+     "w": "IS",
+     "t": 6.553,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 6.695,
+     "hl": false
+    },
+    {
+     "w": "OFF",
+     "t": 6.836,
+     "hl": true
+    },
+    {
+     "w": "THOUGH?",
+     "t": 7.017,
+     "hl": true
+    }
+   ],
+   "text": "But is it off though?"
+  },
+  {
+   "shot": "film",
+   "start": 7.455,
+   "end": 9.136,
+   "words": [
+    {
+     "w": "SO",
+     "t": 7.475,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 7.625,
+     "hl": false
+    },
+    {
+     "w": "FILM",
+     "t": 7.816,
+     "hl": true
+    },
+    {
+     "w": "YOURSELF",
+     "t": 8.049,
+     "hl": false
+    },
+    {
+     "w": "CHECKING",
+     "t": 8.447,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 8.846,
+     "hl": false
+    }
+   ],
+   "text": "So you film yourself checking it."
+  },
+  {
+   "shot": "watch",
+   "start": 9.136,
+   "end": 11.955,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 9.156,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 9.461,
+     "hl": false
+    },
+    {
+     "w": "WATCH",
+     "t": 9.711,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 10.071,
+     "hl": false
+    },
+    {
+     "w": "BACK",
+     "t": 10.267,
+     "hl": false
+    },
+    {
+     "w": "ELEVEN",
+     "t": 10.572,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 10.986,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "TIMES",
+     "t": 11.455,
+     "hl": true
+    }
+   ],
+   "text": "Then you watch it back. Eleven F*CK times."
+  },
+  {
+   "shot": "mate",
+   "start": 11.955,
+   "end": 14.799,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 11.975,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 12.256,
+     "hl": true
+    },
+    {
+     "w": "ASKS",
+     "t": 12.739,
+     "hl": false
+    },
+    {
+     "w": "WHY",
+     "t": 13.02,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 13.251,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.483,
+     "hl": false
+    },
+    {
+     "w": "FILMING",
+     "t": 13.714,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 14.146,
+     "hl": false
+    },
+    {
+     "w": "OVEN?",
+     "t": 14.377,
+     "hl": true
+    }
+   ],
+   "text": "Your flatmate asks, why are you filming the oven?"
+  },
+  {
+   "shot": "fridge",
+   "start": 14.799,
+   "end": 17.333,
+   "words": [
+    {
+     "w": "THE",
+     "t": 14.819,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 15.04,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 15.405,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 15.674,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 15.943,
+     "hl": false
+    },
+    {
+     "w": "HAVEN'T",
+     "t": 16.165,
+     "hl": true
+    },
+    {
+     "w": "GOT",
+     "t": 16.53,
+     "hl": false
+    },
+    {
+     "w": "AN",
+     "t": 16.751,
+     "hl": false
+    },
+    {
+     "w": "OVEN",
+     "t": 16.924,
+     "hl": true
+    }
+   ],
+   "text": "The fridge says, mate. You haven't got an oven."
+  },
+  {
+   "shot": "reveal",
+   "start": 17.333,
+   "end": 18.746,
+   "words": [
+    {
+     "w": "THAT'S",
+     "t": 17.353,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 17.644,
+     "hl": false
+    },
+    {
+     "w": "WASHING",
+     "t": 17.847,
+     "hl": true
+    },
+    {
+     "w": "MACHINE",
+     "t": 18.227,
+     "hl": true
+    }
+   ],
+   "text": "That's the washing machine."
+  },
+  {
+   "shot": "bed2",
+   "start": 18.746,
+   "end": 22.847,
+   "words": [
+    {
+     "w": "SO",
+     "t": 18.766,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 18.948,
+     "hl": false
+    },
+    {
+     "w": "TAKE",
+     "t": 19.18,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 19.463,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 19.645,
+     "hl": false
+    },
+    {
+     "w": "BED",
+     "t": 19.827,
+     "hl": true
+    },
+    {
+     "w": "JUST",
+     "t": 20.059,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 20.342,
+     "hl": false
+    },
+    {
+     "w": "CASE",
+     "t": 20.524,
+     "hl": true
+    }
+   ],
+   "text": "So you take it to bed. Just in case."
+  }
+ ]
+}

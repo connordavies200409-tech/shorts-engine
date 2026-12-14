@@ -1,0 +1,392 @@
+{
+ "duration": 23.002,
+ "lines": [
+  {
+   "shot": "unlock",
+   "start": 0.0,
+   "end": 3.529,
+   "words": [
+    {
+     "w": "YOU'RE",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.352,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 0.784,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.166,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 1.398,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 1.679,
+     "hl": true
+    },
+    {
+     "w": "WON'T",
+     "t": 2.011,
+     "hl": false
+    },
+    {
+     "w": "RECOGNISE",
+     "t": 2.293,
+     "hl": true
+    },
+    {
+     "w": "YOUR",
+     "t": 2.826,
+     "hl": false
+    },
+    {
+     "w": "FACE",
+     "t": 3.107,
+     "hl": true
+    }
+   ],
+   "text": "You're F*CK geeked, and your phone won't recognise your face."
+  },
+  {
+   "shot": "normal",
+   "start": 3.529,
+   "end": 5.149,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 3.549,
+     "hl": false
+    },
+    {
+     "w": "TRY",
+     "t": 3.788,
+     "hl": true
+    },
+    {
+     "w": "YOUR",
+     "t": 4.028,
+     "hl": false
+    },
+    {
+     "w": "NORMAL",
+     "t": 4.32,
+     "hl": true
+    },
+    {
+     "w": "FACE",
+     "t": 4.717,
+     "hl": true
+    }
+   ],
+   "text": "You try your normal face."
+  },
+  {
+   "shot": "passport",
+   "start": 5.149,
+   "end": 6.401,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 5.169,
+     "hl": false
+    },
+    {
+     "w": "PASSPORT",
+     "t": 5.463,
+     "hl": true
+    },
+    {
+     "w": "FACE",
+     "t": 5.967,
+     "hl": true
+    }
+   ],
+   "text": "Your passport face."
+  },
+  {
+   "shot": "sober",
+   "start": 6.401,
+   "end": 9.017,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 6.421,
+     "hl": false
+    },
+    {
+     "w": "I'M",
+     "t": 6.751,
+     "hl": false
+    },
+    {
+     "w": "COMPLETELY",
+     "t": 6.964,
+     "hl": false
+    },
+    {
+     "w": "SOBER",
+     "t": 7.649,
+     "hl": true
+    },
+    {
+     "w": "OFFICER",
+     "t": 8.039,
+     "hl": true
+    },
+    {
+     "w": "FACE",
+     "t": 8.547,
+     "hl": true
+    }
+   ],
+   "text": "Your, I'm completely sober, officer face."
+  },
+  {
+   "shot": "fridge",
+   "start": 9.017,
+   "end": 11.819,
+   "words": [
+    {
+     "w": "THE",
+     "t": 9.037,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 9.299,
+     "hl": true
+    },
+    {
+     "w": "HAS",
+     "t": 9.732,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 9.994,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 10.142,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 10.347,
+     "hl": false
+    },
+    {
+     "w": "UNLOCKS",
+     "t": 10.552,
+     "hl": true
+    },
+    {
+     "w": "FIRST",
+     "t": 11.042,
+     "hl": true
+    },
+    {
+     "w": "TRY",
+     "t": 11.417,
+     "hl": true
+    }
+   ],
+   "text": "The fridge has a go. It unlocks first try."
+  },
+  {
+   "shot": "gary",
+   "start": 11.819,
+   "end": 13.675,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 11.839,
+     "hl": true
+    },
+    {
+     "w": "TRIES",
+     "t": 12.127,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 12.466,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 12.651,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 12.939,
+     "hl": true
+    }
+   ],
+   "text": "Gary tries it from Antarctica."
+  },
+  {
+   "shot": "gary_in",
+   "start": 13.675,
+   "end": 14.843,
+   "words": [
+    {
+     "w": "ALSO",
+     "t": 13.695,
+     "hl": true
+    },
+    {
+     "w": "UNLOCKS",
+     "t": 14.092,
+     "hl": true
+    }
+   ],
+   "text": "Also unlocks."
+  },
+  {
+   "shot": "messages",
+   "start": 14.843,
+   "end": 17.544,
+   "words": [
+    {
+     "w": "HE'S",
+     "t": 14.863,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 15.08,
+     "hl": false
+    },
+    {
+     "w": "READING",
+     "t": 15.345,
+     "hl": true
+    },
+    {
+     "w": "YOUR",
+     "t": 15.751,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 16.015,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "MESSAGES",
+     "t": 16.422,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 16.875,
+     "hl": false
+    },
+    {
+     "w": "WEEKS",
+     "t": 17.092,
+     "hl": true
+    }
+   ],
+   "text": "He's been reading your F*CK messages for weeks."
+  },
+  {
+   "shot": "mum",
+   "start": 17.544,
+   "end": 19.932,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 17.564,
+     "hl": false
+    },
+    {
+     "w": "MUM'S",
+     "t": 17.811,
+     "hl": true
+    },
+    {
+     "w": "ADDED",
+     "t": 18.059,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 18.351,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 18.554,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 18.713,
+     "hl": false
+    },
+    {
+     "w": "FAMILY",
+     "t": 18.917,
+     "hl": true
+    },
+    {
+     "w": "GROUP",
+     "t": 19.253,
+     "hl": true
+    },
+    {
+     "w": "CHAT",
+     "t": 19.545,
+     "hl": true
+    }
+   ],
+   "text": "Your mum's added him to the family group chat."
+  },
+  {
+   "shot": "likes",
+   "start": 19.932,
+   "end": 23.002,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 19.952,
+     "hl": false
+    },
+    {
+     "w": "LIKES",
+     "t": 20.169,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 20.481,
+     "hl": false
+    },
+    {
+     "w": "MORE",
+     "t": 20.698,
+     "hl": true
+    }
+   ],
+   "text": "She likes him more."
+  }
+ ]
+}

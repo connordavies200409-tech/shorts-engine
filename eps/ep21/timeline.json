@@ -1,0 +1,502 @@
+{
+ "duration": 26.227,
+ "lines": [
+  {
+   "shot": "arrive",
+   "start": 0.0,
+   "end": 3.786,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 0.233,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 0.447,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 0.706,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 0.966,
+     "hl": false
+    },
+    {
+     "w": "PUB",
+     "t": 1.179,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 1.393,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "HAMMERED",
+     "t": 1.791,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 2.237,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 2.45,
+     "hl": false
+    },
+    {
+     "w": "FEELING",
+     "t": 2.756,
+     "hl": false
+    },
+    {
+     "w": "EMOTIONAL",
+     "t": 3.155,
+     "hl": true
+    }
+   ],
+   "text": "You get home from the pub F*CK hammered, and you're feeling emotional."
+  },
+  {
+   "shot": "mate",
+   "start": 3.786,
+   "end": 6.362,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 3.806,
+     "hl": false
+    },
+    {
+     "w": "TELL",
+     "t": 3.997,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 4.228,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 4.46,
+     "hl": false
+    },
+    {
+     "w": "SHE'S",
+     "t": 4.857,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 5.088,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 5.32,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "BEST",
+     "t": 5.676,
+     "hl": true
+    },
+    {
+     "w": "FRIEND",
+     "t": 5.907,
+     "hl": true
+    }
+   ],
+   "text": "You tell your flatmate she's your F*CK best friend."
+  },
+  {
+   "shot": "mate_ask",
+   "start": 6.362,
+   "end": 8.048,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 6.382,
+     "hl": false
+    },
+    {
+     "w": "ASKS",
+     "t": 6.591,
+     "hl": false
+    },
+    {
+     "w": "ARE",
+     "t": 6.845,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 7.054,
+     "hl": false
+    },
+    {
+     "w": "CRYING",
+     "t": 7.263,
+     "hl": true
+    },
+    {
+     "w": "AGAIN?",
+     "t": 7.608,
+     "hl": true
+    }
+   ],
+   "text": "She asks, are you crying again?"
+  },
+  {
+   "shot": "kettle",
+   "start": 8.048,
+   "end": 10.405,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 8.068,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 8.294,
+     "hl": false
+    },
+    {
+     "w": "THANK",
+     "t": 8.48,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 8.746,
+     "hl": false
+    },
+    {
+     "w": "KETTLE",
+     "t": 8.932,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 9.239,
+     "hl": false
+    },
+    {
+     "w": "ALWAYS",
+     "t": 9.425,
+     "hl": false
+    },
+    {
+     "w": "BEING",
+     "t": 9.732,
+     "hl": false
+    },
+    {
+     "w": "THERE",
+     "t": 9.999,
+     "hl": true
+    }
+   ],
+   "text": "Then you thank the kettle for always being there."
+  },
+  {
+   "shot": "fridge",
+   "start": 10.405,
+   "end": 13.628,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 10.425,
+     "hl": false
+    },
+    {
+     "w": "HUG",
+     "t": 10.639,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 10.853,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 11.068,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 11.421,
+     "hl": false
+    },
+    {
+     "w": "TELL",
+     "t": 11.636,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 11.896,
+     "hl": false
+    },
+    {
+     "w": "HE'S",
+     "t": 12.11,
+     "hl": false
+    },
+    {
+     "w": "LIKE",
+     "t": 12.324,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 12.585,
+     "hl": false
+    },
+    {
+     "w": "BROTHER",
+     "t": 12.706,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 13.107,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.274,
+     "hl": false
+    }
+   ],
+   "text": "You hug the fridge and tell him he's like a brother to you."
+  },
+  {
+   "shot": "fridge_cry",
+   "start": 13.628,
+   "end": 16.977,
+   "words": [
+    {
+     "w": "THE",
+     "t": 13.648,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 13.904,
+     "hl": true
+    },
+    {
+     "w": "STARTS",
+     "t": 14.326,
+     "hl": false
+    },
+    {
+     "w": "CRYING",
+     "t": 14.748,
+     "hl": true
+    },
+    {
+     "w": "OR",
+     "t": 15.171,
+     "hl": false
+    },
+    {
+     "w": "DEFROSTING",
+     "t": 15.371,
+     "hl": true
+    },
+    {
+     "w": "HARD",
+     "t": 16.015,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 16.326,
+     "hl": false
+    },
+    {
+     "w": "TELL",
+     "t": 16.526,
+     "hl": false
+    }
+   ],
+   "text": "The fridge starts crying. Or defrosting. Hard to tell."
+  },
+  {
+   "shot": "ring",
+   "start": 16.977,
+   "end": 18.935,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 16.997,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 17.272,
+     "hl": false
+    },
+    {
+     "w": "RING",
+     "t": 17.498,
+     "hl": true
+    },
+    {
+     "w": "GARY",
+     "t": 17.773,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 18.048,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 18.225,
+     "hl": true
+    }
+   ],
+   "text": "Then you ring Gary in Antarctica."
+  },
+  {
+   "shot": "love",
+   "start": 18.935,
+   "end": 20.421,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 18.955,
+     "hl": false
+    },
+    {
+     "w": "TELL",
+     "t": 19.161,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 19.412,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 19.618,
+     "hl": false
+    },
+    {
+     "w": "LOVE",
+     "t": 19.824,
+     "hl": true
+    },
+    {
+     "w": "HIM",
+     "t": 20.075,
+     "hl": false
+    }
+   ],
+   "text": "You tell him you love him."
+  },
+  {
+   "shot": "pause",
+   "start": 20.421,
+   "end": 21.777,
+   "words": [
+    {
+     "w": "THERE'S",
+     "t": 20.441,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 20.847,
+     "hl": false
+    },
+    {
+     "w": "LONG",
+     "t": 20.986,
+     "hl": true
+    },
+    {
+     "w": "PAUSE",
+     "t": 21.285,
+     "hl": true
+    }
+   ],
+   "text": "There's a long pause."
+  },
+  {
+   "shot": "rent",
+   "start": 21.777,
+   "end": 26.227,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 21.797,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 22.092,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 22.281,
+     "hl": false
+    },
+    {
+     "w": "LOVE",
+     "t": 22.575,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 22.869,
+     "hl": false
+    },
+    {
+     "w": "TOO",
+     "t": 23.11,
+     "hl": false
+    },
+    {
+     "w": "RENT'S",
+     "t": 23.352,
+     "hl": true
+    },
+    {
+     "w": "DUE",
+     "t": 23.698,
+     "hl": false
+    },
+    {
+     "w": "TODAY",
+     "t": 23.94,
+     "hl": true
+    }
+   ],
+   "text": "Then he says, love you too. Rent's due today."
+  }
+ ]
+}

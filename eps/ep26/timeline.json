@@ -1,0 +1,434 @@
+{
+ "duration": 24.718,
+ "lines": [
+  {
+   "shot": "arrive",
+   "start": 0.0,
+   "end": 4.522,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "2AM",
+     "t": 0.281,
+     "hl": true
+    },
+    {
+     "w": "YOU'RE",
+     "t": 0.543,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.917,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "WASTED",
+     "t": 1.406,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.837,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 2.099,
+     "hl": true
+    },
+    {
+     "w": "DECIDE",
+     "t": 2.36,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 2.792,
+     "hl": false
+    },
+    {
+     "w": "WRAP",
+     "t": 2.996,
+     "hl": true
+    },
+    {
+     "w": "ALL",
+     "t": 3.314,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 3.575,
+     "hl": false
+    },
+    {
+     "w": "PRESENTS",
+     "t": 3.837,
+     "hl": true
+    }
+   ],
+   "text": "It's 2am, you're F*CK wasted, and you decide to wrap all the presents."
+  },
+  {
+   "shot": "tape",
+   "start": 4.522,
+   "end": 6.267,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 4.542,
+     "hl": true
+    },
+    {
+     "w": "LOSE",
+     "t": 4.733,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 4.965,
+     "hl": false
+    },
+    {
+     "w": "END",
+     "t": 5.156,
+     "hl": false
+    },
+    {
+     "w": "OF",
+     "t": 5.347,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 5.496,
+     "hl": false
+    },
+    {
+     "w": "SELLOTAPE",
+     "t": 5.687,
+     "hl": true
+    }
+   ],
+   "text": "You lose the end of the sellotape."
+  },
+  {
+   "shot": "forty",
+   "start": 6.267,
+   "end": 9.141,
+   "words": [
+    {
+     "w": "FORTY",
+     "t": 6.287,
+     "hl": true
+    },
+    {
+     "w": "MINUTES",
+     "t": 6.616,
+     "hl": true
+    },
+    {
+     "w": "LATER",
+     "t": 7.045,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 7.374,
+     "hl": true
+    },
+    {
+     "w": "FIND",
+     "t": 7.604,
+     "hl": false
+    },
+    {
+     "w": "IT",
+     "t": 7.883,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 8.063,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 8.242,
+     "hl": false
+    },
+    {
+     "w": "FOREHEAD",
+     "t": 8.522,
+     "hl": true
+    }
+   ],
+   "text": "Forty minutes later, you find it. On your forehead."
+  },
+  {
+   "shot": "all",
+   "start": 9.141,
+   "end": 10.472,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 9.161,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 9.4,
+     "hl": true
+    },
+    {
+     "w": "WRAP",
+     "t": 9.597,
+     "hl": true
+    },
+    {
+     "w": "EVERYTHING",
+     "t": 9.836,
+     "hl": true
+    }
+   ],
+   "text": "Then you wrap everything."
+  },
+  {
+   "shot": "fridge",
+   "start": 10.472,
+   "end": 12.656,
+   "words": [
+    {
+     "w": "THE",
+     "t": 10.492,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 10.724,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 11.106,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 11.388,
+     "hl": false
+    },
+    {
+     "w": "I",
+     "t": 11.67,
+     "hl": false
+    },
+    {
+     "w": "CAN'T",
+     "t": 11.801,
+     "hl": false
+    },
+    {
+     "w": "BREATHE",
+     "t": 12.083,
+     "hl": true
+    }
+   ],
+   "text": "The fridge says, mate. I can't breathe."
+  },
+  {
+   "shot": "mate",
+   "start": 12.656,
+   "end": 15.126,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 12.676,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 12.964,
+     "hl": true
+    },
+    {
+     "w": "WALKS",
+     "t": 13.459,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 13.8,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.986,
+     "hl": true
+    },
+    {
+     "w": "WRAP",
+     "t": 14.223,
+     "hl": true
+    },
+    {
+     "w": "HER",
+     "t": 14.512,
+     "hl": true
+    },
+    {
+     "w": "TOO",
+     "t": 14.749,
+     "hl": true
+    }
+   ],
+   "text": "Your flatmate walks in. You wrap her too."
+  },
+  {
+   "shot": "yourself",
+   "start": 15.126,
+   "end": 18.175,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 15.146,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 15.427,
+     "hl": true
+    },
+    {
+     "w": "WRAP",
+     "t": 15.658,
+     "hl": true
+    },
+    {
+     "w": "YOURSELF",
+     "t": 15.939,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 16.42,
+     "hl": false
+    },
+    {
+     "w": "STICK",
+     "t": 16.651,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 16.982,
+     "hl": false
+    },
+    {
+     "w": "LABEL",
+     "t": 17.112,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 17.443,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 17.624,
+     "hl": false
+    },
+    {
+     "w": "MUM",
+     "t": 17.804,
+     "hl": true
+    }
+   ],
+   "text": "Then you wrap yourself, and stick a label on. To Mum."
+  },
+  {
+   "shot": "morning",
+   "start": 18.175,
+   "end": 20.844,
+   "words": [
+    {
+     "w": "CHRISTMAS",
+     "t": 18.195,
+     "hl": true
+    },
+    {
+     "w": "MORNING",
+     "t": 18.735,
+     "hl": true
+    },
+    {
+     "w": "YOUR",
+     "t": 19.174,
+     "hl": false
+    },
+    {
+     "w": "MUM",
+     "t": 19.46,
+     "hl": true
+    },
+    {
+     "w": "OPENS",
+     "t": 19.694,
+     "hl": false
+    },
+    {
+     "w": "HER",
+     "t": 20.031,
+     "hl": true
+    },
+    {
+     "w": "PRESENT",
+     "t": 20.265,
+     "hl": true
+    }
+   ],
+   "text": "Christmas morning, your mum opens her present."
+  },
+  {
+   "shot": "its_you",
+   "start": 20.844,
+   "end": 24.718,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 20.864,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 21.096,
+     "hl": true
+    },
+    {
+     "w": "STILL",
+     "t": 21.328,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 21.661,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "HUNGOVER",
+     "t": 22.094,
+     "hl": true
+    }
+   ],
+   "text": "It's you. Still F*CK hungover."
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "duration": 22.94,
+ "lines": [
+  {
+   "shot": "arrive",
+   "start": 0.0,
+   "end": 3.477,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 0.253,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 0.485,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 0.768,
+     "hl": false
+    },
+    {
+     "w": "3AM",
+     "t": 0.95,
+     "hl": true
+    },
+    {
+     "w": "F*CKING",
+     "t": 1.183,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "HAMMERED",
+     "t": 1.618,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 2.103,
+     "hl": false
+    },
+    {
+     "w": "YOU'VE",
+     "t": 2.336,
+     "hl": false
+    },
+    {
+     "w": "GOT",
+     "t": 2.67,
+     "hl": false
+    },
+    {
+     "w": "HICCUPS",
+     "t": 2.902,
+     "hl": true
+    }
+   ],
+   "text": "You get home at 3am, F*CK hammered, and you've got hiccups."
+  },
+  {
+   "shot": "jump",
+   "start": 3.477,
+   "end": 6.742,
+   "words": [
+    {
+     "w": "EVERY",
+     "t": 3.497,
+     "hl": false
+    },
+    {
+     "w": "TIME",
+     "t": 3.816,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 4.087,
+     "hl": false
+    },
+    {
+     "w": "HICCUP",
+     "t": 4.31,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 4.677,
+     "hl": false
+    },
+    {
+     "w": "JUMP",
+     "t": 4.9,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 5.17,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 5.296,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "FOOT",
+     "t": 5.712,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 5.983,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 6.157,
+     "hl": false
+    },
+    {
+     "w": "AIR",
+     "t": 6.38,
+     "hl": true
+    }
+   ],
+   "text": "Every time you hiccup, you jump a F*CK foot in the air."
+  },
+  {
+   "shot": "water",
+   "start": 6.742,
+   "end": 8.773,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 6.762,
+     "hl": false
+    },
+    {
+     "w": "TRY",
+     "t": 6.985,
+     "hl": false
+    },
+    {
+     "w": "DRINKING",
+     "t": 7.208,
+     "hl": false
+    },
+    {
+     "w": "WATER",
+     "t": 7.674,
+     "hl": true
+    },
+    {
+     "w": "UPSIDE",
+     "t": 7.994,
+     "hl": true
+    },
+    {
+     "w": "DOWN",
+     "t": 8.362,
+     "hl": true
+    }
+   ],
+   "text": "You try drinking water upside down."
+  },
+  {
+   "shot": "boo",
+   "start": 8.773,
+   "end": 10.899,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 8.793,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 9.061,
+     "hl": true
+    },
+    {
+     "w": "JUMPS",
+     "t": 9.519,
+     "hl": false
+    },
+    {
+     "w": "OUT",
+     "t": 9.834,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 10.053,
+     "hl": false
+    },
+    {
+     "w": "GOES",
+     "t": 10.273,
+     "hl": false
+    },
+    {
+     "w": "BOO",
+     "t": 10.54,
+     "hl": true
+    }
+   ],
+   "text": "Your flatmate jumps out and goes, boo."
+  },
+  {
+   "shot": "nothing",
+   "start": 10.899,
+   "end": 11.595,
+   "words": [
+    {
+     "w": "NOTHING",
+     "t": 10.919,
+     "hl": true
+    }
+   ],
+   "text": "Nothing."
+  },
+  {
+   "shot": "fridge",
+   "start": 11.595,
+   "end": 14.579,
+   "words": [
+    {
+     "w": "THE",
+     "t": 11.615,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 11.859,
+     "hl": true
+    },
+    {
+     "w": "TRIES",
+     "t": 12.26,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 12.609,
+     "hl": false
+    },
+    {
+     "w": "SHOWS",
+     "t": 12.8,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.149,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 13.392,
+     "hl": false
+    },
+    {
+     "w": "ELECTRIC",
+     "t": 13.635,
+     "hl": true
+    },
+    {
+     "w": "BILL",
+     "t": 14.143,
+     "hl": true
+    }
+   ],
+   "text": "The fridge tries. He shows you the electric bill."
+  },
+  {
+   "shot": "still",
+   "start": 14.579,
+   "end": 15.496,
+   "words": [
+    {
+     "w": "STILL",
+     "t": 14.599,
+     "hl": true
+    },
+    {
+     "w": "NOTHING",
+     "t": 14.928,
+     "hl": true
+    }
+   ],
+   "text": "Still nothing."
+  },
+  {
+   "shot": "gary",
+   "start": 15.496,
+   "end": 17.829,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 15.516,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 15.835,
+     "hl": true
+    },
+    {
+     "w": "RINGS",
+     "t": 16.153,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 16.529,
+     "hl": false
+    },
+    {
+     "w": "RENT'S",
+     "t": 16.791,
+     "hl": true
+    },
+    {
+     "w": "GONE",
+     "t": 17.166,
+     "hl": true
+    },
+    {
+     "w": "UP",
+     "t": 17.484,
+     "hl": true
+    }
+   ],
+   "text": "Then Gary rings. The rent's gone up."
+  },
+  {
+   "shot": "gone",
+   "start": 17.829,
+   "end": 19.384,
+   "words": [
+    {
+     "w": "HICCUPS",
+     "t": 17.849,
+     "hl": true
+    },
+    {
+     "w": "GONE",
+     "t": 18.333,
+     "hl": true
+    },
+    {
+     "w": "INSTANTLY",
+     "t": 18.648,
+     "hl": true
+    }
+   ],
+   "text": "Hiccups gone. Instantly."
+  },
+  {
+   "shot": "mate_hic",
+   "start": 19.384,
+   "end": 22.94,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 19.404,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE'S",
+     "t": 19.674,
+     "hl": false
+    },
+    {
+     "w": "GOT",
+     "t": 20.186,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 20.408,
+     "hl": false
+    },
+    {
+     "w": "NOW",
+     "t": 20.678,
+     "hl": true
+    }
+   ],
+   "text": "Your flatmate's got them now."
+  }
+ ]
+}
