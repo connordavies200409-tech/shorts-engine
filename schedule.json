@@ -226,5 +226,31 @@
    "file": "7_12-23_wrapping_presents.mp4"
   }
  ],
- "review_2026-12-14": "Week 2: Buffer has 7 sent posts with metrics, all posted by hand at off-slot times (13:18-17:29 UK, one at 00:39), and none of batch 2 (ep8-ep14) shows in Buffer as sent or scheduled, so no slot has its own data yet -> slots unchanged. Best: kebab shop (Tue 8 Dec 17:29) 6,816 views / 391 likes / 52 shares; geeked mirror (Mon 7 Dec 16:53) 4,082; drunk text (Wed 9 Dec 14:38) 3,352; geeked fridge (Sun 6 Dec 13:45) 736; walk home (Sat 5 Dec 13:18) 333. Toon-style ep16/ep17 got 446-530, so batch 3 goes back to the default toy style. Weekday late-afternoon/evening posts beat weekend early-afternoon ones, which supports the evening slots."
+ "review_2026-12-14": "Week 2: Buffer has 7 sent posts with metrics, all posted by hand at off-slot times (13:18-17:29 UK, one at 00:39), and none of batch 2 (ep8-ep14) shows in Buffer as sent or scheduled, so no slot has its own data yet -> slots unchanged. Best: kebab shop (Tue 8 Dec 17:29) 6,816 views / 391 likes / 52 shares; geeked mirror (Mon 7 Dec 16:53) 4,082; drunk text (Wed 9 Dec 14:38) 3,352; geeked fridge (Sun 6 Dec 13:45) 736; walk home (Sat 5 Dec 13:18) 333. Toon-style ep16/ep17 got 446-530, so batch 3 goes back to the default toy style. Weekday late-afternoon/evening posts beat weekend early-afternoon ones, which supports the evening slots.",
+ "extras_gary_2026-12-17": {
+  "note": "3 longer standalone geeked Gary stories (45-47 s), made on request. Not dated or scheduled. Shared sets/props in web/episodes/gkit.js (corner shop, night street + bus, bus interior, Gary's clipboard/gown/suitcase).",
+  "episodes": [
+   {
+    "episode": "ep27",
+    "title": "The inspection",
+    "caption": "6 hours notice and gary still found something 🐧📋 #fyp #geeked #landlord #inspection #animation #relatable #funny #british",
+    "file": "gary_1_the_inspection.mp4",
+    "seconds": 45.1
+   },
+   {
+    "episode": "ep28",
+    "title": "Rent in person",
+    "caption": "11 fish fingers and my shoes. we're square now gary 🐟🧦 #fyp #geeked #landlord #nightbus #animation #relatable #funny #british",
+    "file": "gary_2_rent_in_person.mp4",
+    "seconds": 45.2
+   },
+   {
+    "episode": "ep29",
+    "title": "Gary moves in",
+    "caption": "he's been my landlord, my lodger and now my landlord again 🐧🔑 #fyp #geeked #landlord #flatmates #animation #relatable #funny #british",
+    "file": "gary_3_gary_moves_in.mp4",
+    "seconds": 46.7
+   }
+  ]
+ }
 }

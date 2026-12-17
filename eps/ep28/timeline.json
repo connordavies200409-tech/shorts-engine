@@ -1,0 +1,935 @@
+{
+ "duration": 45.231,
+ "lines": [
+  {
+   "shot": "friday",
+   "start": 0.0,
+   "end": 4.522,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "FRIDAY",
+     "t": 0.261,
+     "hl": true
+    },
+    {
+     "w": "YOU'RE",
+     "t": 0.658,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 1.003,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 1.453,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.851,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 2.091,
+     "hl": false
+    },
+    {
+     "w": "DECIDE",
+     "t": 2.332,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 2.729,
+     "hl": false
+    },
+    {
+     "w": "PAY",
+     "t": 2.918,
+     "hl": false
+    },
+    {
+     "w": "GARY'S",
+     "t": 3.158,
+     "hl": true
+    },
+    {
+     "w": "RENT",
+     "t": 3.504,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 3.797,
+     "hl": false
+    },
+    {
+     "w": "PERSON",
+     "t": 3.985,
+     "hl": true
+    }
+   ],
+   "text": "It's Friday, you're F*CK geeked, and you decide to pay Gary's rent in person."
+  },
+  {
+   "shot": "need",
+   "start": 4.522,
+   "end": 7.05,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 4.542,
+     "hl": false
+    },
+    {
+     "w": "NEED",
+     "t": 4.785,
+     "hl": false
+    },
+    {
+     "w": "TWELVE",
+     "t": 5.081,
+     "hl": true
+    },
+    {
+     "w": "FISH",
+     "t": 5.483,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 5.779,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 6.022,
+     "hl": false
+    },
+    {
+     "w": "ZERO",
+     "t": 6.318,
+     "hl": true
+    },
+    {
+     "w": "FISH",
+     "t": 6.614,
+     "hl": true
+    }
+   ],
+   "text": "You need twelve fish. You have zero fish."
+  },
+  {
+   "shot": "shop",
+   "start": 7.05,
+   "end": 9.859,
+   "words": [
+    {
+     "w": "SO",
+     "t": 7.07,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 7.241,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 7.46,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 7.632,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 7.803,
+     "hl": false
+    },
+    {
+     "w": "CORNER",
+     "t": 8.023,
+     "hl": true
+    },
+    {
+     "w": "SHOP",
+     "t": 8.385,
+     "hl": true
+    },
+    {
+     "w": "THEY",
+     "t": 8.652,
+     "hl": false
+    },
+    {
+     "w": "DON'T",
+     "t": 8.918,
+     "hl": false
+    },
+    {
+     "w": "SELL",
+     "t": 9.185,
+     "hl": false
+    },
+    {
+     "w": "FISH",
+     "t": 9.452,
+     "hl": true
+    }
+   ],
+   "text": "So you go to the corner shop. They don't sell fish."
+  },
+  {
+   "shot": "keeper",
+   "start": 9.859,
+   "end": 12.786,
+   "words": [
+    {
+     "w": "THE",
+     "t": 9.879,
+     "hl": false
+    },
+    {
+     "w": "MAN",
+     "t": 10.105,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 10.332,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 10.608,
+     "hl": false
+    },
+    {
+     "w": "IT'S",
+     "t": 10.883,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 11.11,
+     "hl": false
+    },
+    {
+     "w": "CORNER",
+     "t": 11.238,
+     "hl": true
+    },
+    {
+     "w": "SHOP",
+     "t": 11.612,
+     "hl": true
+    },
+    {
+     "w": "IT'S",
+     "t": 11.888,
+     "hl": false
+    },
+    {
+     "w": "FOUR",
+     "t": 12.114,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 12.39,
+     "hl": false
+    },
+    {
+     "w": "M",
+     "t": 12.518,
+     "hl": false
+    }
+   ],
+   "text": "The man says, mate. It's a corner shop. It's four A M."
+  },
+  {
+   "shot": "fingers",
+   "start": 12.786,
+   "end": 14.569,
+   "words": [
+    {
+     "w": "SO",
+     "t": 12.806,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 12.975,
+     "hl": false
+    },
+    {
+     "w": "BUY",
+     "t": 13.191,
+     "hl": false
+    },
+    {
+     "w": "TWELVE",
+     "t": 13.406,
+     "hl": true
+    },
+    {
+     "w": "FISH",
+     "t": 13.763,
+     "hl": true
+    },
+    {
+     "w": "FINGERS",
+     "t": 14.025,
+     "hl": true
+    }
+   ],
+   "text": "So you buy twelve fish fingers."
+  },
+  {
+   "shot": "bus",
+   "start": 14.569,
+   "end": 17.298,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 14.589,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 14.808,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 15.026,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 15.198,
+     "hl": false
+    },
+    {
+     "w": "NIGHT",
+     "t": 15.417,
+     "hl": true
+    },
+    {
+     "w": "BUS",
+     "t": 15.731,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 15.95,
+     "hl": false
+    },
+    {
+     "w": "ASK",
+     "t": 16.169,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 16.387,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 16.606,
+     "hl": true
+    }
+   ],
+   "text": "You get on the night bus and ask for Antarctica."
+  },
+  {
+   "shot": "driver",
+   "start": 17.298,
+   "end": 18.887,
+   "words": [
+    {
+     "w": "THE",
+     "t": 17.318,
+     "hl": false
+    },
+    {
+     "w": "DRIVER",
+     "t": 17.537,
+     "hl": false
+    },
+    {
+     "w": "JUST",
+     "t": 17.899,
+     "hl": false
+    },
+    {
+     "w": "SAYS",
+     "t": 18.166,
+     "hl": false
+    },
+    {
+     "w": "AGAIN?",
+     "t": 18.433,
+     "hl": true
+    }
+   ],
+   "text": "The driver just says, again?"
+  },
+  {
+   "shot": "month",
+   "start": 18.887,
+   "end": 20.397,
+   "words": [
+    {
+     "w": "THAT'S",
+     "t": 18.907,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 19.151,
+     "hl": false
+    },
+    {
+     "w": "FOURTH",
+     "t": 19.32,
+     "hl": true
+    },
+    {
+     "w": "TIME",
+     "t": 19.601,
+     "hl": false
+    },
+    {
+     "w": "THIS",
+     "t": 19.807,
+     "hl": false
+    },
+    {
+     "w": "MONTH",
+     "t": 20.014,
+     "hl": true
+    }
+   ],
+   "text": "That's the fourth time this month."
+  },
+  {
+   "shot": "sleep",
+   "start": 20.397,
+   "end": 21.514,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 20.417,
+     "hl": false
+    },
+    {
+     "w": "FALL",
+     "t": 20.664,
+     "hl": false
+    },
+    {
+     "w": "ASLEEP",
+     "t": 20.966,
+     "hl": true
+    }
+   ],
+   "text": "You fall asleep."
+  },
+  {
+   "shot": "wake",
+   "start": 21.514,
+   "end": 24.0,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 21.534,
+     "hl": false
+    },
+    {
+     "w": "WAKE",
+     "t": 21.773,
+     "hl": false
+    },
+    {
+     "w": "UP",
+     "t": 22.064,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 22.251,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 22.438,
+     "hl": false
+    },
+    {
+     "w": "LAST",
+     "t": 22.676,
+     "hl": true
+    },
+    {
+     "w": "STOP",
+     "t": 22.967,
+     "hl": true
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 23.258,
+     "hl": true
+    }
+   ],
+   "text": "You wake up at the last stop. Antarctica."
+  },
+  {
+   "shot": "knock",
+   "start": 24.0,
+   "end": 25.498,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 24.02,
+     "hl": false
+    },
+    {
+     "w": "KNOCK",
+     "t": 24.24,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 24.555,
+     "hl": false
+    },
+    {
+     "w": "GARY'S",
+     "t": 24.727,
+     "hl": true
+    },
+    {
+     "w": "IGLOO",
+     "t": 25.043,
+     "hl": true
+    }
+   ],
+   "text": "You knock on Gary's igloo."
+  },
+  {
+   "shot": "gown",
+   "start": 25.498,
+   "end": 27.242,
+   "words": [
+    {
+     "w": "HE",
+     "t": 25.518,
+     "hl": false
+    },
+    {
+     "w": "ANSWERS",
+     "t": 25.688,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 26.093,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 26.263,
+     "hl": false
+    },
+    {
+     "w": "DRESSING",
+     "t": 26.385,
+     "hl": true
+    },
+    {
+     "w": "GOWN",
+     "t": 26.838,
+     "hl": true
+    }
+   ],
+   "text": "He answers in a dressing gown."
+  },
+  {
+   "shot": "hand",
+   "start": 27.242,
+   "end": 28.823,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 27.262,
+     "hl": false
+    },
+    {
+     "w": "HAND",
+     "t": 27.457,
+     "hl": true
+    },
+    {
+     "w": "HIM",
+     "t": 27.693,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 27.888,
+     "hl": false
+    },
+    {
+     "w": "FISH",
+     "t": 28.082,
+     "hl": true
+    },
+    {
+     "w": "FINGERS",
+     "t": 28.319,
+     "hl": true
+    }
+   ],
+   "text": "You hand him the fish fingers."
+  },
+  {
+   "shot": "stare",
+   "start": 28.823,
+   "end": 30.883,
+   "words": [
+    {
+     "w": "HE",
+     "t": 28.843,
+     "hl": false
+    },
+    {
+     "w": "LOOKS",
+     "t": 29.0,
+     "hl": false
+    },
+    {
+     "w": "AT",
+     "t": 29.289,
+     "hl": false
+    },
+    {
+     "w": "THEM",
+     "t": 29.447,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 29.692,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 29.893,
+     "hl": false
+    },
+    {
+     "w": "VERY",
+     "t": 30.007,
+     "hl": false
+    },
+    {
+     "w": "LONG",
+     "t": 30.252,
+     "hl": true
+    },
+    {
+     "w": "TIME",
+     "t": 30.498,
+     "hl": false
+    }
+   ],
+   "text": "He looks at them for a very long time."
+  },
+  {
+   "shot": "count",
+   "start": 30.883,
+   "end": 32.046,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 30.903,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 31.154,
+     "hl": false
+    },
+    {
+     "w": "COUNTS",
+     "t": 31.315,
+     "hl": true
+    },
+    {
+     "w": "THEM",
+     "t": 31.655,
+     "hl": false
+    }
+   ],
+   "text": "Then he counts them."
+  },
+  {
+   "shot": "eleven",
+   "start": 32.046,
+   "end": 32.741,
+   "words": [
+    {
+     "w": "ELEVEN",
+     "t": 32.066,
+     "hl": true
+    }
+   ],
+   "text": "Eleven."
+  },
+  {
+   "shot": "ate",
+   "start": 32.741,
+   "end": 34.164,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 32.761,
+     "hl": false
+    },
+    {
+     "w": "ATE",
+     "t": 32.98,
+     "hl": true
+    },
+    {
+     "w": "ONE",
+     "t": 33.198,
+     "hl": true
+    },
+    {
+     "w": "ON",
+     "t": 33.416,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 33.587,
+     "hl": false
+    },
+    {
+     "w": "BUS",
+     "t": 33.805,
+     "hl": true
+    }
+   ],
+   "text": "You ate one on the bus."
+  },
+  {
+   "shot": "shoes",
+   "start": 34.164,
+   "end": 36.291,
+   "words": [
+    {
+     "w": "SO",
+     "t": 34.184,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 34.357,
+     "hl": false
+    },
+    {
+     "w": "TAKES",
+     "t": 34.531,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 34.849,
+     "hl": false
+    },
+    {
+     "w": "SHOES",
+     "t": 35.119,
+     "hl": true
+    },
+    {
+     "w": "AS",
+     "t": 35.437,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 35.611,
+     "hl": false
+    },
+    {
+     "w": "DEPOSIT",
+     "t": 35.736,
+     "hl": true
+    }
+   ],
+   "text": "So he takes your shoes as a deposit."
+  },
+  {
+   "shot": "wave",
+   "start": 36.291,
+   "end": 38.829,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 36.311,
+     "hl": false
+    },
+    {
+     "w": "WAVES",
+     "t": 36.595,
+     "hl": true
+    },
+    {
+     "w": "YOU",
+     "t": 36.931,
+     "hl": false
+    },
+    {
+     "w": "OFF",
+     "t": 37.164,
+     "hl": false
+    },
+    {
+     "w": "HE'S",
+     "t": 37.398,
+     "hl": false
+    },
+    {
+     "w": "WEARING",
+     "t": 37.632,
+     "hl": true
+    },
+    {
+     "w": "YOUR",
+     "t": 38.069,
+     "hl": false
+    },
+    {
+     "w": "SHOES",
+     "t": 38.353,
+     "hl": true
+    }
+   ],
+   "text": "Gary waves you off. He's wearing your shoes."
+  },
+  {
+   "shot": "walk",
+   "start": 38.829,
+   "end": 40.325,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 38.849,
+     "hl": false
+    },
+    {
+     "w": "WALK",
+     "t": 39.043,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 39.28,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 39.517,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 39.669,
+     "hl": false
+    },
+    {
+     "w": "SOCKS",
+     "t": 39.906,
+     "hl": true
+    }
+   ],
+   "text": "You walk home in your socks."
+  },
+  {
+   "shot": "home",
+   "start": 40.325,
+   "end": 45.231,
+   "words": [
+    {
+     "w": "BY",
+     "t": 40.345,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 40.521,
+     "hl": false
+    },
+    {
+     "w": "TIME",
+     "t": 40.747,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 41.021,
+     "hl": false
+    },
+    {
+     "w": "GET",
+     "t": 41.247,
+     "hl": false
+    },
+    {
+     "w": "HOME",
+     "t": 41.473,
+     "hl": true
+    },
+    {
+     "w": "IT'S",
+     "t": 41.747,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 41.973,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "FRIDAY",
+     "t": 42.395,
+     "hl": true
+    },
+    {
+     "w": "AGAIN",
+     "t": 42.767,
+     "hl": true
+    }
+   ],
+   "text": "By the time you get home, it's F*CK Friday again."
+  }
+ ]
+}

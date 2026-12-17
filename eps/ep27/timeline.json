@@ -1,0 +1,825 @@
+{
+ "duration": 45.09,
+ "lines": [
+  {
+   "shot": "sofa",
+   "start": 0.0,
+   "end": 3.184,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "3AM",
+     "t": 0.267,
+     "hl": true
+    },
+    {
+     "w": "YOU'RE",
+     "t": 0.513,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.867,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 1.328,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.736,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 1.983,
+     "hl": false
+    },
+    {
+     "w": "PHONE",
+     "t": 2.283,
+     "hl": false
+    },
+    {
+     "w": "BUZZES",
+     "t": 2.637,
+     "hl": true
+    }
+   ],
+   "text": "It's 3am, you're F*CK geeked, and your phone buzzes."
+  },
+  {
+   "shot": "text",
+   "start": 3.184,
+   "end": 6.071,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 3.204,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 3.502,
+     "hl": true
+    },
+    {
+     "w": "INSPECTION",
+     "t": 3.863,
+     "hl": true
+    },
+    {
+     "w": "TOMORROW",
+     "t": 4.613,
+     "hl": true
+    },
+    {
+     "w": "NINE",
+     "t": 5.233,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 5.595,
+     "hl": false
+    },
+    {
+     "w": "M",
+     "t": 5.763,
+     "hl": false
+    }
+   ],
+   "text": "It's Gary. Inspection tomorrow. Nine A M."
+  },
+  {
+   "shot": "awake",
+   "start": 6.071,
+   "end": 8.704,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 6.091,
+     "hl": false
+    },
+    {
+     "w": "HAVE",
+     "t": 6.287,
+     "hl": false
+    },
+    {
+     "w": "NEVER",
+     "t": 6.526,
+     "hl": false
+    },
+    {
+     "w": "BEEN",
+     "t": 6.807,
+     "hl": false
+    },
+    {
+     "w": "MORE",
+     "t": 7.046,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 7.285,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "AWAKE",
+     "t": 7.652,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 7.933,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 8.087,
+     "hl": false
+    },
+    {
+     "w": "LIFE",
+     "t": 8.325,
+     "hl": true
+    }
+   ],
+   "text": "You have never been more F*CK awake in your life."
+  },
+  {
+   "shot": "hoover",
+   "start": 8.704,
+   "end": 10.269,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 8.724,
+     "hl": false
+    },
+    {
+     "w": "HOOVER",
+     "t": 8.94,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 9.296,
+     "hl": false
+    },
+    {
+     "w": "ENTIRE",
+     "t": 9.511,
+     "hl": true
+    },
+    {
+     "w": "FLAT",
+     "t": 9.867,
+     "hl": true
+    }
+   ],
+   "text": "You hoover the entire flat."
+  },
+  {
+   "shot": "hoover2",
+   "start": 10.269,
+   "end": 11.535,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 10.289,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 10.496,
+     "hl": false
+    },
+    {
+     "w": "HOOVER",
+     "t": 10.665,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 10.945,
+     "hl": false
+    },
+    {
+     "w": "HOOVER",
+     "t": 11.115,
+     "hl": true
+    }
+   ],
+   "text": "Then you hoover the hoover."
+  },
+  {
+   "shot": "spoons",
+   "start": 11.535,
+   "end": 13.219,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 11.555,
+     "hl": false
+    },
+    {
+     "w": "ALPHABETISE",
+     "t": 11.793,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 12.447,
+     "hl": false
+    },
+    {
+     "w": "SPOONS",
+     "t": 12.685,
+     "hl": true
+    }
+   ],
+   "text": "You alphabetise the spoons."
+  },
+  {
+   "shot": "shove",
+   "start": 13.219,
+   "end": 15.454,
+   "words": [
+    {
+     "w": "ANYTHING",
+     "t": 13.239,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 13.656,
+     "hl": false
+    },
+    {
+     "w": "CAN'T",
+     "t": 13.856,
+     "hl": false
+    },
+    {
+     "w": "CLEAN",
+     "t": 14.099,
+     "hl": false
+    },
+    {
+     "w": "GOES",
+     "t": 14.385,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 14.628,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 14.785,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 14.984,
+     "hl": true
+    }
+   ],
+   "text": "Anything you can't clean goes in the fridge."
+  },
+  {
+   "shot": "full",
+   "start": 15.454,
+   "end": 18.274,
+   "words": [
+    {
+     "w": "THE",
+     "t": 15.474,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 15.719,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 16.123,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 16.421,
+     "hl": false
+    },
+    {
+     "w": "I'M",
+     "t": 16.719,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 16.91,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 17.049,
+     "hl": true
+    },
+    {
+     "w": "NOT",
+     "t": 17.453,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 17.698,
+     "hl": false
+    },
+    {
+     "w": "LOFT",
+     "t": 17.836,
+     "hl": true
+    }
+   ],
+   "text": "The fridge says, mate. I'm a fridge, not a loft."
+  },
+  {
+   "shot": "toast",
+   "start": 18.274,
+   "end": 20.757,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 18.294,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 18.545,
+     "hl": true
+    },
+    {
+     "w": "ASKS",
+     "t": 18.975,
+     "hl": false
+    },
+    {
+     "w": "WHY",
+     "t": 19.227,
+     "hl": false
+    },
+    {
+     "w": "YOU'RE",
+     "t": 19.433,
+     "hl": false
+    },
+    {
+     "w": "IRONING",
+     "t": 19.729,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 20.115,
+     "hl": false
+    },
+    {
+     "w": "TOAST",
+     "t": 20.321,
+     "hl": true
+    }
+   ],
+   "text": "Your flatmate asks why you're ironing the toast."
+  },
+  {
+   "shot": "bell",
+   "start": 20.757,
+   "end": 22.778,
+   "words": [
+    {
+     "w": "NINE",
+     "t": 20.777,
+     "hl": true
+    },
+    {
+     "w": "A",
+     "t": 21.118,
+     "hl": false
+    },
+    {
+     "w": "M",
+     "t": 21.276,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 21.434,
+     "hl": false
+    },
+    {
+     "w": "DOORBELL",
+     "t": 21.714,
+     "hl": true
+    },
+    {
+     "w": "GOES",
+     "t": 22.297,
+     "hl": false
+    }
+   ],
+   "text": "Nine A M. The doorbell goes."
+  },
+  {
+   "shot": "gary",
+   "start": 22.778,
+   "end": 24.331,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 22.798,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 23.019,
+     "hl": true
+    },
+    {
+     "w": "WITH",
+     "t": 23.288,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 23.557,
+     "hl": false
+    },
+    {
+     "w": "CLIPBOARD",
+     "t": 23.682,
+     "hl": true
+    }
+   ],
+   "text": "It's Gary. With a clipboard."
+  },
+  {
+   "shot": "stare",
+   "start": 24.331,
+   "end": 25.608,
+   "words": [
+    {
+     "w": "HE",
+     "t": 24.351,
+     "hl": false
+    },
+    {
+     "w": "HASN'T",
+     "t": 24.503,
+     "hl": false
+    },
+    {
+     "w": "BLINKED",
+     "t": 24.782,
+     "hl": true
+    },
+    {
+     "w": "EITHER",
+     "t": 25.146,
+     "hl": true
+    }
+   ],
+   "text": "He hasn't blinked either."
+  },
+  {
+   "shot": "shelf",
+   "start": 25.608,
+   "end": 27.519,
+   "words": [
+    {
+     "w": "HE",
+     "t": 25.628,
+     "hl": false
+    },
+    {
+     "w": "RUNS",
+     "t": 25.785,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 26.029,
+     "hl": false
+    },
+    {
+     "w": "FLIPPER",
+     "t": 26.142,
+     "hl": true
+    },
+    {
+     "w": "ALONG",
+     "t": 26.517,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 26.804,
+     "hl": false
+    },
+    {
+     "w": "COUNTER",
+     "t": 27.004,
+     "hl": true
+    }
+   ],
+   "text": "He runs a flipper along the counter."
+  },
+  {
+   "shot": "spotless",
+   "start": 27.519,
+   "end": 28.374,
+   "words": [
+    {
+     "w": "SPOTLESS",
+     "t": 27.539,
+     "hl": true
+    }
+   ],
+   "text": "Spotless."
+  },
+  {
+   "shot": "open",
+   "start": 28.374,
+   "end": 29.815,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 28.394,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 28.65,
+     "hl": false
+    },
+    {
+     "w": "OPENS",
+     "t": 28.815,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 29.117,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 29.327,
+     "hl": true
+    }
+   ],
+   "text": "Then he opens the fridge."
+  },
+  {
+   "shot": "inside",
+   "start": 29.815,
+   "end": 32.475,
+   "words": [
+    {
+     "w": "EVERYTHING",
+     "t": 29.835,
+     "hl": true
+    },
+    {
+     "w": "FALLS",
+     "t": 30.431,
+     "hl": true
+    },
+    {
+     "w": "OUT",
+     "t": 30.771,
+     "hl": false
+    },
+    {
+     "w": "INCLUDING",
+     "t": 31.008,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 31.553,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 31.841,
+     "hl": true
+    }
+   ],
+   "text": "Everything falls out. Including your flatmate."
+  },
+  {
+   "shot": "write",
+   "start": 32.475,
+   "end": 34.004,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 32.495,
+     "hl": true
+    },
+    {
+     "w": "WRITES",
+     "t": 32.751,
+     "hl": true
+    },
+    {
+     "w": "ONE",
+     "t": 33.097,
+     "hl": true
+    },
+    {
+     "w": "THING",
+     "t": 33.307,
+     "hl": false
+    },
+    {
+     "w": "DOWN",
+     "t": 33.609,
+     "hl": false
+    }
+   ],
+   "text": "Gary writes one thing down."
+  },
+  {
+   "shot": "note",
+   "start": 34.004,
+   "end": 35.685,
+   "words": [
+    {
+     "w": "FRIDGE",
+     "t": 34.024,
+     "hl": true
+    },
+    {
+     "w": "NOT",
+     "t": 34.41,
+     "hl": true
+    },
+    {
+     "w": "FIT",
+     "t": 34.643,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 34.876,
+     "hl": false
+    },
+    {
+     "w": "PURPOSE",
+     "t": 35.109,
+     "hl": true
+    }
+   ],
+   "text": "Fridge. Not fit for purpose."
+  },
+  {
+   "shot": "evict",
+   "start": 35.685,
+   "end": 36.939,
+   "words": [
+    {
+     "w": "HE",
+     "t": 35.705,
+     "hl": false
+    },
+    {
+     "w": "EVICTS",
+     "t": 35.874,
+     "hl": true
+    },
+    {
+     "w": "THE",
+     "t": 36.229,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 36.444,
+     "hl": true
+    }
+   ],
+   "text": "He evicts the fridge."
+  },
+  {
+   "shot": "pack",
+   "start": 36.939,
+   "end": 39.234,
+   "words": [
+    {
+     "w": "GARY",
+     "t": 36.959,
+     "hl": true
+    },
+    {
+     "w": "HELPS",
+     "t": 37.256,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 37.607,
+     "hl": false
+    },
+    {
+     "w": "PACK",
+     "t": 37.851,
+     "hl": true
+    },
+    {
+     "w": "THEY",
+     "t": 38.149,
+     "hl": false
+    },
+    {
+     "w": "SEEM",
+     "t": 38.446,
+     "hl": false
+    },
+    {
+     "w": "CLOSE",
+     "t": 38.743,
+     "hl": true
+    }
+   ],
+   "text": "Gary helps him pack. They seem close."
+  },
+  {
+   "shot": "postcard",
+   "start": 39.234,
+   "end": 45.09,
+   "words": [
+    {
+     "w": "THE",
+     "t": 39.254,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 39.54,
+     "hl": true
+    },
+    {
+     "w": "LIVES",
+     "t": 40.013,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 40.424,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 40.648,
+     "hl": true
+    },
+    {
+     "w": "NOW",
+     "t": 41.37,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 41.656,
+     "hl": false
+    },
+    {
+     "w": "SENDS",
+     "t": 41.88,
+     "hl": false
+    },
+    {
+     "w": "POSTCARDS",
+     "t": 42.291,
+     "hl": true
+    }
+   ],
+   "text": "The fridge lives in Antarctica now. He sends postcards."
+  }
+ ]
+}

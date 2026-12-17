@@ -1,0 +1,929 @@
+{
+ "duration": 46.696,
+ "lines": [
+  {
+   "shot": "bell",
+   "start": 0.0,
+   "end": 3.252,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 0.02,
+     "hl": false
+    },
+    {
+     "w": "4AM",
+     "t": 0.272,
+     "hl": true
+    },
+    {
+     "w": "YOU'RE",
+     "t": 0.524,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 0.886,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "GEEKED",
+     "t": 1.357,
+     "hl": true
+    },
+    {
+     "w": "AND",
+     "t": 1.774,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 2.026,
+     "hl": false
+    },
+    {
+     "w": "DOORBELL",
+     "t": 2.278,
+     "hl": true
+    },
+    {
+     "w": "GOES",
+     "t": 2.805,
+     "hl": false
+    }
+   ],
+   "text": "It's 4am, you're F*CK geeked, and the doorbell goes."
+  },
+  {
+   "shot": "gary",
+   "start": 3.252,
+   "end": 4.829,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 3.272,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 3.504,
+     "hl": true
+    },
+    {
+     "w": "WITH",
+     "t": 3.788,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 4.072,
+     "hl": false
+    },
+    {
+     "w": "SUITCASE",
+     "t": 4.203,
+     "hl": true
+    }
+   ],
+   "text": "It's Gary. With a suitcase."
+  },
+  {
+   "shot": "melted",
+   "start": 4.829,
+   "end": 6.14,
+   "words": [
+    {
+     "w": "HIS",
+     "t": 4.849,
+     "hl": false
+    },
+    {
+     "w": "IGLOO'S",
+     "t": 5.116,
+     "hl": true
+    },
+    {
+     "w": "MELTED",
+     "t": 5.558,
+     "hl": true
+    }
+   ],
+   "text": "His igloo's melted."
+  },
+  {
+   "shot": "night",
+   "start": 6.14,
+   "end": 8.723,
+   "words": [
+    {
+     "w": "HE",
+     "t": 6.16,
+     "hl": false
+    },
+    {
+     "w": "ASKS",
+     "t": 6.341,
+     "hl": false
+    },
+    {
+     "w": "IF",
+     "t": 6.624,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 6.806,
+     "hl": false
+    },
+    {
+     "w": "CAN",
+     "t": 6.987,
+     "hl": false
+    },
+    {
+     "w": "STAY",
+     "t": 7.22,
+     "hl": true
+    },
+    {
+     "w": "JUST",
+     "t": 7.502,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 7.785,
+     "hl": false
+    },
+    {
+     "w": "ONE",
+     "t": 8.017,
+     "hl": true
+    },
+    {
+     "w": "NIGHT",
+     "t": 8.249,
+     "hl": true
+    }
+   ],
+   "text": "He asks if he can stay. Just for one night."
+  },
+  {
+   "shot": "heating",
+   "start": 8.723,
+   "end": 10.439,
+   "words": [
+    {
+     "w": "FIRST",
+     "t": 8.743,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 9.04,
+     "hl": false
+    },
+    {
+     "w": "TURNS",
+     "t": 9.201,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 9.498,
+     "hl": false
+    },
+    {
+     "w": "HEATING",
+     "t": 9.705,
+     "hl": true
+    },
+    {
+     "w": "OFF",
+     "t": 10.092,
+     "hl": true
+    }
+   ],
+   "text": "First, he turns the heating off."
+  },
+  {
+   "shot": "thermo",
+   "start": 10.439,
+   "end": 12.908,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 10.459,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 10.724,
+     "hl": false
+    },
+    {
+     "w": "SETS",
+     "t": 10.894,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 11.159,
+     "hl": false
+    },
+    {
+     "w": "THERMOSTAT",
+     "t": 11.377,
+     "hl": true
+    },
+    {
+     "w": "TO",
+     "t": 11.925,
+     "hl": false
+    },
+    {
+     "w": "MINUS",
+     "t": 12.096,
+     "hl": true
+    },
+    {
+     "w": "TWENTY",
+     "t": 12.408,
+     "hl": true
+    }
+   ],
+   "text": "Then he sets the thermostat to minus twenty."
+  },
+  {
+   "shot": "snow",
+   "start": 12.908,
+   "end": 14.976,
+   "words": [
+    {
+     "w": "IT",
+     "t": 12.928,
+     "hl": false
+    },
+    {
+     "w": "STARTS",
+     "t": 13.083,
+     "hl": false
+    },
+    {
+     "w": "F*CKING",
+     "t": 13.411,
+     "bleep": true,
+     "hl": false
+    },
+    {
+     "w": "SNOWING",
+     "t": 13.783,
+     "hl": true
+    },
+    {
+     "w": "IN",
+     "t": 14.154,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 14.309,
+     "hl": false
+    },
+    {
+     "w": "LOUNGE",
+     "t": 14.508,
+     "hl": true
+    }
+   ],
+   "text": "It starts F*CK snowing in the lounge."
+  },
+  {
+   "shot": "brows",
+   "start": 14.976,
+   "end": 16.344,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 14.996,
+     "hl": false
+    },
+    {
+     "w": "EYEBROWS",
+     "t": 15.293,
+     "hl": true
+    },
+    {
+     "w": "FREEZE",
+     "t": 15.802,
+     "hl": true
+    }
+   ],
+   "text": "Your eyebrows freeze."
+  },
+  {
+   "shot": "freezer",
+   "start": 16.344,
+   "end": 17.704,
+   "words": [
+    {
+     "w": "HE",
+     "t": 16.364,
+     "hl": false
+    },
+    {
+     "w": "SLEEPS",
+     "t": 16.519,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 16.844,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 16.999,
+     "hl": false
+    },
+    {
+     "w": "FREEZER",
+     "t": 17.196,
+     "hl": true
+    }
+   ],
+   "text": "He sleeps in the freezer."
+  },
+  {
+   "shot": "snores",
+   "start": 17.704,
+   "end": 19.657,
+   "words": [
+    {
+     "w": "THE",
+     "t": 17.724,
+     "hl": false
+    },
+    {
+     "w": "FRIDGE",
+     "t": 17.963,
+     "hl": true
+    },
+    {
+     "w": "SAYS",
+     "t": 18.356,
+     "hl": false
+    },
+    {
+     "w": "MATE",
+     "t": 18.647,
+     "hl": false
+    },
+    {
+     "w": "HE",
+     "t": 18.937,
+     "hl": false
+    },
+    {
+     "w": "SNORES",
+     "t": 19.123,
+     "hl": true
+    }
+   ],
+   "text": "The fridge says, mate. He snores."
+  },
+  {
+   "shot": "mate",
+   "start": 19.657,
+   "end": 21.134,
+   "words": [
+    {
+     "w": "YOUR",
+     "t": 19.677,
+     "hl": false
+    },
+    {
+     "w": "FLATMATE",
+     "t": 19.956,
+     "hl": true
+    },
+    {
+     "w": "LOVES",
+     "t": 20.435,
+     "hl": true
+    },
+    {
+     "w": "HIM",
+     "t": 20.765,
+     "hl": false
+    }
+   ],
+   "text": "Your flatmate loves him."
+  },
+  {
+   "shot": "tea",
+   "start": 21.134,
+   "end": 23.62,
+   "words": [
+    {
+     "w": "SHE",
+     "t": 21.154,
+     "hl": false
+    },
+    {
+     "w": "MAKES",
+     "t": 21.38,
+     "hl": false
+    },
+    {
+     "w": "HIM",
+     "t": 21.704,
+     "hl": false
+    },
+    {
+     "w": "TEA",
+     "t": 21.93,
+     "hl": true
+    },
+    {
+     "w": "SHE'S",
+     "t": 22.155,
+     "hl": false
+    },
+    {
+     "w": "NEVER",
+     "t": 22.43,
+     "hl": true
+    },
+    {
+     "w": "MADE",
+     "t": 22.754,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 23.029,
+     "hl": false
+    },
+    {
+     "w": "TEA",
+     "t": 23.255,
+     "hl": true
+    }
+   ],
+   "text": "She makes him tea. She's never made you tea."
+  },
+  {
+   "shot": "weeks",
+   "start": 23.62,
+   "end": 25.335,
+   "words": [
+    {
+     "w": "ONE",
+     "t": 23.64,
+     "hl": true
+    },
+    {
+     "w": "NIGHT",
+     "t": 23.857,
+     "hl": true
+    },
+    {
+     "w": "BECOMES",
+     "t": 24.168,
+     "hl": false
+    },
+    {
+     "w": "THREE",
+     "t": 24.573,
+     "hl": true
+    },
+    {
+     "w": "WEEKS",
+     "t": 24.884,
+     "hl": true
+    }
+   ],
+   "text": "One night becomes three weeks."
+  },
+  {
+   "shot": "friday",
+   "start": 25.335,
+   "end": 27.547,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 25.355,
+     "hl": false
+    },
+    {
+     "w": "ON",
+     "t": 25.637,
+     "hl": false
+    },
+    {
+     "w": "FRIDAY",
+     "t": 25.818,
+     "hl": true
+    },
+    {
+     "w": "HE",
+     "t": 26.2,
+     "hl": false
+    },
+    {
+     "w": "ASKS",
+     "t": 26.381,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 26.662,
+     "hl": false
+    },
+    {
+     "w": "FOR",
+     "t": 26.894,
+     "hl": false
+    },
+    {
+     "w": "RENT",
+     "t": 27.125,
+     "hl": true
+    }
+   ],
+   "text": "Then on Friday, he asks you for rent."
+  },
+  {
+   "shot": "own",
+   "start": 27.547,
+   "end": 28.694,
+   "words": [
+    {
+     "w": "FOR",
+     "t": 27.567,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 27.789,
+     "hl": false
+    },
+    {
+     "w": "OWN",
+     "t": 28.06,
+     "hl": true
+    },
+    {
+     "w": "FLAT",
+     "t": 28.283,
+     "hl": true
+    }
+   ],
+   "text": "For your own flat."
+  },
+  {
+   "shot": "pay",
+   "start": 28.694,
+   "end": 29.517,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 28.714,
+     "hl": false
+    },
+    {
+     "w": "PAY",
+     "t": 28.952,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 29.191,
+     "hl": false
+    }
+   ],
+   "text": "You pay it."
+  },
+  {
+   "shot": "leave",
+   "start": 29.517,
+   "end": 32.849,
+   "words": [
+    {
+     "w": "THEN",
+     "t": 29.537,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 29.818,
+     "hl": false
+    },
+    {
+     "w": "PACK",
+     "t": 30.049,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 30.33,
+     "hl": false
+    },
+    {
+     "w": "BAG",
+     "t": 30.461,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 30.692,
+     "hl": false
+    },
+    {
+     "w": "GO",
+     "t": 30.922,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 31.103,
+     "hl": false
+    },
+    {
+     "w": "ANTARCTICA",
+     "t": 31.284,
+     "hl": true
+    },
+    {
+     "w": "FOR",
+     "t": 31.866,
+     "hl": false
+    },
+    {
+     "w": "SOME",
+     "t": 32.097,
+     "hl": false
+    },
+    {
+     "w": "PEACE",
+     "t": 32.378,
+     "hl": true
+    }
+   ],
+   "text": "Then you pack a bag and go to Antarctica, for some peace."
+  },
+  {
+   "shot": "rebuild",
+   "start": 32.849,
+   "end": 35.11,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 32.869,
+     "hl": false
+    },
+    {
+     "w": "REBUILD",
+     "t": 33.071,
+     "hl": true
+    },
+    {
+     "w": "HIS",
+     "t": 33.449,
+     "hl": false
+    },
+    {
+     "w": "IGLOO",
+     "t": 33.651,
+     "hl": true
+    },
+    {
+     "w": "WITH",
+     "t": 33.941,
+     "hl": false
+    },
+    {
+     "w": "YOUR",
+     "t": 34.187,
+     "hl": false
+    },
+    {
+     "w": "BARE",
+     "t": 34.434,
+     "hl": true
+    },
+    {
+     "w": "HANDS",
+     "t": 34.68,
+     "hl": true
+    }
+   ],
+   "text": "You rebuild his igloo with your bare hands."
+  },
+  {
+   "shot": "movein",
+   "start": 35.11,
+   "end": 36.59,
+   "words": [
+    {
+     "w": "YOU",
+     "t": 35.13,
+     "hl": false
+    },
+    {
+     "w": "MOVE",
+     "t": 35.363,
+     "hl": false
+    },
+    {
+     "w": "IN",
+     "t": 35.648,
+     "hl": false
+    },
+    {
+     "w": "IT'S",
+     "t": 35.831,
+     "hl": false
+    },
+    {
+     "w": "LOVELY",
+     "t": 36.064,
+     "hl": true
+    }
+   ],
+   "text": "You move in. It's lovely."
+  },
+  {
+   "shot": "peace",
+   "start": 36.59,
+   "end": 39.17,
+   "words": [
+    {
+     "w": "NO",
+     "t": 36.61,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 36.811,
+     "hl": true
+    },
+    {
+     "w": "NO",
+     "t": 37.123,
+     "hl": false
+    },
+    {
+     "w": "RENT",
+     "t": 37.324,
+     "hl": true
+    },
+    {
+     "w": "JUST",
+     "t": 37.636,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 37.948,
+     "hl": false
+    },
+    {
+     "w": "AND",
+     "t": 38.205,
+     "hl": false
+    },
+    {
+     "w": "THE",
+     "t": 38.461,
+     "hl": false
+    },
+    {
+     "w": "WIND",
+     "t": 38.717,
+     "hl": true
+    }
+   ],
+   "text": "No Gary. No rent. Just you and the wind."
+  },
+  {
+   "shot": "letter",
+   "start": 39.17,
+   "end": 40.732,
+   "words": [
+    {
+     "w": "ON",
+     "t": 39.19,
+     "hl": false
+    },
+    {
+     "w": "FRIDAY",
+     "t": 39.364,
+     "hl": true
+    },
+    {
+     "w": "THERE'S",
+     "t": 39.731,
+     "hl": false
+    },
+    {
+     "w": "A",
+     "t": 40.099,
+     "hl": false
+    },
+    {
+     "w": "LETTER",
+     "t": 40.225,
+     "hl": true
+    }
+   ],
+   "text": "On Friday, there's a letter."
+  },
+  {
+   "shot": "from",
+   "start": 40.732,
+   "end": 41.714,
+   "words": [
+    {
+     "w": "IT'S",
+     "t": 40.752,
+     "hl": false
+    },
+    {
+     "w": "FROM",
+     "t": 40.992,
+     "hl": false
+    },
+    {
+     "w": "GARY",
+     "t": 41.283,
+     "hl": true
+    }
+   ],
+   "text": "It's from Gary."
+  },
+  {
+   "shot": "sublet",
+   "start": 41.714,
+   "end": 43.114,
+   "words": [
+    {
+     "w": "HE'S",
+     "t": 41.734,
+     "hl": false
+    },
+    {
+     "w": "SUBLETTING",
+     "t": 41.938,
+     "hl": true
+    },
+    {
+     "w": "IT",
+     "t": 42.451,
+     "hl": false
+    },
+    {
+     "w": "TO",
+     "t": 42.611,
+     "hl": false
+    },
+    {
+     "w": "YOU",
+     "t": 42.77,
+     "hl": false
+    }
+   ],
+   "text": "He's subletting it to you."
+  },
+  {
+   "shot": "fish",
+   "start": 43.114,
+   "end": 46.696,
+   "words": [
+    {
+     "w": "TWELVE",
+     "t": 43.134,
+     "hl": true
+    },
+    {
+     "w": "FISH",
+     "t": 43.559,
+     "hl": true
+    },
+    {
+     "w": "PLUS",
+     "t": 43.873,
+     "hl": false
+    },
+    {
+     "w": "BILLS",
+     "t": 44.187,
+     "hl": true
+    }
+   ],
+   "text": "Twelve fish. Plus bills."
+  }
+ ]
+}
